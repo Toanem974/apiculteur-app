@@ -6,17 +6,27 @@ import { useShallow } from 'zustand/react/shallow';
 import { useSidebar } from '@/components/ui/sidebar';
 import { useApiaryStore } from '@/hooks/use-apiary';
 
-const EDGE_START_MAX_X = 40;
-const TRIGGER_DISTANCE_PX = 70;
-const HORIZONTAL_RATIO = 1.5;
-const LOCK_THRESHOLD_PX = 12;
-const MAX_INDICATOR_DRAG_PX = 120;
+const SYSTEM_EDGE_EXCLUSION_PX = 12;
+const VERTICAL_CANCEL_PX = 12;
+const HORIZONTAL_LOCK_PX = 18;
+const LOCK_HORIZONTAL_RATIO = 2.2;
+const TRIGGER_HORIZONTAL_RATIO = 2.0;
+const MIN_TRIGGER_DISTANCE_PX = 110;
+const TRIGGER_VIEWPORT_RATIO = 0.32;
+
+function getTriggerDistancePx(): number {
+  if (typeof window === 'undefined') return MIN_TRIGGER_DISTANCE_PX;
+  return Math.max(
+    MIN_TRIGGER_DISTANCE_PX,
+    Math.round(window.innerWidth * TRIGGER_VIEWPORT_RATIO),
+  );
+}
 
 function hasOpenOverlay(): boolean {
   if (typeof document === 'undefined') return false;
   return Boolean(
     document.querySelector(
-      '[role="dialog"][data-state="open"], [role="alertdialog"][data-state="open"], [data-slot="dialog-content"][data-state="open"], [data-slot="sheet-content"][data-state="open"], [data-slot="drawer-content"][data-state="open"], [data-vaul-drawer][data-state="open"]',
+      'dialog[open], [role="dialog"][data-state="open"], [role="alertdialog"][data-state="open"], [data-slot="dialog-content"][data-state="open"], [data-slot="sheet-content"][data-state="open"], [data-slot="drawer-content"][data-state="open"], [data-vaul-drawer][data-state="open"]',
     ),
   );
 }
@@ -28,14 +38,22 @@ function isConflictingTarget(target: EventTarget | null): boolean {
 
   if (
     target.closest(
-      'input[type="range"], [role="slider"], [data-slot="slider"]',
+      'input, textarea, select, [contenteditable="true"], [contenteditable=""], [contenteditable="plaintext-only"], [role="slider"], [data-slot="slider"]',
     )
   ) {
     return true;
   }
 
+  if (target instanceof HTMLElement && target.isContentEditable) {
+    return true;
+  }
+
   let current: Element | null = target;
-  while (current && current !== document.body && current !== document.documentElement) {
+  while (
+    current &&
+    current !== document.body &&
+    current !== document.documentElement
+  ) {
     if (current.scrollWidth > current.clientWidth + 1) {
       const style = window.getComputedStyle(current);
       if (style.overflowX === 'auto' || style.overflowX === 'scroll') {
@@ -47,6 +65,20 @@ function isConflictingTarget(target: EventTarget | null): boolean {
 
   return false;
 }
+
+interface SwipeVisualState {
+  dragDistance: number;
+  triggerDistance: number;
+  isDragging: boolean;
+  isReady: boolean;
+}
+
+const INITIAL_VISUAL_STATE: SwipeVisualState = {
+  dragDistance: 0,
+  triggerDistance: MIN_TRIGGER_DISTANCE_PX,
+  isDragging: false,
+  isReady: false,
+};
 
 export const MobileSwipeBack: React.FC = () => {
   const navigate = useNavigate();
@@ -61,7 +93,7 @@ export const MobileSwipeBack: React.FC = () => {
       })),
     );
 
-  const [dragDistance, setDragDistance] = useState(0);
+  const [visual, setVisual] = useState<SwipeVisualState>(INITIAL_VISUAL_STATE);
 
   const gestureRef = useRef<{
     active: boolean;
@@ -70,6 +102,7 @@ export const MobileSwipeBack: React.FC = () => {
     startY: number;
     lastDx: number;
     lastDy: number;
+    triggerDistance: number;
   }>({
     active: false,
     locked: false,
@@ -77,6 +110,7 @@ export const MobileSwipeBack: React.FC = () => {
     startY: 0,
     lastDx: 0,
     lastDy: 0,
+    triggerDistance: MIN_TRIGGER_DISTANCE_PX,
   });
 
   const canSwipeBack =
@@ -104,11 +138,19 @@ export const MobileSwipeBack: React.FC = () => {
 
   useEffect(() => {
     const resetGesture = () => {
+      const wasLocked = gestureRef.current.locked;
       gestureRef.current.active = false;
       gestureRef.current.locked = false;
       gestureRef.current.lastDx = 0;
       gestureRef.current.lastDy = 0;
-      setDragDistance(0);
+      if (wasLocked) {
+        setVisual(prev => ({
+          ...prev,
+          dragDistance: 0,
+          isDragging: false,
+          isReady: false,
+        }));
+      }
     };
 
     const handleTouchStart = (event: TouchEvent) => {
@@ -118,7 +160,7 @@ export const MobileSwipeBack: React.FC = () => {
       if (event.touches.length !== 1) return;
 
       const touch = event.touches[0];
-      if (touch.clientX > EDGE_START_MAX_X) return;
+      if (touch.clientX < SYSTEM_EDGE_EXCLUSION_PX) return;
       if (hasOpenOverlay()) return;
       if (isConflictingTarget(event.target)) return;
 
@@ -129,12 +171,17 @@ export const MobileSwipeBack: React.FC = () => {
         startY: touch.clientY,
         lastDx: 0,
         lastDy: 0,
+        triggerDistance: getTriggerDistancePx(),
       };
     };
 
     const handleTouchMove = (event: TouchEvent) => {
       const g = gestureRef.current;
-      if (!g.active || event.touches.length !== 1) return;
+      if (!g.active) return;
+      if (event.touches.length !== 1) {
+        resetGesture();
+        return;
+      }
 
       const touch = event.touches[0];
       const dx = touch.clientX - g.startX;
@@ -143,27 +190,36 @@ export const MobileSwipeBack: React.FC = () => {
       g.lastDy = dy;
 
       if (!g.locked) {
-        if (dx < 0) {
+        if (dx < -8) {
           resetGesture();
           return;
         }
-        if (dx < LOCK_THRESHOLD_PX && dy < LOCK_THRESHOLD_PX) {
+        if (dy >= VERTICAL_CANCEL_PX && dx < dy * LOCK_HORIZONTAL_RATIO) {
+          resetGesture();
           return;
         }
-        if (dx > dy * HORIZONTAL_RATIO) {
+        if (dx >= HORIZONTAL_LOCK_PX && dx > dy * LOCK_HORIZONTAL_RATIO) {
           g.locked = true;
         } else {
-          resetGesture();
           return;
         }
       }
 
-      if (dx <= 0 || dx <= dy * HORIZONTAL_RATIO) {
-        setDragDistance(0);
-        return;
+      if (event.cancelable) {
+        event.preventDefault();
       }
 
-      setDragDistance(Math.min(dx, MAX_INDICATOR_DRAG_PX));
+      const clampedDx = Math.max(0, dx);
+      const isReady =
+        clampedDx >= g.triggerDistance &&
+        clampedDx > dy * TRIGGER_HORIZONTAL_RATIO;
+
+      setVisual({
+        dragDistance: clampedDx,
+        triggerDistance: g.triggerDistance,
+        isDragging: true,
+        isReady,
+      });
     };
 
     const handleTouchEnd = () => {
@@ -172,8 +228,8 @@ export const MobileSwipeBack: React.FC = () => {
 
       const shouldTrigger =
         g.locked &&
-        g.lastDx > TRIGGER_DISTANCE_PX &&
-        g.lastDx > g.lastDy * HORIZONTAL_RATIO;
+        g.lastDx >= g.triggerDistance &&
+        g.lastDx > g.lastDy * TRIGGER_HORIZONTAL_RATIO;
 
       resetGesture();
 
@@ -208,7 +264,7 @@ export const MobileSwipeBack: React.FC = () => {
     };
 
     window.addEventListener('touchstart', handleTouchStart, { passive: true });
-    window.addEventListener('touchmove', handleTouchMove, { passive: true });
+    window.addEventListener('touchmove', handleTouchMove, { passive: false });
     window.addEventListener('touchend', handleTouchEnd, { passive: true });
     window.addEventListener('touchcancel', resetGesture, { passive: true });
 
@@ -220,26 +276,29 @@ export const MobileSwipeBack: React.FC = () => {
     };
   }, []);
 
-  if (dragDistance <= LOCK_THRESHOLD_PX) return null;
-
-  const progress = Math.min(dragDistance / TRIGGER_DISTANCE_PX, 1);
-  const isReady = dragDistance > TRIGGER_DISTANCE_PX;
-  const translateX = Math.min(dragDistance * 0.45, 44) - 36;
+  const progress = Math.min(visual.dragDistance / visual.triggerDistance, 1);
+  const isVisible = visual.dragDistance > 0;
+  const translateX = isVisible
+    ? Math.min(-36 + visual.dragDistance * 0.45, 24)
+    : -48;
+  const opacity = isVisible ? Math.min(0.25 + progress * 0.75, 1) : 0;
 
   return (
     <div
       aria-hidden="true"
-      className="fixed left-0 top-1/2 z-50 -translate-y-1/2 pointer-events-none"
+      className={`fixed left-0 top-1/2 z-50 pointer-events-none ${
+        visual.isDragging ? '' : 'transition-all duration-200 ease-out'
+      }`}
       style={{
         transform: `translate3d(${translateX}px, -50%, 0)`,
-        opacity: progress,
+        opacity,
       }}
     >
       <div
-        className={`flex h-10 w-10 items-center justify-center rounded-full border shadow-md transition-colors ${
-          isReady
-            ? 'bg-[#F5C518] text-[#0B0B0B] border-[#0B0B0B]/20'
-            : 'bg-background/95 text-foreground border-border'
+        className={`flex h-11 w-11 items-center justify-center rounded-full border shadow-md transition-all duration-200 ease-out ${
+          visual.isReady
+            ? 'scale-110 bg-[#F5C518] text-[#0B0B0B] border-[#0B0B0B]/20'
+            : 'scale-100 bg-background/95 text-foreground border-border'
         }`}
       >
         <ArrowLeft className="h-5 w-5" />

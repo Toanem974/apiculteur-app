@@ -59,7 +59,7 @@ const DashboardLayout = () => {
   return (
     <>
       <AppSidebar />
-      <SidebarInset>
+      <SidebarInset className="overflow-x-hidden overscroll-x-none touch-pan-y">
         <header className="bg-[#0B0B0B] text-white border-b-2 border-[#F5C518] p-4">
           <div className="flex items-center gap-4">
             <SidebarTrigger className="-ml-1" />
@@ -98,7 +98,7 @@ const DashboardLayout = () => {
             <Breadcrumbs />
           </div>
         )}
-        <main className="flex-1 overflow-y-auto p-4 pb-24 md:pb-4">
+        <main className="flex-1 overflow-y-auto overflow-x-hidden overscroll-x-none touch-pan-y p-4 pb-24 md:pb-4">
           <Outlet />
         </main>
         <FloatingActionButton />
