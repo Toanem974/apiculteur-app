@@ -48,7 +48,7 @@ export function getSeasonLabel(season: { name?: string }): string | undefined {
 
 /**
  * Display name for a season: its own name, "Autumn feeding" for the seasons
- * Hive Pal synthesized from legacy/default settings, otherwise a generic
+ * De la Fleur Au Miel synthesized from legacy/default settings, otherwise a generic
  * "Unnamed season".
  */
 export function getSeasonDisplayName(

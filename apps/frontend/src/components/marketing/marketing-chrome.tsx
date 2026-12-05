@@ -51,7 +51,7 @@ export function SectionLabel({
   );
 }
 
-/** The Hive Pal mark, 36 px tall; the 112 px source covers high-DPI screens. */
+/** The De la Fleur Au Miel mark, 36 px tall; the 112 px source covers high-DPI screens. */
 function Logo({ className }: Readonly<{ className?: string }>) {
   const { t } = useTranslation('common');
   return (

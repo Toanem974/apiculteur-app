@@ -1,0 +1,28 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" aria-label="De la Fleur Au Miel">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&amp;family=Great+Vibes&amp;display=swap');
+    .t1{font-family:'Cormorant Garamond','Playfair Display',Georgia,serif;font-style:italic;font-weight:600;font-size:104px;fill:#D6E563}
+    .t2{font-family:'Great Vibes','Alex Brush','Segoe Script',cursive;font-size:132px;fill:#FFFFFF}
+  </style>
+  <text class="t1" x="30" y="130">De la Fleur</text>
+  <text class="t2" x="200" y="270">Au Miel</text>
+  <g transform="translate(555 10) scale(1.6)">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs><clipPath id="bodyClip"><ellipse cx="60" cy="74" rx="17" ry="30" transform="rotate(-18 60 74)"/></clipPath></defs>
+  <path d="M42 50 C24 30 28 6 46 6 C58 6 62 22 58 36 C56 44 50 50 42 50 Z" stroke="#FFFFFF" stroke-width="2.4"/>
+  <path d="M60 44 C64 26 84 20 92 28 C98 36 88 50 76 54 C70 56 64 54 60 44 Z" stroke="#F5C518" stroke-width="2.4"/>
+  <path d="M46 14 C40 24 44 36 50 42" stroke="#FFFFFF" stroke-width="1.6"/>
+  <g clip-path="url(#bodyClip)">
+    <g transform="rotate(-18 60 74)">
+      <rect x="35" y="60" width="50" height="9" fill="#F5C518" stroke="none"/>
+      <rect x="35" y="77" width="50" height="9" fill="#F5C518" stroke="none"/>
+      <rect x="35" y="94" width="50" height="9" fill="#F5C518" stroke="none"/>
+    </g>
+  </g>
+  <ellipse cx="60" cy="74" rx="17" ry="30" transform="rotate(-18 60 74)" stroke="#FFFFFF" stroke-width="2.4"/>
+  <circle cx="46" cy="52" r="9" stroke="#FFFFFF" stroke-width="2.4"/>
+  <path d="M33 44 L35 34 L40 40 L44 31 L48 40 L52 34 L52 44 Z" fill="#F5C518" stroke="#F5C518" stroke-width="1.2"/>
+  <path d="M64 102 C70 112 84 118 98 108 C106 102 108 92 104 84" stroke="#FFFFFF" stroke-width="2.4"/>
+</g>
+  </g>
+</svg>

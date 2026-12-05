@@ -74,7 +74,7 @@
     "viewProject": "View Project",
     "shareProject": "Share Project",
     "deleteProject": "Delete Project",
-    "brand": "Hive Pal"
+    "brand": "De la Fleur Au Miel"
   },
   "actions": {
     "save": "Save",
@@ -145,7 +145,7 @@
     "notificationsComingSoon": "Notifications feature coming soon"
   },
   "releaseNotes": {
-    "title": "What's New in HivePal",
+    "title": "What's New in De la Fleur Au Miel",
     "version": "Version {{version}}",
     "released": "Released {{date}}",
     "newVersionAvailable": "New version v{{version}} is available!",
@@ -219,7 +219,7 @@
       "hive": "This hive",
       "legacy": "Previous autumn feeding settings",
       "apiary": "The apiary",
-      "default": "Hive Pal default"
+      "default": "De la Fleur Au Miel default"
     },
     "inheritedHint": "These seasons come from the apiary. Customise them to change dates, feeding or inspection intervals for this hive.",
     "customHint": "These seasons apply to this hive only. Reset to inherit the apiary seasons again.",
@@ -259,7 +259,7 @@
     "sso": "Single sign-on (SSO)",
     "linkedAccounts": {
       "title": "Linked accounts",
-      "description": "Other accounts you can use to sign in to Hive Pal",
+      "description": "Other accounts you can use to sign in to De la Fleur Au Miel",
       "linked": "Linked",
       "notLinked": "Not linked",
       "link": "Link",
@@ -298,7 +298,7 @@
     "harvestSchedulesNotify": "Get notified about harvest schedules",
     "newsletter": {
       "title": "Product updates",
-      "description": "Occasional emails about new Hive Pal features and beekeeping tips. Changes apply immediately.",
+      "description": "Occasional emails about new De la Fleur Au Miel features and beekeeping tips. Changes apply immediately.",
       "label": "Send me product updates",
       "subscribed": "You will receive product updates.",
       "unsubscribed": "You will no longer receive product updates.",
@@ -392,7 +392,7 @@
   },
   "feedback": {
     "title": "Send Feedback",
-    "description": "We value your feedback! Help us improve HivePal by sharing your thoughts, reporting bugs, or suggesting new features.",
+    "description": "We value your feedback! Help us improve De la Fleur Au Miel by sharing your thoughts, reporting bugs, or suggesting new features.",
     "sendFeedback": "Send Feedback",
     "type": "Feedback Type",
     "selectType": "Select feedback type",
@@ -689,7 +689,7 @@
       ]
     },
     "meta": {
-      "title": "Sugar Syrup Calculator for Beekeepers — Hive Pal",
+      "title": "Sugar Syrup Calculator for Beekeepers — De la Fleur Au Miel",
       "description": "Free sugar syrup calculator for beekeepers. Compute exact sugar and water amounts for 1:1, 3:2, or 2:1 syrup at any container size, in metric or imperial units.",
       "ogDescription": "Free calculator for bee sugar syrup. Get precise sugar and water amounts for 1:1, 3:2, or 2:1 ratios at any container size.",
       "appName": "Sugar Syrup Calculator",
@@ -738,7 +738,7 @@
         "langstroth": "Langstroth",
         "dadant": "Dadant"
       },
-      "customHint": "Enter the comb-side frame dimensions. Hive Pal derives bees, drones, brood cells, pollen and feed per 1/8 from Zander by scaling with frame area.",
+      "customHint": "Enter the comb-side frame dimensions. De la Fleur Au Miel derives bees, drones, brood cells, pollen and feed per 1/8 from Zander by scaling with frame area.",
       "customWidth": "Width (mm)",
       "customHeight": "Height (mm)",
       "customDerived": "Derived from Zander ({{dimensions}}) at {{ratio}}× area. The calculated per-1/8 values are shown in the reference card."
@@ -889,7 +889,7 @@
       }
     },
     "meta": {
-      "title": "Liebefelder Colony Strength Calculator — Hive Pal",
+      "title": "Liebefelder Colony Strength Calculator — De la Fleur Au Miel",
       "description": "Free Liebefelder Schätzmethode calculator. Estimate bee population, brood cells, pollen and feed stores by counting comb eighths — with seasonal evaluation guidelines by Dr. Pia Aumeier.",
       "ogDescription": "Estimate colony strength with the Liebefelder Schätzmethode: bees, brood, pollen and feed from 1/8 comb counts, plus seasonal strength evaluation.",
       "appName": "Liebefelder Colony Strength Calculator",
@@ -965,7 +965,7 @@
       ]
     },
     "meta": {
-      "title": "Honey Bee Brood Development Timeline — Hive Pal",
+      "title": "Honey Bee Brood Development Timeline — De la Fleur Au Miel",
       "description": "Free brood development timeline for queen, worker, and drone honey bees. Visualize each stage (egg, larva, pupa, adult) with day counts and project capping or emergence dates from any start date.",
       "ogDescription": "Visualize queen, worker, and drone brood stages with day counts and projected dates.",
       "appName": "Honey Bee Brood Development Timeline",
@@ -1178,7 +1178,7 @@
         ]
       },
       "meta": {
-        "title": "Demaree Method: Swarm Control Guide and Planner — Hive Pal",
+        "title": "Demaree Method: Swarm Control Guide and Planner — De la Fleur Au Miel",
         "description": "Free reference guide and inspection planner for the Demaree swarm-control method. Prerequisites, step-by-step instructions, follow-up timing, and pros/cons for honey bee beekeepers.",
         "ogDescription": "Step-by-step Demaree method for honey bee swarm control, with follow-up timing and an inspection planner.",
         "appName": "Demaree Swarm-Control Method Guide and Planner",
@@ -1512,7 +1512,7 @@
         }
       },
       "meta": {
-        "title": "Pagden Split Method: Swarm Control Guide and Planner — Hive Pal",
+        "title": "Pagden Split Method: Swarm Control Guide and Planner — De la Fleur Au Miel",
         "description": "Free reference guide and inspection planner for the Pagden split swarm-control method. Prerequisites, step-by-step instructions, follow-up timing, and pros/cons for honey bee beekeepers.",
         "ogDescription": "Step-by-step Pagden split method for honey bee swarm control, with follow-up timing and an inspection planner.",
         "appName": "Pagden Split Method Guide and Planner",
@@ -1761,7 +1761,7 @@
         }
       },
       "meta": {
-        "title": "Artificial Swarm Method: Swarm Control Guide and Planner — Hive Pal",
+        "title": "Artificial Swarm Method: Swarm Control Guide and Planner — De la Fleur Au Miel",
         "description": "Free reference guide and inspection planner for the artificial swarm swarm-control method. Prerequisites, step-by-step instructions, follow-up timing, and pros/cons for honey bee beekeepers.",
         "ogDescription": "Step-by-step artificial swarm method for honey bee swarm control when the queen cannot be found, with follow-up timing and an inspection planner.",
         "appName": "Artificial Swarm Method Guide and Planner",
@@ -1807,7 +1807,7 @@
       "linkLabel": "Dave Cushman Beekeeping Website"
     },
     "meta": {
-      "title": "Honey Bee Swarm Management Methods — Hive Pal",
+      "title": "Honey Bee Swarm Management Methods — De la Fleur Au Miel",
       "description": "Free reference guides for honey bee swarm-control methods. Compare the Demaree, Pagden, and artificial swarm techniques and plan follow-up inspections.",
       "ogDescription": "Compare proven honey bee swarm-control methods and plan follow-up inspections.",
       "collectionName": "Honey Bee Swarm Management Methods",
@@ -2104,7 +2104,7 @@
       "sourceBody": "Concept by Dr. Pia Aumeier, developed with Dr. Gerhard Liebig and Dr. Otto Boecking at Ruhr-Universität Bochum in the “Imkerberatung NRW” project; divide-and-treat method as published in Deutsches Bienen-Journal (DNB 07/2017)."
     },
     "meta": {
-      "title": "Varroa Management Plan: Production Colony and Nucleus Schedule — Hive Pal",
+      "title": "Varroa Management Plan: Production Colony and Nucleus Schedule — De la Fleur Au Miel",
       "description": "Free season-long varroa treatment schedule for production colonies and nuclei. Mite-fall thresholds, drone brood removal, formic and oxalic acid timing, and the divide-and-treat method explained step by step.",
       "ogDescription": "When to treat which colony against varroa — threshold-based schedule plus the divide-and-treat method.",
       "appName": "Varroa Management Plan for Production Colonies and Nuclei",
@@ -2303,13 +2303,13 @@
       "github": "GitHub",
       "signIn": "Sign in",
       "createAccount": "Create account",
-      "copyright": "© 2025 Hive Pal · MIT Licensed",
+      "copyright": "© 2025 De la Fleur Au Miel · MIT Licensed",
       "builtWith": "Built with care for beekeepers everywhere."
     },
     "ai": {
       "eyebrow": "Voice & AI",
       "title": "Inspect with your voice,<br/><accent>not your keyboard</accent>.",
-      "lede": "Hive Pal records audio during inspections, transcribes it automatically, and uses AI to draft structured notes — so the busywork happens while you’re still at the apiary.",
+      "lede": "De la Fleur Au Miel records audio during inspections, transcribes it automatically, and uses AI to draft structured notes — so the busywork happens while you’re still at the apiary.",
       "items": {
         "record": {
           "title": "Record at the hive",
@@ -2325,7 +2325,7 @@
         },
         "mcp": {
           "title": "Bring your own assistant",
-          "body": "Connect Claude or another MCP-compatible assistant to your Hive Pal. Ask which hives are due for an inspection, or have it log a feeding for you, once you sign in and approve access."
+          "body": "Connect Claude or another MCP-compatible assistant to your De la Fleur Au Miel. Ask which hives are due for an inspection, or have it log a feeding for you, once you sign in and approve access."
         }
       },
       "assuranceLead": "Your recordings, your models.",
@@ -2334,9 +2334,9 @@
     },
     "landing": {
       "meta": {
-        "title": "Hive Pal — AI-Powered Beekeeping Management Software",
-        "description": "Manage your beehives efficiently with Hive Pal. Record voice notes at the hive and let AI transcribe and draft your inspections. Open source, self-hostable, and free for early adopters.",
-        "ogTitle": "Hive Pal — AI-Powered Beekeeping Management Software",
+        "title": "De la Fleur Au Miel — AI-Powered Beekeeping Management Software",
+        "description": "Manage your beehives efficiently with De la Fleur Au Miel. Record voice notes at the hive and let AI transcribe and draft your inspections. Open source, self-hostable, and free for early adopters.",
+        "ogTitle": "De la Fleur Au Miel — AI-Powered Beekeeping Management Software",
         "ogDescription": "Free, open-source beekeeping platform with AI voice inspections. Record audio in the apiary and let AI draft your inspection notes automatically."
       },
       "hero": {
@@ -2375,7 +2375,7 @@
       "run": {
         "label": "How to run it",
         "title": "Self-host, or let us <accent>run it</accent> for you.",
-        "lede": "Two ways to use Hive Pal — both free, both run the same open-source code.",
+        "lede": "Two ways to use De la Fleur Au Miel — both free, both run the same open-source code.",
         "selfHosted": {
           "title": "Self-hosted",
           "badge": "Free, forever",
@@ -2438,15 +2438,15 @@
     },
     "features": {
       "meta": {
-        "title": "Features — Everything Hive Pal Does for Beekeepers",
-        "description": "Explore every Hive Pal feature: AI voice inspections with automatic transcription, hive and queen management, batch inspections, planning and reports, harvest tracking, collaboration, and open-source, self-hostable, privacy-first software.",
-        "ogTitle": "Hive Pal Features — AI Voice Inspections & Beekeeping Management",
-        "ogDescription": "AI voice inspections, hive & queen management, planning, reports, collaboration, and open-source self-hosting. See everything Hive Pal does."
+        "title": "Features — Everything De la Fleur Au Miel Does for Beekeepers",
+        "description": "Explore every De la Fleur Au Miel feature: AI voice inspections with automatic transcription, hive and queen management, batch inspections, planning and reports, harvest tracking, collaboration, and open-source, self-hostable, privacy-first software.",
+        "ogTitle": "De la Fleur Au Miel Features — AI Voice Inspections & Beekeeping Management",
+        "ogDescription": "AI voice inspections, hive & queen management, planning, reports, collaboration, and open-source self-hosting. See everything De la Fleur Au Miel does."
       },
       "hero": {
         "eyebrow": "Everything in one place",
         "title": "Everything you need to <accent>run the bees</accent>.",
-        "lede": "Hive Pal brings voice-first AI inspections, colony and queen records, planning, reports, and collaboration into a single open-source platform — free to use and yours to host.",
+        "lede": "De la Fleur Au Miel brings voice-first AI inspections, colony and queen records, planning, reports, and collaboration into a single open-source platform — free to use and yours to host.",
         "ctaSignup": "Sign up — it’s free",
         "ctaSelfHost": "Self-host",
         "tagline": "MIT licensed · self-hostable · voice-first"
@@ -2567,7 +2567,7 @@
         "data": {
           "label": "Your data, your rules",
           "title": "Open source, private, and portable",
-          "lede": "Hive Pal is free software you can run yourself — your records stay yours.",
+          "lede": "De la Fleur Au Miel is free software you can run yourself — your records stay yours.",
           "items": {
             "openSource": {
               "title": "Open source (MIT)",
@@ -2587,7 +2587,7 @@
             },
             "multilingual": {
               "title": "Multilingual",
-              "body": "Use Hive Pal in your language, with community translations managed through Weblate and growing over time."
+              "body": "Use De la Fleur Au Miel in your language, with community translations managed through Weblate and growing over time."
             },
             "pwa": {
               "title": "Installable & offline-ready",
@@ -2599,7 +2599,7 @@
       "tools": {
         "label": "No signup required",
         "title": "Free tools you can use right now",
-        "lede": "Calculators and planners that work in the browser, no account needed — a taste of how Hive Pal thinks about beekeeping.",
+        "lede": "Calculators and planners that work in the browser, no account needed — a taste of how De la Fleur Au Miel thinks about beekeeping.",
         "seeAll": "See all tools"
       },
       "cta": {
@@ -2611,7 +2611,7 @@
     },
     "toolsIndex": {
       "meta": {
-        "title": "Free Beekeeping Tools — Hive Pal",
+        "title": "Free Beekeeping Tools — De la Fleur Au Miel",
         "description": "Free, open-source calculators and reference guides for beekeepers. Sugar syrup calculator, brood development timeline, and swarm management workflows.",
         "ogDescription": "Free calculators and reference guides for beekeepers — no signup required."
       },
@@ -2641,7 +2641,7 @@
         }
       }
     },
-    "brand": "Hive Pal"
+    "brand": "De la Fleur Au Miel"
   },
   "pwa": {
     "updateAvailable": "A new version is available",
@@ -2711,10 +2711,10 @@
   },
   "releasesPage": {
     "meta": {
-      "title": "Release Notes - Hive Pal",
-      "description": "Stay up to date with the latest Hive Pal features, improvements, and bug fixes. See what's new in each release."
+      "title": "Release Notes - De la Fleur Au Miel",
+      "description": "Stay up to date with the latest De la Fleur Au Miel features, improvements, and bug fixes. See what's new in each release."
     },
-    "brand": "Hive Pal",
+    "brand": "De la Fleur Au Miel",
     "openSource": "Open Source",
     "home": "Home",
     "github": "GitHub",
@@ -2722,7 +2722,7 @@
     "startFree": "Start Free",
     "backToHome": "Back to Home",
     "title": "Release Notes",
-    "intro": "Stay up to date with the latest features, improvements, and bug fixes in Hive Pal. Follow our development on <githubLink>GitHub</githubLink>.",
+    "intro": "Stay up to date with the latest features, improvements, and bug fixes in De la Fleur Au Miel. Follow our development on <githubLink>GitHub</githubLink>.",
     "versionBadge": "v{{version}}",
     "latest": "Latest",
     "empty": "No release notes available.",
@@ -2730,7 +2730,7 @@
       "tagline": "Free and open-source beekeeping management platform. Making beekeeping simpler, more productive, and more enjoyable.",
       "documentation": "Documentation",
       "reportIssue": "Report Issue",
-      "copyright": "© 2025 Hive Pal. Released under MIT License. All rights reserved."
+      "copyright": "© 2025 De la Fleur Au Miel. Released under MIT License. All rights reserved."
     }
   },
   "breadcrumbs": {
@@ -2740,13 +2740,13 @@
     "harvestFrom": "Harvest from {{date}}"
   },
   "pageTitles": {
-    "home": "Hive Pal - Modern Beekeeping Management Software"
+    "home": "De la Fleur Au Miel - Modern Beekeeping Management Software"
   },
   "errorPage": {
     "notFound": {
       "title": "Page not found",
       "message": "We couldn't find the page you were looking for.",
-      "pageTitle": "Page not found - Hive Pal",
+      "pageTitle": "Page not found - De la Fleur Au Miel",
       "heading": "Not Found"
     },
     "heading": "Error",
@@ -2758,8 +2758,8 @@
     "persists": "If this problem persists, please check your internet connection or try again later."
   },
   "publicLayout": {
-    "brand": "Hive Pal",
-    "logoAlt": "Hive Pal logo",
+    "brand": "De la Fleur Au Miel",
+    "logoAlt": "De la Fleur Au Miel logo",
     "openSource": "Open Source",
     "liebefelder": "Liebefelder Schätzmethode",
     "docs": "Docs",
@@ -2772,7 +2772,7 @@
     "releaseNotes": "Release Notes",
     "github": "GitHub",
     "privacyPolicy": "Privacy Policy",
-    "copyright": "© {{year}} Hive Pal. Released under MIT License."
+    "copyright": "© {{year}} De la Fleur Au Miel. Released under MIT License."
   },
   "frameSizeToasts": {
     "submitted": "Frame size submitted for review",

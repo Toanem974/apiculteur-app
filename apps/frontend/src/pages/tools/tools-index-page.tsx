@@ -27,7 +27,7 @@ export function ToolsIndexPage() {
     isAccessibleForFree: true,
     publisher: {
       '@type': 'Organization',
-      name: 'Hive Pal',
+      name: 'De la Fleur Au Miel',
       url: 'https://hivepal.app',
     },
     hasPart: TOOLS.map(tool => ({

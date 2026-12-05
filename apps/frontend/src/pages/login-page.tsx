@@ -5,12 +5,11 @@ import { useTranslation } from 'react-i18next';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { Label } from '@/components/ui/label';
-import { PublicFooter } from '@/components/layout/public-footer';
+import { BrandLogo } from '@/components/brand/brand-logo';
 import { authClient } from '@/lib/auth-client';
 import {
   getAuthConfig,
   hasSsoOptions,
-  isSignUpAvailable,
 } from '@/lib/auth-config';
 import { SsoButtons, SsoDivider } from '@/components/auth/sso-button';
 import { useSsoErrorMessage } from '@/components/auth/use-sso-error-message';
@@ -34,7 +33,6 @@ const LoginPage = () => {
   const ssoError = useSsoErrorMessage(searchParams.get('error'));
   const { localLoginEnabled } = getAuthConfig();
   const ssoShown = hasSsoOptions('signIn');
-  const showSignUpLink = isSignUpAvailable();
 
   // An OAuth client (e.g. Claude over MCP) sent the user here to sign in:
   // every sign-in method then returns to its authorization request.
@@ -113,22 +111,18 @@ const LoginPage = () => {
     <div className="min-h-screen w-full flex flex-col justify-center relative overflow-hidden">
       <title>{t('login.meta.title')}</title>
       <meta name="description" content={t('login.meta.description')} />
-      <link rel="canonical" href="https://hivepal.app/login" />
+      <link rel="canonical" href="/login" />
       {/* Background Image with Overlay */}
-      <div className="absolute inset-0 bg-cover bg-center bg-[url('/hero2.jpg')]"></div>
-      <div className="absolute inset-0 bg-gradient-to-br from-amber-900/80 via-black/70 to-amber-900/80"></div>
+      <div className="absolute inset-0 bg-[#0B0B0B]"></div>
 
       {/* Content */}
       <div className="relative z-10 sm:mx-auto sm:w-full sm:max-w-md px-4">
         <div className="text-center mb-8">
-          <div className="flex items-center justify-center mb-4">
-            <div className="text-5xl">🐝</div>
-          </div>
-          <h1 className="text-3xl font-bold text-white mb-2">{t('brand')}</h1>
-          <h2 className="text-lg text-amber-200">{t('login.title')}</h2>
+          <BrandLogo className="mx-auto mb-4 w-full max-w-xs" />
+          <h2 className="text-lg text-[#D6E563]">{t('login.title')}</h2>
         </div>
 
-        <div className="backdrop-blur-md bg-white/10 py-8 px-4 shadow-2xl rounded-xl sm:px-10 border border-white/20">
+        <div className="bg-white/5 py-8 px-4 shadow-2xl rounded-xl sm:px-10 border border-white/20">
           {ssoError && (
             <div className="mb-6 text-red-300 text-sm bg-red-900/30 rounded p-2">
               {ssoError}
@@ -141,7 +135,7 @@ const LoginPage = () => {
                 mode="signIn"
                 redirectTo={from}
                 errorPath="/login"
-                oidcClassName="bg-amber-500 hover:bg-amber-600 text-white"
+                oidcClassName="bg-[#F5C518] hover:bg-[#e0b216] text-black"
               />
               {localLoginEnabled && <SsoDivider label={t('sso.or')} />}
             </div>
@@ -175,7 +169,7 @@ const LoginPage = () => {
                     </Label>
                     <Link
                       to="/forgot-password"
-                      className="text-sm text-amber-300 hover:text-amber-200"
+                      className="text-sm text-[#D6E563] hover:text-[#F5C518]"
                     >
                       {t('login.forgotPassword')}
                     </Link>
@@ -202,7 +196,7 @@ const LoginPage = () => {
                 <div>
                   <Button
                     type="submit"
-                    className="w-full bg-amber-500 hover:bg-amber-600 text-white shadow-lg"
+                    className="w-full bg-[#F5C518] hover:bg-[#e0b216] text-black font-semibold shadow-lg"
                     disabled={busy !== null}
                   >
                     {busy === 'password' ? '…' : t('login.submit')}
@@ -248,23 +242,9 @@ const LoginPage = () => {
               )}
             </>
           )}
-
-          {showSignUpLink && (
-            <div className="mt-6 text-center">
-              <p className="text-white/80">
-                {t('login.noAccount')}{' '}
-                <Link
-                  to="/register"
-                  className="text-amber-300 hover:text-amber-200 underline"
-                >
-                  {t('login.signUp')}
-                </Link>
-              </p>
-            </div>
-          )}
-        </div>
+</div>
       </div>
-      <PublicFooter />
+      
     </div>
   );
 };

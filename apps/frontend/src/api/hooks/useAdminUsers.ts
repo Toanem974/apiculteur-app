@@ -152,7 +152,7 @@ export const useSetUserRole = () => {
   const refresh = useRefreshUsers();
   return useMutation({
     mutationFn: ({ userId, role }: { userId: string; role: UserRole }) =>
-      // Hive Pal's roles are upper-case; Better Auth's client types only list
+      // De la Fleur Au Miel's roles are upper-case; Better Auth's client types only list
       // its default lower-case ones.
       unwrapAuth(
         authClient.admin.setRole({ userId, role: role as 'admin' | 'user' }),

@@ -1,5 +1,5 @@
 /**
- * Server entry. Hive Pal runs with `ssr: false`, so this only executes at build
+ * Server entry. De la Fleur Au Miel runs with `ssr: false`, so this only executes at build
  * time (and in `react-router dev`): once for the SPA shell and once per
  * prerendered public page × language.
  *

@@ -21,9 +21,9 @@ import { useRestorePreferredLanguage } from '@/lib/i18n-client';
 import { DEFAULT_LANGUAGE, isSupportedLanguage } from '@/utils/language-utils';
 import './index.css';
 
-const SITE_TITLE = 'Hive Pal - Modern Beekeeping Management Software';
+const SITE_TITLE = 'De la Fleur Au Miel';
 const SITE_DESCRIPTION =
-  'Manage your beehives efficiently with Hive Pal. Track inspections, monitor hive health, manage harvests, and optimize your beekeeping operations with our comprehensive digital platform.';
+  'Manage your beehives efficiently with De la Fleur Au Miel. Track inspections, monitor hive health, manage harvests, and optimize your beekeeping operations with our comprehensive digital platform.';
 
 // Applies the saved theme before first paint to avoid a light/dark flash
 // (mirrors ThemeProvider: storageKey 'vite-ui-theme', default light).
@@ -63,25 +63,25 @@ export function meta(): MetaDescriptor[] {
       content:
         'beekeeping, hive management, apiary software, bee colony tracking, hive inspection, honey harvest, beekeeping app, apiary management',
     },
-    { name: 'author', content: 'Hive Pal' },
+    { name: 'author', content: 'De la Fleur Au Miel' },
     { property: 'og:type', content: 'website' },
     { property: 'og:url', content: 'https://hivepal.app/' },
     { property: 'og:title', content: SITE_TITLE },
     {
       property: 'og:description',
       content:
-        'Manage your beehives efficiently with Hive Pal. Track inspections, monitor hive health, manage harvests, and optimize your beekeeping operations.',
+        'Manage your beehives efficiently with De la Fleur Au Miel. Track inspections, monitor hive health, manage harvests, and optimize your beekeeping operations.',
     },
-    { property: 'og:image', content: 'https://hivepal.app/og-image.jpg' },
+    { property: 'og:image', content: '/icon-de-la-fleur-au-miel.svg' },
     { property: 'twitter:card', content: 'summary_large_image' },
     { property: 'twitter:url', content: 'https://hivepal.app/' },
     { property: 'twitter:title', content: SITE_TITLE },
     {
       property: 'twitter:description',
       content:
-        'Manage your beehives efficiently with Hive Pal. Track inspections, monitor hive health, and optimize your beekeeping operations.',
+        'Manage your beehives efficiently with De la Fleur Au Miel. Track inspections, monitor hive health, and optimize your beekeeping operations.',
     },
-    { property: 'twitter:image', content: 'https://hivepal.app/og-image.jpg' },
+    { property: 'twitter:image', content: '/icon-de-la-fleur-au-miel.svg' },
     { tagName: 'link', rel: 'canonical', href: 'https://hivepal.app/' },
   ];
 }
@@ -107,18 +107,20 @@ export function Layout({ children }: { children: ReactNode }) {
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
         <Meta />
         <Links />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Great+Vibes&display=swap" />
 
         {/* PWA */}
-        <meta name="theme-color" content="#f59e0b" />
+        <meta name="theme-color" content="#0B0B0B" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
-        <meta name="apple-mobile-web-app-title" content="Hive Pal" />
+        <meta name="apple-mobile-web-app-title" content="De la Fleur Au Miel" />
         <meta
           name="apple-mobile-web-app-status-bar-style"
           content="black-translucent"
         />
         <meta name="mobile-web-app-capable" content="yes" />
-        <meta name="application-name" content="Hive Pal" />
-        <meta name="msapplication-TileColor" content="#f59e0b" />
+        <meta name="application-name" content="De la Fleur Au Miel" />
+        <meta name="msapplication-TileColor" content="#0B0B0B" />
 
         {/* Favicon */}
         <link

@@ -1,7 +1,7 @@
 /**
  * Builders for the schema.org JSON-LD nodes shared by the public tool pages.
  * Every tool page describes itself as a free `WebApplication` published by
- * Hive Pal and most add a `HowTo`; keeping the boilerplate here means a page
+ * De la Fleur Au Miel and most add a `HowTo`; keeping the boilerplate here means a page
  * only spells out what is specific to it (name, path, description, steps).
  */
 
@@ -9,7 +9,7 @@ export const SITE_URL = 'https://hivepal.app';
 
 const PUBLISHER = {
   '@type': 'Organization',
-  name: 'Hive Pal',
+  name: 'De la Fleur Au Miel',
   url: SITE_URL,
 } as const;
 
@@ -34,7 +34,7 @@ interface WebApplicationInput {
   readonly kind: ToolKind;
 }
 
-/** `WebApplication` node for a free Hive Pal tool page. */
+/** `WebApplication` node for a free De la Fleur Au Miel tool page. */
 export function buildWebApplicationJsonLd({
   name,
   path,

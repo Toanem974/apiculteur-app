@@ -1,3 +1,4 @@
+import { BrandLogo } from '@/components/brand/brand-logo';
 import { Link, Outlet, useLocation, useNavigate } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { Image, PanelLeft, EyeOff } from 'lucide-react';
@@ -51,15 +52,14 @@ const DashboardLayout = () => {
     <>
       <AppSidebar />
       <SidebarInset>
-        <header className="bg-accent p-4">
+        <header className="bg-[#0B0B0B] text-white border-b-2 border-[#F5C518] p-4">
           <div className="flex items-center gap-4">
             <SidebarTrigger className="-ml-1" />
             <Separator orientation="vertical" className="mr-2 h-4" />
             {/* Logo/Title */}
             <h1 className="text-xl font-semibold">
-              <Link to="/" className="flex items-center gap-3 text-foreground">
-                <img className="w-10" src="/hive-pal-logo.png" alt="" />
-                {t('navigation.brand')}
+              <Link to="/" className="flex items-center gap-3 text-white" aria-label={t('navigation.brand')}>
+                <BrandLogo className="h-10 w-auto" />
               </Link>
             </h1>
             <div className="flex items-center gap-4 grow justify-end">
@@ -76,7 +76,7 @@ const DashboardLayout = () => {
                 </TooltipTrigger>
                 <TooltipContent>{imageModeLabel}</TooltipContent>
               </Tooltip>
-              <Button variant="outline" onClick={handleLogout}>
+              <Button variant="outline" className="bg-transparent border-[#F5C518] text-[#F5C518] hover:bg-[#F5C518] hover:text-black" onClick={handleLogout}>
                 {t('actions.logout')}
               </Button>
             </div>

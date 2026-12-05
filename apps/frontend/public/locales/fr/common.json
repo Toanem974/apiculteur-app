@@ -48,7 +48,7 @@
     "viewProject": "Voir le projet",
     "shareProject": "Partager le projet",
     "deleteProject": "Supprimer le projet",
-    "brand": "Hive Pal"
+    "brand": "De la Fleur Au Miel"
   },
   "actions": {
     "save": "Enregistrer",
@@ -114,7 +114,7 @@
     "notificationsComingSoon": "La fonctionnalité de notifications arrive bientôt"
   },
   "releaseNotes": {
-    "title": "Nouveautés dans HivePal",
+    "title": "Nouveautés dans De la Fleur Au Miel",
     "version": "Version {{version}}",
     "released": "Publié le {{date}}",
     "newVersionAvailable": "Une nouvelle version v{{version}} est disponible !",
@@ -186,7 +186,7 @@
     "sso": "Authentification unique (SSO)",
     "linkedAccounts": {
       "title": "Comptes associés",
-      "description": "Autres comptes que vous pouvez utiliser pour vous connecter à Hive Pal",
+      "description": "Autres comptes que vous pouvez utiliser pour vous connecter à De la Fleur Au Miel",
       "linked": "Associé",
       "notLinked": "Non associé",
       "link": "Associer",
@@ -202,7 +202,7 @@
     "time12h": "12 heures (5:00 PM)",
     "newsletter": {
       "title": "Actualités du produit",
-      "description": "Recevez ponctuellement des e-mails sur les nouveautés de Hive Pal et des conseils apicoles. Les modifications prennent effet immédiatement.",
+      "description": "Recevez ponctuellement des e-mails sur les nouveautés de De la Fleur Au Miel et des conseils apicoles. Les modifications prennent effet immédiatement.",
       "label": "M'envoyer les actualités du produit",
       "subscribed": "Vous recevrez les actualités du produit.",
       "unsubscribed": "Vous ne recevrez plus les actualités du produit.",
@@ -285,7 +285,7 @@
   },
   "feedback": {
     "title": "Envoyer un retour",
-    "description": "Votre avis compte ! Aidez-nous à améliorer HivePal en partageant vos idées, en signalant des bugs ou en suggérant de nouvelles fonctionnalités.",
+    "description": "Votre avis compte ! Aidez-nous à améliorer De la Fleur Au Miel en partageant vos idées, en signalant des bugs ou en suggérant de nouvelles fonctionnalités.",
     "sendFeedback": "Envoyer un retour",
     "type": "Type de retour",
     "selectType": "Sélectionner un type de retour",
@@ -637,7 +637,7 @@
       ]
     },
     "meta": {
-      "title": "Calculateur de sirop de sucre pour apiculteurs — Hive Pal",
+      "title": "Calculateur de sirop de sucre pour apiculteurs — De la Fleur Au Miel",
       "description": "Calculateur gratuit de sirop de sucre pour apiculteurs. Calculez précisément les quantités de sucre et d'eau pour des sirops 1:1, 3:2 ou 2:1, quelle que soit la taille du récipient, en unités métriques ou impériales.",
       "ogDescription": "Calculateur gratuit de sirop de sucre pour abeilles. Obtenez les quantités précises de sucre et d'eau pour des ratios 1:1, 3:2 ou 2:1, quelle que soit la taille du récipient.",
       "appName": "Calculateur de sirop de sucre",
@@ -739,7 +739,7 @@
       ]
     },
     "meta": {
-      "title": "Cycle de développement du couvain d'abeille — Hive Pal",
+      "title": "Cycle de développement du couvain d'abeille — De la Fleur Au Miel",
       "description": "Cycle gratuit de développement du couvain des reines, ouvrières et mâles. Visualisez chaque stade (œuf, larve, nymphe, adulte) avec sa durée en jours et prévoyez les dates d'operculation ou d'émergence à partir de n'importe quelle date de départ.",
       "ogDescription": "Visualisez les stades de développement du couvain des reines, ouvrières et mâles, avec leurs durées et les dates prévisionnelles.",
       "appName": "Cycle de développement du couvain d'abeille",
@@ -951,7 +951,7 @@
         ]
       },
       "meta": {
-        "title": "Méthode Demaree : guide et planificateur de maîtrise de l'essaimage — Hive Pal",
+        "title": "Méthode Demaree : guide et planificateur de maîtrise de l'essaimage — De la Fleur Au Miel",
         "description": "Guide de référence gratuit et planificateur d'inspections pour la méthode Demaree de maîtrise de l'essaimage. Prérequis, instructions pas à pas, calendrier de suivi et avantages/inconvénients pour les apiculteurs.",
         "ogDescription": "Méthode Demaree pas à pas pour maîtriser l'essaimage des abeilles, avec calendrier de suivi et planificateur d'inspections.",
         "appName": "Guide et planificateur de la méthode Demaree",
@@ -1285,7 +1285,7 @@
         }
       },
       "meta": {
-        "title": "Division Pagden : guide et planificateur de maîtrise de l'essaimage — Hive Pal",
+        "title": "Division Pagden : guide et planificateur de maîtrise de l'essaimage — De la Fleur Au Miel",
         "description": "Guide de référence gratuit et planificateur d'inspections pour la division Pagden. Prérequis, instructions pas à pas, calendrier de suivi et avantages/inconvénients pour les apiculteurs.",
         "ogDescription": "Méthode de division Pagden pas à pas pour maîtriser l'essaimage des abeilles, avec calendrier de suivi et planificateur d'inspections.",
         "appName": "Guide et planificateur de la division Pagden",
@@ -1534,7 +1534,7 @@
         }
       },
       "meta": {
-        "title": "Essaim artificiel : guide et planificateur de maîtrise de l'essaimage — Hive Pal",
+        "title": "Essaim artificiel : guide et planificateur de maîtrise de l'essaimage — De la Fleur Au Miel",
         "description": "Guide de référence gratuit et planificateur d'inspections pour la méthode de l'essaim artificiel. Prérequis, instructions pas à pas, calendrier de suivi et avantages/inconvénients pour les apiculteurs.",
         "ogDescription": "Méthode de l'essaim artificiel pas à pas pour maîtriser l'essaimage lorsque la reine est introuvable, avec calendrier de suivi et planificateur d'inspections.",
         "appName": "Guide et planificateur de la méthode de l'essaim artificiel",
@@ -1581,7 +1581,7 @@
     },
     "intro": "Guides pratiques gratuits pour maîtriser l'essaimage des colonies d'abeilles. Comparez des méthodes éprouvées comme la méthode Demaree, planifiez les inspections de suivi et réduisez le risque de perdre des colonies par essaimage pendant la période intense du printemps.",
     "meta": {
-      "title": "Méthodes de maîtrise de l'essaimage des abeilles — Hive Pal",
+      "title": "Méthodes de maîtrise de l'essaimage des abeilles — De la Fleur Au Miel",
       "description": "Guides de référence gratuits sur les méthodes de maîtrise de l'essaimage. Comparez les techniques Demaree, Pagden et de l'essaim artificiel, et planifiez les inspections de suivi.",
       "ogDescription": "Comparez des méthodes éprouvées de maîtrise de l'essaimage des abeilles et planifiez les inspections de suivi.",
       "collectionName": "Méthodes de maîtrise de l'essaimage des abeilles",
@@ -1632,7 +1632,7 @@
         }
       },
       "meta": {
-        "title": "Outils apicoles gratuits — Hive Pal",
+        "title": "Outils apicoles gratuits — De la Fleur Au Miel",
         "description": "Calculateurs et guides de référence gratuits et open source pour les apiculteurs. Calculateur de sirop de sucre, cycle de développement du couvain et méthodes de maîtrise de l'essaimage.",
         "ogDescription": "Calculateurs et guides de référence gratuits pour les apiculteurs, sans inscription."
       },
@@ -1664,13 +1664,13 @@
       "github": "GitHub",
       "signIn": "Se connecter",
       "createAccount": "Créer un compte",
-      "copyright": "© 2025 Hive Pal · Licence MIT",
+      "copyright": "© 2025 De la Fleur Au Miel · Licence MIT",
       "builtWith": "Conçu avec soin pour les apiculteurs du monde entier."
     },
     "ai": {
       "eyebrow": "Voix et IA",
       "title": "Inspectez à la voix,<br/><accent>pas au clavier</accent>.",
-      "lede": "Hive Pal enregistre l'audio pendant les inspections, le transcrit automatiquement et utilise l'IA pour préparer des notes structurées. Les tâches fastidieuses sont ainsi effectuées pendant que vous êtes encore au rucher.",
+      "lede": "De la Fleur Au Miel enregistre l'audio pendant les inspections, le transcrit automatiquement et utilise l'IA pour préparer des notes structurées. Les tâches fastidieuses sont ainsi effectuées pendant que vous êtes encore au rucher.",
       "items": {
         "record": {
           "title": "Enregistrer à la ruche",
@@ -1686,7 +1686,7 @@
         },
         "mcp": {
           "title": "Utilisez votre propre assistant",
-          "body": "Connectez Claude ou un autre assistant compatible MCP à votre Hive Pal. Demandez quelles ruches doivent être inspectées ou faites-lui enregistrer un nourrissement, après vous être connecté et avoir autorisé l'accès."
+          "body": "Connectez Claude ou un autre assistant compatible MCP à votre De la Fleur Au Miel. Demandez quelles ruches doivent être inspectées ou faites-lui enregistrer un nourrissement, après vous être connecté et avoir autorisé l'accès."
         }
       },
       "assuranceLead": "Vos enregistrements, vos modèles.",
@@ -1695,9 +1695,9 @@
     },
     "landing": {
       "meta": {
-        "title": "Hive Pal — Logiciel de gestion apicole avec intelligence artificielle",
-        "description": "Gérez efficacement vos ruches avec Hive Pal. Enregistrez des notes vocales au rucher et laissez l'IA transcrire vos enregistrements et préparer vos comptes rendus d'inspection. Open source, auto-hébergeable et gratuit pour les premiers utilisateurs.",
-        "ogTitle": "Hive Pal — Logiciel de gestion apicole avec intelligence artificielle",
+        "title": "De la Fleur Au Miel — Logiciel de gestion apicole avec intelligence artificielle",
+        "description": "Gérez efficacement vos ruches avec De la Fleur Au Miel. Enregistrez des notes vocales au rucher et laissez l'IA transcrire vos enregistrements et préparer vos comptes rendus d'inspection. Open source, auto-hébergeable et gratuit pour les premiers utilisateurs.",
+        "ogTitle": "De la Fleur Au Miel — Logiciel de gestion apicole avec intelligence artificielle",
         "ogDescription": "Plateforme apicole gratuite et open source avec inspections vocales assistées par IA. Enregistrez des notes audio au rucher et laissez l'IA préparer automatiquement vos comptes rendus."
       },
       "hero": {
@@ -1735,12 +1735,12 @@
       },
       "run": {
         "label": "Modes d'utilisation",
-        "title": "Auto-hébergez Hive Pal ou <accent>confiez-nous son hébergement</accent>.",
-        "lede": "Deux façons d'utiliser Hive Pal : toutes deux gratuites et basées sur le même code open source.",
+        "title": "Auto-hébergez De la Fleur Au Miel ou <accent>confiez-nous son hébergement</accent>.",
+        "lede": "Deux façons d'utiliser De la Fleur Au Miel : toutes deux gratuites et basées sur le même code open source.",
         "selfHosted": {
           "title": "Auto-hébergé",
           "badge": "Gratuit, pour toujours",
-          "body": "Gardez le contrôle total de vos données et de votre infrastructure. Installez Hive Pal sur votre propre serveur, votre ordinateur portable, un Raspberry Pi ou tout autre appareil adapté.",
+          "body": "Gardez le contrôle total de vos données et de votre infrastructure. Installez De la Fleur Au Miel sur votre propre serveur, votre ordinateur portable, un Raspberry Pi ou tout autre appareil adapté.",
           "items": [
             "Licence MIT : consultez le code, créez une version dérivée et distribuez-la",
             "Hébergement partout où Docker fonctionne",
@@ -1791,7 +1791,7 @@
         }
       },
       "cta": {
-        "title": "<accent>Essayez</accent> Hive Pal.",
+        "title": "<accent>Essayez</accent> De la Fleur Au Miel.",
         "lede": "Inscrivez-vous à la version hébergée ou téléchargez le code source pour l'installer vous-même. Dans les deux cas, c'est gratuit.",
         "signup": "S'inscrire gratuitement",
         "github": "Voir sur GitHub"
@@ -1799,15 +1799,15 @@
     },
     "features": {
       "meta": {
-        "title": "Fonctionnalités — Tout ce que Hive Pal propose aux apiculteurs",
-        "description": "Découvrez toutes les fonctionnalités de Hive Pal : inspections vocales assistées par IA et transcription automatique, gestion des ruches et des reines, inspections groupées, planification et rapports, suivi des récoltes, collaboration et logiciel open source auto-hébergeable qui privilégie la confidentialité.",
-        "ogTitle": "Fonctionnalités de Hive Pal — Inspections vocales IA et gestion apicole",
-        "ogDescription": "Inspections vocales assistées par IA, gestion des ruches et des reines, planification, rapports, collaboration et auto-hébergement open source. Découvrez tout ce que Hive Pal propose."
+        "title": "Fonctionnalités — Tout ce que De la Fleur Au Miel propose aux apiculteurs",
+        "description": "Découvrez toutes les fonctionnalités de De la Fleur Au Miel : inspections vocales assistées par IA et transcription automatique, gestion des ruches et des reines, inspections groupées, planification et rapports, suivi des récoltes, collaboration et logiciel open source auto-hébergeable qui privilégie la confidentialité.",
+        "ogTitle": "Fonctionnalités de De la Fleur Au Miel — Inspections vocales IA et gestion apicole",
+        "ogDescription": "Inspections vocales assistées par IA, gestion des ruches et des reines, planification, rapports, collaboration et auto-hébergement open source. Découvrez tout ce que De la Fleur Au Miel propose."
       },
       "hero": {
         "eyebrow": "Tout au même endroit",
         "title": "Tout ce qu'il vous faut pour <accent>gérer vos colonies</accent>.",
-        "lede": "Hive Pal rassemble dans une seule plateforme open source les inspections vocales assistées par IA, les dossiers des colonies et des reines, la planification, les rapports et les outils de collaboration. L'utilisation est gratuite et vous pouvez l'héberger vous-même.",
+        "lede": "De la Fleur Au Miel rassemble dans une seule plateforme open source les inspections vocales assistées par IA, les dossiers des colonies et des reines, la planification, les rapports et les outils de collaboration. L'utilisation est gratuite et vous pouvez l'héberger vous-même.",
         "ctaSignup": "S'inscrire — c'est gratuit",
         "ctaSelfHost": "Auto-héberger",
         "tagline": "Licence MIT · auto-hébergeable · priorité à la voix"
@@ -1928,7 +1928,7 @@
         "data": {
           "label": "Vos données, vos règles",
           "title": "Open source, privé et portable",
-          "lede": "Hive Pal est un logiciel libre que vous pouvez héberger vous-même : vos dossiers restent les vôtres.",
+          "lede": "De la Fleur Au Miel est un logiciel libre que vous pouvez héberger vous-même : vos dossiers restent les vôtres.",
           "items": {
             "openSource": {
               "title": "Open source (MIT)",
@@ -1936,7 +1936,7 @@
             },
             "selfHostable": {
               "title": "Auto-hébergeable",
-              "body": "Exécutez Hive Pal partout où Docker fonctionne : sur un serveur, un ordinateur portable ou un Raspberry Pi. La version hébergée utilise le même code."
+              "body": "Exécutez De la Fleur Au Miel partout où Docker fonctionne : sur un serveur, un ordinateur portable ou un Raspberry Pi. La version hébergée utilise le même code."
             },
             "importExport": {
               "title": "Importation et exportation",
@@ -1948,7 +1948,7 @@
             },
             "multilingual": {
               "title": "Multilingue",
-              "body": "Utilisez Hive Pal dans votre langue. Les traductions communautaires sont gérées via Weblate et s'enrichissent au fil du temps."
+              "body": "Utilisez De la Fleur Au Miel dans votre langue. Les traductions communautaires sont gérées via Weblate et s'enrichissent au fil du temps."
             },
             "pwa": {
               "title": "Installable et utilisable hors ligne",
@@ -1960,7 +1960,7 @@
       "tools": {
         "label": "Sans inscription",
         "title": "Des outils gratuits utilisables dès maintenant",
-        "lede": "Des calculateurs et planificateurs utilisables dans votre navigateur, sans compte. Découvrez la façon dont Hive Pal aborde la gestion apicole.",
+        "lede": "Des calculateurs et planificateurs utilisables dans votre navigateur, sans compte. Découvrez la façon dont De la Fleur Au Miel aborde la gestion apicole.",
         "seeAll": "Voir tous les outils"
       },
       "cta": {
@@ -1970,7 +1970,7 @@
         "github": "Voir sur GitHub"
       }
     },
-    "brand": "Hive Pal"
+    "brand": "De la Fleur Au Miel"
   },
   "feedTypes": {
     "title": "Types de nourrissement",
@@ -2055,7 +2055,7 @@
       "hive": "Cette ruche",
       "legacy": "Anciens paramètres de nourrissement d'automne",
       "apiary": "Le rucher",
-      "default": "Paramètres par défaut de Hive Pal"
+      "default": "Paramètres par défaut de De la Fleur Au Miel"
     },
     "inheritedHint": "Ces saisons proviennent du rucher. Personnalisez-les pour modifier les dates, le nourrissement ou les intervalles d'inspection de cette ruche.",
     "customHint": "Ces saisons s'appliquent uniquement à cette ruche. Réinitialisez-les pour que la ruche hérite à nouveau des saisons du rucher.",
@@ -2095,7 +2095,7 @@
         "langstroth": "Langstroth",
         "dadant": "Dadant"
       },
-      "customHint": "Saisissez les dimensions de la face du cadre. Hive Pal calcule les valeurs par huitième pour les abeilles, les mâles, les cellules de couvain, le pollen et les réserves à partir du format Zander, en appliquant un coefficient fondé sur la surface du cadre.",
+      "customHint": "Saisissez les dimensions de la face du cadre. De la Fleur Au Miel calcule les valeurs par huitième pour les abeilles, les mâles, les cellules de couvain, le pollen et les réserves à partir du format Zander, en appliquant un coefficient fondé sur la surface du cadre.",
       "customWidth": "Largeur (mm)",
       "customHeight": "Hauteur (mm)",
       "customDerived": "Calculé à partir du format Zander ({{dimensions}}), avec une surface multipliée par {{ratio}}. Les valeurs calculées pour chaque 1/8 sont affichées dans la fiche de référence."
@@ -2246,7 +2246,7 @@
       }
     },
     "meta": {
-      "title": "Calculateur de force de colonie selon la méthode de Liebefeld — Hive Pal",
+      "title": "Calculateur de force de colonie selon la méthode de Liebefeld — De la Fleur Au Miel",
       "description": "Calculateur gratuit selon la méthode de Liebefeld. Estimez la population d'abeilles, les cellules de couvain, les réserves de pollen et de nourriture en comptant les huitièmes de rayon, avec les repères d'évaluation saisonnière du Dr Pia Aumeier.",
       "ogDescription": "Estimez la force d'une colonie avec la méthode de Liebefeld : abeilles, couvain, pollen et réserves à partir du comptage des huitièmes de rayon, avec une évaluation saisonnière.",
       "appName": "Calculateur de force de colonie selon la méthode de Liebefeld",
@@ -2529,7 +2529,7 @@
       "sourceBody": "Méthode conçue par le Dr Pia Aumeier, développée avec le Dr Gerhard Liebig et le Dr Otto Boecking à l'Université de la Ruhr à Bochum dans le cadre du projet « Imkerberatung NRW » ; méthode « diviser et traiter » publiée dans le Deutsches Bienen-Journal (DNB 07/2017)."
     },
     "meta": {
-      "title": "Plan de lutte contre le varroa : calendrier pour colonies de production et nucléi — Hive Pal",
+      "title": "Plan de lutte contre le varroa : calendrier pour colonies de production et nucléi — De la Fleur Au Miel",
       "description": "Calendrier gratuit de traitements contre le varroa sur toute la saison pour les colonies de production et les nucléi. Seuils de chute des varroas, retrait du couvain de mâles, calendrier des traitements à l'acide formique et oxalique, et méthode « diviser et traiter » expliqués pas à pas.",
       "ogDescription": "Quand traiter chaque type de colonie contre le varroa : calendrier fondé sur des seuils et méthode « diviser et traiter ».",
       "appName": "Plan de lutte contre le varroa pour colonies de production et nucléi",
@@ -2705,10 +2705,10 @@
   },
   "releasesPage": {
     "meta": {
-      "title": "Notes de version - Hive Pal",
-      "description": "Suivez les dernières fonctionnalités de Hive Pal, ses améliorations et ses corrections de bugs. Découvrez les nouveautés de chaque version."
+      "title": "Notes de version - De la Fleur Au Miel",
+      "description": "Suivez les dernières fonctionnalités de De la Fleur Au Miel, ses améliorations et ses corrections de bugs. Découvrez les nouveautés de chaque version."
     },
-    "brand": "Hive Pal",
+    "brand": "De la Fleur Au Miel",
     "openSource": "Open source",
     "home": "Accueil",
     "github": "GitHub",
@@ -2716,7 +2716,7 @@
     "startFree": "Commencer gratuitement",
     "backToHome": "Retour à l'accueil",
     "title": "Notes de version",
-    "intro": "Suivez les dernières fonctionnalités, améliorations et corrections de bugs de Hive Pal. Suivez notre développement sur <githubLink>GitHub</githubLink>.",
+    "intro": "Suivez les dernières fonctionnalités, améliorations et corrections de bugs de De la Fleur Au Miel. Suivez notre développement sur <githubLink>GitHub</githubLink>.",
     "versionBadge": "v{{version}}",
     "latest": "Dernière version",
     "empty": "Aucune note de version disponible.",
@@ -2724,7 +2724,7 @@
       "tagline": "Plateforme gratuite et open source de gestion apicole. Pour une apiculture plus simple, plus productive et plus agréable.",
       "documentation": "Documentation",
       "reportIssue": "Signaler un problème",
-      "copyright": "© 2025 Hive Pal. Publié sous licence MIT. Tous droits réservés."
+      "copyright": "© 2025 De la Fleur Au Miel. Publié sous licence MIT. Tous droits réservés."
     }
   },
   "breadcrumbs": {
@@ -2734,13 +2734,13 @@
     "harvestFrom": "Récolte du {{date}}"
   },
   "pageTitles": {
-    "home": "Hive Pal - Logiciel moderne de gestion apicole"
+    "home": "De la Fleur Au Miel - Logiciel moderne de gestion apicole"
   },
   "errorPage": {
     "notFound": {
       "title": "Page introuvable",
       "message": "Nous n'avons pas trouvé la page que vous recherchez.",
-      "pageTitle": "Page introuvable - Hive Pal",
+      "pageTitle": "Page introuvable - De la Fleur Au Miel",
       "heading": "Introuvable"
     },
     "heading": "Erreur",
@@ -2752,8 +2752,8 @@
     "persists": "Si le problème persiste, vérifiez votre connexion Internet ou réessayez plus tard."
   },
   "publicLayout": {
-    "brand": "Hive Pal",
-    "logoAlt": "Logo Hive Pal",
+    "brand": "De la Fleur Au Miel",
+    "logoAlt": "Logo De la Fleur Au Miel",
     "openSource": "Open source",
     "liebefelder": "Méthode d'estimation de Liebefeld",
     "docs": "Documentation",
@@ -2766,7 +2766,7 @@
     "releaseNotes": "Notes de version",
     "github": "GitHub",
     "privacyPolicy": "Politique de confidentialité",
-    "copyright": "© {{year}} Hive Pal. Publié sous licence MIT."
+    "copyright": "© {{year}} De la Fleur Au Miel. Publié sous licence MIT."
   },
   "frameSizeToasts": {
     "submitted": "Format de cadre envoyé pour examen",

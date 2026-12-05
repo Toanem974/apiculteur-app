@@ -42,7 +42,7 @@
     "refresh": "Refresh",
     "refreshing": "Refreshing…",
     "refreshError": "Could not refresh HiveHub data.",
-    "removeConfirm": "Remove {{name}} from your HivePal account? You can add it again with the claim code when no other users still have access.",
+    "removeConfirm": "Remove {{name}} from your De la Fleur Au Miel account? You can add it again with the claim code when no other users still have access.",
     "removeSuccess": "HiveHub device removed from your account.",
     "removeSuccessShared": "You no longer have access to this HiveHub device. Other users still have it, so its claim code stays in use.",
     "releaseConfirm": "Release {{name}} completely? Every user loses access and the device becomes claimable again with its claim code. Readings are kept.",
@@ -88,15 +88,15 @@
     "hiveNamePlaceholder": "Select or type a hive name",
     "save": "Save hives",
     "success": "Hive slots saved to HiveHub.",
-    "slotsDescription": "Name each hive slot and link it to a HivePal hive. The link lets inspections, the hive page and alert emails know which colony a slot is. A green dot marks slots the hub currently reports.",
+    "slotsDescription": "Name each hive slot and link it to a De la Fleur Au Miel hive. The link lets inspections, the hive page and alert emails know which colony a slot is. A green dot marks slots the hub currently reports.",
     "mapSlot": "Map slot {{slot}}",
     "add": "Add",
     "reporting": "Reported by the hub",
     "unknownHive": "Hive not found",
     "mappedCount": "{{count}}/{{total}} slots mapped",
     "dialogTitle": "Hive slot {{slot}}",
-    "dialogDescription": "Link the slot to one of your HivePal hives and choose the name HiveHub shows for it.",
-    "linkedHive": "HivePal hive",
+    "dialogDescription": "Link the slot to one of your De la Fleur Au Miel hives and choose the name HiveHub shows for it.",
+    "linkedHive": "De la Fleur Au Miel hive",
     "notLinked": "Not linked",
     "linkHint": "Linking survives renaming the hive. Picking a hive fills in its name if the name is empty.",
     "displayName": "Display name",
@@ -120,7 +120,7 @@
     "accessRevoked": "Access revoked.",
     "revokeAccess": "Revoke access",
     "errors": {
-      "missingEmail": "Enter the email address of an existing HivePal user."
+      "missingEmail": "Enter the email address of an existing De la Fleur Au Miel user."
     },
     "lastSeen": "Last check-in",
     "claimedAt": "Claimed",
@@ -807,10 +807,10 @@
       "critical": "Critical only"
     },
     "help": {
-      "schedule": "HivePal checks for new alerts every 15 minutes.",
+      "schedule": "De la Fleur Au Miel checks for new alerts every 15 minutes.",
       "once": "Each alert is emailed once when it appears, and again only if it escalates.",
       "scope": "Covers all HiveHub devices you have access to.",
-      "email": "Requires email to be configured on the HivePal server."
+      "email": "Requires email to be configured on the De la Fleur Au Miel server."
     },
     "saved": "Alert settings saved",
     "saveFailed": "Could not save the alert settings",
@@ -1084,7 +1084,7 @@
       "weight": "Weight",
       "temperature": "Temp",
       "humidity": "RH",
-      "empty": "Map HiveHub slots to HivePal hives in the device setup panel to show overview tiles here."
+      "empty": "Map HiveHub slots to De la Fleur Au Miel hives in the device setup panel to show overview tiles here."
     },
     "sensors": {
       "scale": "scale",

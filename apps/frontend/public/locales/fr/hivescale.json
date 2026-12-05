@@ -39,7 +39,7 @@
     "refresh": "Refresh",
     "refreshing": "Refreshing…",
     "refreshError": "Could not refresh HiveHub data.",
-    "removeConfirm": "Remove {{name}} from your HivePal account? You can add it again with the claim code when no other users still have access.",
+    "removeConfirm": "Remove {{name}} from your De la Fleur Au Miel account? You can add it again with the claim code when no other users still have access.",
     "removeSuccess": "HiveHub device removed from your account.",
     "removeSuccessShared": "Vous n'avez plus accès à cet appareil HiveHub. D'autres utilisateurs le conservent, son code d'association reste donc utilisé.",
     "releaseConfirm": "Libérer complètement {{name}} ? Tous les utilisateurs perdent l'accès et l'appareil peut être associé à nouveau avec son code. Les relevés sont conservés.",
@@ -85,15 +85,15 @@
     "hiveNamePlaceholder": "Select or type a hive name",
     "save": "Enregistrer les ruches",
     "success": "Emplacements de ruche enregistrés dans HiveHub.",
-    "slotsDescription": "Nommez chaque emplacement de ruche et reliez-le à une ruche HivePal. Ce lien permet aux inspections, à la page de la ruche et aux e-mails d'alerte de savoir à quelle colonie correspond un emplacement. Un point vert signale les emplacements actuellement remontés par le hub.",
+    "slotsDescription": "Nommez chaque emplacement de ruche et reliez-le à une ruche De la Fleur Au Miel. Ce lien permet aux inspections, à la page de la ruche et aux e-mails d'alerte de savoir à quelle colonie correspond un emplacement. Un point vert signale les emplacements actuellement remontés par le hub.",
     "mapSlot": "Attribuer l'emplacement {{slot}}",
     "add": "Ajouter",
     "reporting": "Remonté par le hub",
     "unknownHive": "Ruche introuvable",
     "mappedCount": "{{count}}/{{total}} emplacements attribués",
     "dialogTitle": "Emplacement de ruche {{slot}}",
-    "dialogDescription": "Reliez l'emplacement à l'une de vos ruches HivePal et choisissez le nom que HiveHub affiche pour lui.",
-    "linkedHive": "Ruche HivePal",
+    "dialogDescription": "Reliez l'emplacement à l'une de vos ruches De la Fleur Au Miel et choisissez le nom que HiveHub affiche pour lui.",
+    "linkedHive": "Ruche De la Fleur Au Miel",
     "notLinked": "Non reliée",
     "linkHint": "Le lien est conservé si la ruche est renommée. Choisir une ruche renseigne son nom si le champ est vide.",
     "displayName": "Nom affiché",
@@ -117,7 +117,7 @@
     "accessRevoked": "Access revoked.",
     "revokeAccess": "Revoke access",
     "errors": {
-      "missingEmail": "Enter the email address of an existing HivePal user."
+      "missingEmail": "Enter the email address of an existing De la Fleur Au Miel user."
     },
     "lastSeen": "Dernière connexion",
     "claimedAt": "Associé le",
@@ -814,10 +814,10 @@
       "critical": "Critique uniquement"
     },
     "help": {
-      "schedule": "HivePal vérifie les nouvelles alertes toutes les 15 minutes.",
+      "schedule": "De la Fleur Au Miel vérifie les nouvelles alertes toutes les 15 minutes.",
       "once": "Chaque alerte est envoyée une fois lorsqu'elle apparaît, puis de nouveau uniquement si elle s'aggrave.",
       "scope": "Couvre tous les appareils HiveHub auxquels vous avez accès.",
-      "email": "Nécessite que l'e-mail soit configuré sur le serveur HivePal."
+      "email": "Nécessite que l'e-mail soit configuré sur le serveur De la Fleur Au Miel."
     },
     "saved": "Réglages des alertes enregistrés",
     "saveFailed": "Impossible d'enregistrer les réglages des alertes",
@@ -1099,7 +1099,7 @@
       "weight": "Poids",
       "temperature": "Temp.",
       "humidity": "HR",
-      "empty": "Attribuez les emplacements HiveHub à des ruches HivePal dans le panneau de configuration de l'appareil pour afficher ici les tuiles de vue d'ensemble."
+      "empty": "Attribuez les emplacements HiveHub à des ruches De la Fleur Au Miel dans le panneau de configuration de l'appareil pour afficher ici les tuiles de vue d'ensemble."
     },
     "sensors": {
       "scale": "balance",

@@ -1,7 +1,7 @@
 {
   "title": "Privacy Policy",
   "back": "Back",
-  "intro": "This policy explains what personal data HRVN s.r.o. processes when you visit hivepal.app, create an account or use Hive Pal, and what rights you have.",
+  "intro": "This policy explains what personal data HRVN s.r.o. processes when you visit hivepal.app, create an account or use De la Fleur Au Miel, and what rights you have.",
   "operator": "We process personal data in accordance with Regulation (EU) 2016/679 (the GDPR) and Slovak Act No. 18/2018 Coll. on the protection of personal data, as amended. The operator of this website is HRVN s.r.o.",
   "controller": {
     "title": "Controller and contact",
@@ -20,7 +20,7 @@
     },
     "signIn": {
       "title": "Signing in with Google or Facebook",
-      "content": "If you choose to sign in with Google or Facebook, that provider confirms your identity and sends us your name, email address and account identifier; we do not receive your password or any other data from that account. The provider learns that you signed in to Hive Pal and processes this under its own privacy policy. We use the data to create and secure your account (Art. 6(1)(b) GDPR)."
+      "content": "If you choose to sign in with Google or Facebook, that provider confirms your identity and sends us your name, email address and account identifier; we do not receive your password or any other data from that account. The provider learns that you signed in to De la Fleur Au Miel and processes this under its own privacy policy. We use the data to create and secure your account (Art. 6(1)(b) GDPR)."
     },
     "analytics": {
       "title": "Website analytics",
@@ -70,7 +70,7 @@
   },
   "children": {
     "title": "Children",
-    "content": "Hive Pal is not intended for children. You must be at least 16 years old to create an account. If you believe a child under 16 has given us personal data, write to info@hivepal.app and we will delete it."
+    "content": "De la Fleur Au Miel is not intended for children. You must be at least 16 years old to create an account. If you believe a child under 16 has given us personal data, write to info@hivepal.app and we will delete it."
   },
   "security": {
     "title": "Security",
@@ -87,7 +87,7 @@
   },
   "illegalContent": {
     "title": "Reporting illegal content",
-    "content": "Content you upload is private to your apiaries and is not published. If you nevertheless come across content in Hive Pal that you believe is illegal — for example through a share link — report it to info@hivepal.app, the single point of contact under the EU Digital Services Act. Tell us where the content is and why you believe it is illegal; we will review the report, act on it without undue delay and let you know the outcome. Authorities can use the same address, in English or Slovak."
+    "content": "Content you upload is private to your apiaries and is not published. If you nevertheless come across content in De la Fleur Au Miel that you believe is illegal — for example through a share link — report it to info@hivepal.app, the single point of contact under the EU Digital Services Act. Tell us where the content is and why you believe it is illegal; we will review the report, act on it without undue delay and let you know the outcome. Authorities can use the same address, in English or Slovak."
   },
   "contact": {
     "title": "Contact",
@@ -100,7 +100,7 @@
   },
   "dataDeletion": {
     "title": "Data Deletion",
-    "intro": "You can delete your Hive Pal account and all data associated with it at any time. This includes the data we received when you signed in with Facebook or Google: your name, email address and account identifier.",
+    "intro": "You can delete your De la Fleur Au Miel account and all data associated with it at any time. This includes the data we received when you signed in with Facebook or Google: your name, email address and account identifier.",
     "inApp": {
       "title": "Delete your account in the app",
       "content": "Sign in, open Settings and choose “{{action}}”. Your account and all data you own (apiaries, hives, inspections, photos and linked sign-in accounts) are deleted immediately and cannot be restored.",
@@ -109,19 +109,19 @@
     "byEmail": {
       "title": "Request deletion by email",
       "content": "If you can no longer sign in, send a deletion request to",
-      "details": "Send it from the email address of your Hive Pal account, or tell us which address the account uses. We delete the account and all associated data within 30 days and confirm by email."
+      "details": "Send it from the email address of your De la Fleur Au Miel account, or tell us which address the account uses. We delete the account and all associated data within 30 days and confirm by email."
     },
     "facebook": {
-      "title": "Removing Hive Pal from Facebook",
-      "content": "On Facebook you can also remove Hive Pal under Settings & privacy → Settings → Apps and websites. This stops Facebook from sharing data with Hive Pal, but does not delete your Hive Pal account. Use one of the options above for that."
+      "title": "Removing De la Fleur Au Miel from Facebook",
+      "content": "On Facebook you can also remove De la Fleur Au Miel under Settings & privacy → Settings → Apps and websites. This stops Facebook from sharing data with De la Fleur Au Miel, but does not delete your De la Fleur Au Miel account. Use one of the options above for that."
     },
     "meta": {
-      "title": "Data Deletion - Hive Pal",
-      "description": "How to delete your Hive Pal account and the data associated with it, including data from Facebook or Google sign-in."
+      "title": "Data Deletion - De la Fleur Au Miel",
+      "description": "How to delete your De la Fleur Au Miel account and the data associated with it, including data from Facebook or Google sign-in."
     }
   },
   "meta": {
-    "title": "Privacy Policy - Hive Pal",
-    "description": "Read the Hive Pal privacy policy to understand how we collect, use, and protect your personal data."
+    "title": "Privacy Policy - De la Fleur Au Miel",
+    "description": "Read the De la Fleur Au Miel privacy policy to understand how we collect, use, and protect your personal data."
   }
 }

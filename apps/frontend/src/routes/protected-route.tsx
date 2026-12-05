@@ -2,7 +2,6 @@ import { Navigate, useLocation } from 'react-router';
 import { Loader2 } from 'lucide-react';
 import { useAuth } from '@/context/auth-context';
 import { useReleaseNotesNotification } from '@/hooks/use-release-notes-notification.tsx';
-import { LandingPage } from '@/pages/landing-page.tsx';
 import { useApiarySelectionSync } from '@/hooks/use-apiary';
 
 export function ProtectedRoute({ children }: { children: React.ReactNode }) {
@@ -24,11 +23,7 @@ export function ProtectedRoute({ children }: { children: React.ReactNode }) {
   }
 
   if (!isLoggedIn) {
-    // Show landing page for root path, redirect to login for other protected paths
-    if (location.pathname === '/') {
-      return <LandingPage />;
-    }
-    // For other paths, still redirect to login to preserve the intended destination
+    // Private instance: no public landing page, always go to the login page.
     return <Navigate to="/login" state={{ from: location }} replace />;
   }
 

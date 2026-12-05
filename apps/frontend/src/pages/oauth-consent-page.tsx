@@ -44,7 +44,7 @@ const fetchPublicClient = async (clientId: string) => {
 
 /**
  * Asks the signed-in user whether an OAuth client (e.g. an MCP client such as
- * Claude) may access their Hive Pal data. The backend redirects here with the
+ * Claude) may access their De la Fleur Au Miel data. The backend redirects here with the
  * signed authorization request in the query string.
  */
 const OAuthConsentPage = () => {

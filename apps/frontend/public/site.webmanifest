@@ -1,41 +1,20 @@
 {
-  "name": "Hive Pal - Beekeeping Management",
-  "short_name": "Hive Pal",
-  "description": "Manage your beehives efficiently. Track inspections, monitor hive health, manage harvests, and optimize your beekeeping operations.",
+  "name": "De la Fleur Au Miel",
+  "short_name": "De la Fleur Au Miel",
+  "description": "Application privée de gestion des ruches et des inspections.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "theme_color": "#f59e0b",
-  "background_color": "#ffffff",
+  "theme_color": "#0B0B0B",
+  "background_color": "#0B0B0B",
   "categories": ["productivity", "business"],
   "prefer_related_applications": false,
   "icons": [
-    {
-      "src": "/favicon-16x16.png",
-      "sizes": "16x16",
-      "type": "image/png"
-    },
-    {
-      "src": "/favicon-32x32.png",
-      "sizes": "32x32",
-      "type": "image/png"
-    },
-    {
-      "src": "/android-chrome-192x192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "/android-chrome-512x512.png",
-      "sizes": "512x512",
-      "type": "image/png"
-    },
-    {
-      "src": "/android-chrome-512x512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
+    { "src": "/favicon-16x16.png", "sizes": "16x16", "type": "image/png" },
+    { "src": "/favicon-32x32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }

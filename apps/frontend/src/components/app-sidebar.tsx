@@ -11,19 +11,18 @@ import {
   Layers,
   Calendar,
   BarChart3,
-  MessageSquare,
   Crown,
   FolderOpen,
   Wrench,
   Scale,
   BotMessageSquare,
-  BookOpen,
   ListTodo,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useFeatures } from '@/api/hooks/useFeatures';
 
 import { NavMain } from '@/components/nav-main';
+import { BrandBanner } from '@/components/brand/brand-logo';
 import { NavHives } from '@/components/nav-hives.tsx';
 import { NavUser } from '@/components/nav-user';
 import { NavAdmin } from '@/components/nav-admin';
@@ -223,18 +222,6 @@ const getNavData = (t: TFunction<'common'>, aiEnabled: boolean) => ({
       url: '/settings',
       icon: Settings2,
     },
-    {
-      title: t('navigation.documentation', { defaultValue: 'Documentation' }),
-      url: 'https://docs.hivepal.app',
-      icon: BookOpen,
-      external: true,
-    },
-    {
-      title: t('feedback.sendFeedback', { defaultValue: 'Send Feedback' }),
-      url: 'https://github.com/martinhrvn/hive-pal/issues',
-      icon: MessageSquare,
-      external: true,
-    },
   ],
 });
 
@@ -245,6 +232,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
 
   return (
     <Sidebar collapsible="icon" {...props}>
+      <BrandBanner className="group-data-[collapsible=icon]:hidden" />
       <SidebarHeader>
         <ApiarySwitcher />
       </SidebarHeader>

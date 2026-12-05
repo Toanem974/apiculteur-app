@@ -14,13 +14,13 @@ export function LandingPage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
-    name: 'Hive Pal',
+    name: 'De la Fleur Au Miel',
     description: t('marketing.landing.meta.ogDescription'),
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     url: 'https://hivepal.app',
-    author: { '@type': 'Organization', name: 'Hive Pal' },
+    author: { '@type': 'Organization', name: 'De la Fleur Au Miel' },
   };
 
   return (

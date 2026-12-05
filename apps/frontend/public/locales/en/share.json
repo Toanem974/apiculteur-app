@@ -10,7 +10,7 @@
     "instagramHint": "For Instagram, download the image and share it from your gallery.",
     "revoke": "Revoke link",
     "nativeShareTitle": "Check out my beekeeping results!",
-    "tweetText": "Check out my beekeeping results on Hive Pal!",
+    "tweetText": "Check out my beekeeping results on De la Fleur Au Miel!",
     "toast": {
       "linkCopied": "Link copied to clipboard",
       "copyFailed": "Failed to copy link",
@@ -36,13 +36,13 @@
     "creating": "Creating..."
   },
   "shared": {
-    "brand": "Hive Pal",
-    "pageTitle": "{{title}} - Hive Pal",
+    "brand": "De la Fleur Au Miel",
+    "pageTitle": "{{title}} - De la Fleur Au Miel",
     "signUpFree": "Sign up free",
     "notFound": {
       "title": "Share link not found",
       "description": "This link may have expired or been revoked.",
-      "signUp": "Sign up for Hive Pal"
+      "signUp": "Sign up for De la Fleur Au Miel"
     },
     "og": {
       "harvestTitle": "Harvest: {{amount}}",
@@ -50,7 +50,7 @@
     },
     "cta": {
       "title": "Start managing your own hives",
-      "description": "Track inspections, harvests, and more with Hive Pal."
+      "description": "Track inspections, harvests, and more with De la Fleur Au Miel."
     },
     "harvest": {
       "title": "Harvest",

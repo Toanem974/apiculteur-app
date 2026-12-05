@@ -267,6 +267,15 @@ export const auth = betterAuth({
           message: 'Local login is disabled. Please sign in with SSO.',
         });
       }
+      // Private instance: public self-registration is always refused.
+      // Admin-created users go through /admin/create-user, which is untouched.
+      if (ctx.path === '/sign-up/email') {
+        // eslint-disable-next-line @typescript-eslint/only-throw-error
+        throw new APIError('FORBIDDEN', {
+          message:
+            'Les inscriptions publiques sont désactivées. Contactez l’administrateur.',
+        });
+      }
       if (ctx.path === '/oauth2/register') {
         const defaults = nativeLoopbackRegistration(ctx.body);
         if (defaults) return { context: { body: defaults } };

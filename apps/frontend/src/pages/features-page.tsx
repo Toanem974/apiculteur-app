@@ -213,7 +213,7 @@ export function FeaturesPage() {
     url: 'https://hivepal.app/features',
     about: {
       '@type': 'SoftwareApplication',
-      name: 'Hive Pal',
+      name: 'De la Fleur Au Miel',
       applicationCategory: 'BusinessApplication',
       operatingSystem: 'Web',
       isAccessibleForFree: true,
