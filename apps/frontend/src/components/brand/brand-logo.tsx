@@ -2,51 +2,15 @@ import { cn } from '@/lib/utils';
 
 /** Queen bee mark shared by the full logo and the square icon. */
 export const QueenBee = () => (
-  <g fill="none" strokeLinecap="round" strokeLinejoin="round">
-    <defs>
-      <clipPath id="brand-body-clip">
-        <ellipse cx="60" cy="74" rx="17" ry="30" transform="rotate(-18 60 74)" />
-      </clipPath>
-    </defs>
-    <path
-      d="M42 50 C24 30 28 6 46 6 C58 6 62 22 58 36 C56 44 50 50 42 50 Z"
-      stroke="#FFFFFF"
-      strokeWidth="2.4"
-    />
-    <path
-      d="M60 44 C64 26 84 20 92 28 C98 36 88 50 76 54 C70 56 64 54 60 44 Z"
-      stroke="#F5C518"
-      strokeWidth="2.4"
-    />
-    <path d="M46 14 C40 24 44 36 50 42" stroke="#FFFFFF" strokeWidth="1.6" />
-    <g clipPath="url(#brand-body-clip)">
-      <g transform="rotate(-18 60 74)">
-        <rect x="35" y="60" width="50" height="9" fill="#F5C518" stroke="none" />
-        <rect x="35" y="77" width="50" height="9" fill="#F5C518" stroke="none" />
-        <rect x="35" y="94" width="50" height="9" fill="#F5C518" stroke="none" />
-      </g>
-    </g>
-    <ellipse
-      cx="60"
-      cy="74"
-      rx="17"
-      ry="30"
-      transform="rotate(-18 60 74)"
-      stroke="#FFFFFF"
-      strokeWidth="2.4"
-    />
-    <circle cx="46" cy="52" r="9" stroke="#FFFFFF" strokeWidth="2.4" />
-    <path
-      d="M33 44 L35 34 L40 40 L44 31 L48 40 L52 34 L52 44 Z"
-      fill="#F5C518"
-      stroke="#F5C518"
-      strokeWidth="1.2"
-    />
-    <path
-      d="M64 102 C70 112 84 118 98 108 C106 102 108 92 104 84"
-      stroke="#FFFFFF"
-      strokeWidth="2.4"
-    />
+  <g fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4">
+    <path d="M66 46 C64 28 76 14 90 14 C98 14 98 26 90 34 C84 42 74 46 66 46 Z" fill="#F5C518" stroke="none"/>
+    <path d="M60 54 C52 28 70 5 91 6 C106 7 107 25 97 39 C90 48 78 53 66 55" stroke="#FFFFFF"/>
+    <path d="M86 52 C96 47 107 54 102 65 C95 71 85 63 86 52 Z" stroke="#FFFFFF"/>
+    <path d="M60 75 C70 74 82 82 88 92 C80 97 67 92 59 82 Z" fill="#F5C518" stroke="none"/>
+    <path d="M52 66 C60 61 78 70 88 84 C96 96 96 107 90 109 C74 104 54 88 52 66 Z" stroke="#FFFFFF"/>
+    <path d="M90 109 C95 119 108 123 115 115 C119 108 114 100 107 103" stroke="#FFFFFF"/>
+    <path d="M34 54 C32 46 42 44 44 52 C46 44 57 46 53 57 C50 64 45 68 42 71 C38 67 34 62 34 54 Z" stroke="#FFFFFF"/>
+    <path d="M27 41 L29 29 L35 36 L39 27 L43 36 L49 30 L48 43 Z" fill="#F5C518" stroke="#F5C518" strokeWidth="1.2"/>
   </g>
 );
 
@@ -83,7 +47,7 @@ export const BrandLogo = ({ className }: { className?: string }) => (
     >
       Au Miel
     </text>
-    <g transform="translate(555 10) scale(1.6)">
+    <g transform="translate(540 4) scale(1.8)">
       <QueenBee />
     </g>
   </svg>

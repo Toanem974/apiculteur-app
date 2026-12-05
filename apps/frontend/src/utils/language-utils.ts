@@ -72,7 +72,7 @@ export function normalizeLanguageCode(languageCode: string): SupportedLanguage {
   }
 
   // Fallback to English
-  return 'en';
+  return 'fr';
 }
 
 /**
@@ -99,7 +99,7 @@ export const SITE_URL = 'https://hivepal.app';
  * version, preserving existing link equity. All other languages are served under
  * a `/<lang>` prefix.
  */
-export const DEFAULT_LANGUAGE: SupportedLanguage = 'en';
+export const DEFAULT_LANGUAGE: SupportedLanguage = 'fr';
 
 /**
  * Strips a leading supported-language segment from a pathname, returning the

@@ -61,7 +61,7 @@ if (prerender) {
     .init({
       ...BASE_OPTIONS,
       detection: {
-        order: ['localStorage', 'navigator', 'htmlTag'],
+        order: ['localStorage', 'htmlTag'],
         caches: ['localStorage'],
       },
       // Language normalization
