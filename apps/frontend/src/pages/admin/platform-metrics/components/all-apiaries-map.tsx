@@ -35,9 +35,9 @@ const getBounds = (
   ];
 };
 
-// Default center (Europe)
-const DEFAULT_CENTER: L.LatLngExpression = [48.5, 10.5];
-const DEFAULT_ZOOM = 4;
+// Default center (La Réunion)
+const DEFAULT_CENTER: L.LatLngExpression = [-21.1151, 55.5364];
+const DEFAULT_ZOOM = 10;
 
 export const AllApiariesMap: React.FC = () => {
   const { t } = useTranslation('admin');

@@ -1,3 +1,6 @@
+if (!process.env.TZ) {
+  process.env.TZ = 'Indian/Reunion';
+}
 import './instrument';
 import { join } from 'path';
 import { NestFactory } from '@nestjs/core';

@@ -1,38 +1,89 @@
 {
-  "badge": {
-    "label": "AI"
-  },
-  "banner": {
-    "title": "AI suggestions available",
-    "pending_one": "{{count}} pending suggestion",
-    "pending_other": "{{count}} pending suggestions",
-    "conflicts_one": "{{count}} conflict",
-    "conflicts_other": "{{count}} conflicts",
-    "summary": "{{pending}}.",
-    "summaryWithConflicts": "{{pending}}, {{conflicts}}.",
-    "acceptAllSafe": "Accept all safe",
-    "reviewConflicts": "Review conflicts",
-    "dismissAll": "Dismiss all"
-  },
-  "field": {
-    "conflict": "AI suggestion conflicts with existing value",
-    "available": "AI suggestion available",
-    "accept": "Accept",
-    "dismiss": "Dismiss"
-  },
-  "preview": {
-    "conflictNote": "Contains values that would overwrite existing content",
-    "contentNote": "Contains AI-suggested content",
-    "review": "Review",
-    "hidePreview": "Hide preview",
-    "current": "Current",
-    "ai": "AI",
-    "empty": "Empty",
-    "accept": "Accept",
-    "dismiss": "Dismiss"
-  },
-  "suggestion": {
-    "conflict": "Conflicts with existing value",
-    "willFill": "Will fill this field"
-  }
+    "badge":  {
+                  "label":  "AI"
+              },
+    "banner":  {
+                   "title":  "Suggestions IA disponibles",
+                   "pending_one":  "{{count}} suggestion en attente",
+                   "pending_other":  "{{count}} suggestions en attente",
+                   "conflicts_one":  "{{count}} conflit",
+                   "conflicts_other":  "{{count}} conflits",
+                   "summary":  "{{pending}}.",
+                   "summaryWithConflicts":  "{{pending}}, {{conflicts}}.",
+                   "acceptAllSafe":  "Tout accepter sans conflit",
+                   "reviewConflicts":  "Examiner les conflits",
+                   "dismissAll":  "Tout ignorer"
+               },
+    "field":  {
+                  "conflict":  "La suggestion IA est en conflit avec la valeur existante",
+                  "available":  "Suggestion IA disponible",
+                  "accept":  "Accepter",
+                  "dismiss":  "Ignorer"
+              },
+    "preview":  {
+                    "ai":  "AI",
+                    "conflictNote":  "Contient des valeurs qui écraseraient le contenu existant",
+                    "contentNote":  "Contient du contenu suggéré par l\u0027IA",
+                    "review":  "Examiner",
+                    "hidePreview":  "Masquer l\u0027aperçu",
+                    "current":  "Actuel",
+                    "empty":  "Vide",
+                    "accept":  "Accepter",
+                    "dismiss":  "Ignorer"
+                },
+    "suggestion":  {
+                       "conflict":  "En conflit avec la valeur existante",
+                       "willFill":  "Remplira ce champ"
+                   },
+    "assistant":  {
+                      "chat":  {
+                                   "startFailed":  "Impossible de démarrer une nouvelle conversation",
+                                   "unavailable":  "L\u0027assistant est indisponible pour le moment",
+                                   "deleteFailed":  "Impossible de supprimer cette conversation",
+                                   "newConversation":  "Nouvelle conversation",
+                                   "deleteConversation":  "Supprimer la conversation",
+                                   "disclaimer":  "Ces conseils sont donnés à titre indicatif. Les produits de traitement et dosages sont réglementés localement — suivez toujours la notice du produit et la réglementation en vigueur.",
+                                   "emptyHive":  "Posez une question sur cette ruche — santé, nourrissement, risque d\u0027essaimage, prochaines étapes de saison.",
+                                   "emptyApiary":  "Posez une question sur ce rucher — santé, nourrissement, risque d\u0027essaimage, prochaines étapes de saison.",
+                                   "thinking":  "Réflexion en cours…",
+                                   "placeholder":  "Posez une question à l\u0027assistant…"
+                               },
+                      "suggestions":  {
+                                          "created":  "Action créée",
+                                          "createFailed":  "Impossible de créer l\u0027action",
+                                          "title":  "Actions suggérées",
+                                          "reminder":  "Rappel",
+                                          "createdLabel":  "Créée",
+                                          "createAction":  "Créer l\u0027action"
+                                      },
+                      "reminders":  {
+                                        "honey_bound":  "Blocage de ponte (miel)",
+                                        "overcrowded":  "Colonie à l\u0027étroit",
+                                        "needs_super":  "Besoin d\u0027une hausse",
+                                        "queen_issues":  "Problème de reine",
+                                        "requires_treatment":  "Traitement nécessaire",
+                                        "low_stores":  "Réserves faibles",
+                                        "prepare_for_winter":  "Préparer l\u0027hivernage"
+                                    },
+                      "describe":  {
+                                       "feed":  "Nourrir {{amount}} {{unit}} de {{feedType}}",
+                                       "feedWithConcentration":  "Nourrir {{amount}} {{unit}} de {{feedType}} ({{concentration}})",
+                                       "treat":  "Traiter avec {{product}}",
+                                       "treatWithQuantity":  "Traiter avec {{product}} ({{quantity}} {{unit}})",
+                                       "addFrames_one":  "Ajouter {{count}} cadre",
+                                       "addFrames_other":  "Ajouter {{count}} cadres",
+                                       "removeFrames_one":  "Retirer {{count}} cadre",
+                                       "removeFrames_other":  "Retirer {{count}} cadres",
+                                       "cleaned":  "nettoyé : {{component}}",
+                                       "replaced":  "remplacé : {{component}}",
+                                       "harvest":  "Récolter {{amount}} {{unit}}",
+                                       "note":  "Note : {{content}}"
+                                   },
+                      "page":  {
+                                   "title":  "Assistant du rucher",
+                                   "description":  "Posez des questions comparatives sur toutes les ruches de {{apiary}} — par exemple quelles ruches nourrir en priorité ou où le risque d\u0027essaimage est le plus élevé cette semaine.",
+                                   "descriptionNoApiary":  "Posez des questions comparatives sur toutes les ruches de votre rucher — par exemple quelles ruches nourrir en priorité ou où le risque d\u0027essaimage est le plus élevé cette semaine.",
+                                   "selectApiary":  "Sélectionnez un rucher pour discuter avec l\u0027assistant."
+                               }
+                  }
 }

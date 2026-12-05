@@ -1,5 +1,5 @@
 {
-  "title": "Bienvenue sur Hive-Pal !",
+  "title": "Bienvenue sur De la Fleur Au Miel !",
   "subtitle": "Configurons votre environnement d’apiculture",
   "steps": {
     "welcome": "Bienvenue",
@@ -9,9 +9,9 @@
   },
   "welcome": {
     "title": "Commencez votre aventure apicole",
-    "description": "Bienvenue sur Hive-Pal, votre assistant numérique pour l’apiculture ! Nous allons vous guider pour configurer votre premier rucher et votre première ruche.",
+    "description": "Bienvenue sur De la Fleur Au Miel, votre assistant numérique pour l’apiculture ! Nous allons vous guider pour configurer votre premier rucher et votre première ruche.",
     "action": "Commencer",
-    "logoAlt": "Logo Hive-Pal"
+    "logoAlt": "Logo De la Fleur Au Miel"
   },
   "apiary": {
     "title": "Créer votre premier rucher",
@@ -24,12 +24,12 @@
   },
   "complete": {
     "title": "Félicitations !",
-    "description": "Vous avez configuré votre premier rucher et votre première ruche. Vous pouvez maintenant commencer à suivre vos activités apicoles avec Hive-Pal !",
+    "description": "Vous avez configuré votre premier rucher et votre première ruche. Vous pouvez maintenant commencer à suivre vos activités apicoles avec De la Fleur Au Miel !",
     "action": "Aller au tableau de bord"
   },
   "nudges": {
     "addHive": {
-      "title": "Vous débutez sur Hive-Pal",
+      "title": "Vous débutez sur De la Fleur Au Miel",
       "description": "Ajoutez votre première ruche pour commencer à suivre vos inspections et vos activités apicoles.",
       "action": "Ajouter une ruche"
     },

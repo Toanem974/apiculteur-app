@@ -1,0 +1,127 @@
+{
+  "title": "Politique de confidentialité",
+  "back": "Retour",
+  "intro": "Cette politique explique quelles données personnelles sont traitées lorsque vous utilisez l'application De la Fleur Au Miel, ainsi que vos droits.",
+  "operator": "Nous traitons vos données personnelles conformément au Règlement général sur la protection des données (RGPD - Règlement UE 2016/679).",
+  "controller": {
+    "title": "Responsable du traitement et contact",
+    "content": "L'application De la Fleur Au Miel est un espace privé dédié à la gestion apicole. Pour toute question relative à cette politique ou pour exercer vos droits, contactez l'administrateur de l'application."
+  },
+  "dataProtection": {
+    "title": "Données traitées et finalités",
+    "content": "Nous ne traitons que les données strictement nécessaires au fonctionnement de votre espace apicole, et uniquement pendant la durée nécessaire.",
+    "account": {
+      "title": "Compte et données apicoles",
+      "content": "Nous enregistrons votre nom, votre adresse e-mail, votre mot de passe chiffré ainsi que les ruchers, ruches, visites, récoltes, transhumances et notes que vous saisissez afin de fournir le service et sécuriser votre compte (art. 6(1)(b) RGPD)."
+    },
+    "uploads": {
+      "title": "Photos, documents et mémos vocaux",
+      "content": "Les photos, documents et mémos vocaux que vous importez sont stockés de manière privée et visibles uniquement par vous et les personnes autorisées sur votre rucher. Les métadonnées EXIF/GPS des images JPEG, PNG et WebP sont supprimées avant stockage (art. 6(1)(b) RGPD)."
+    },
+    "signIn": {
+      "title": "Connexion avec Google ou Facebook",
+      "content": "Si une connexion tierce est utilisée, le fournisseur confirme uniquement votre identité (nom, adresse e-mail et identifiant de compte) sans jamais nous transmettre votre mot de passe (art. 6(1)(b) RGPD)."
+    },
+    "analytics": {
+      "title": "Mesure d'audience",
+      "content": "Aucune donnée publicitaire n'est collectée. Si une mesure d'audience technique est activée, elle ne dépose aucun cookie et ne stocke aucune adresse IP brute (intérêt légitime, art. 6(1)(f) RGPD)."
+    },
+    "monitoring": {
+      "title": "Suivi des erreurs et performances",
+      "content": "Des informations techniques anonymisées peuvent être enregistrées en cas d'erreur afin de diagnostiquer et corriger les dysfonctionnements (intérêt légitime, art. 6(1)(f) RGPD)."
+    },
+    "newsletter": {
+      "title": "Actualités et conseils",
+      "content": "Si vous avez accepté de recevoir des e-mails d'information, vous pouvez vous désinscrire à tout moment depuis les paramètres de votre compte (consentement, art. 6(1)(a) RGPD)."
+    },
+    "logs": {
+      "title": "Journaux serveur et sécurité",
+      "content": "Nos serveurs conservent temporairement des journaux techniques pour assurer la sécurité, prévenir les abus et diagnostiquer d'éventuelles pannes (intérêt légitime, art. 6(1)(f) RGPD)."
+    }
+  },
+  "cookies": {
+    "title": "Cookies et stockage local",
+    "content": "Nous n'utilisons aucun cookie publicitaire ou de pistage. Seuls les éléments strictement nécessaires au fonctionnement de l'application sont stockés sur votre appareil :",
+    "session": "Un cookie de session lorsque vous êtes connecté, strictement nécessaire pour maintenir votre connexion (art. 6(1)(b) RGPD).",
+    "ui": "Une préférence technique mémorisant l'état d'ouverture ou de fermeture du menu latéral.",
+    "preferences": "Votre thème d'affichage et votre langue dans le stockage local de votre navigateur.",
+    "noThirdParties": "Nous ne chargeons aucune régie publicitaire ni traceur tiers."
+  },
+  "analyticsChoice": {
+    "title": "Statistiques et votre choix",
+    "content": "Vous pouvez désactiver la mesure d'audience à tout moment ci-dessous. Ce choix est enregistré uniquement dans ce navigateur et n'affecte pas votre compte.",
+    "on": "Statistiques activées",
+    "off": "Statistiques désactivées",
+    "toggleLabel": "Statistiques d'utilisation",
+    "note": "Ce choix est enregistré uniquement dans ce navigateur. L'effacement des données du site réinitialise ce réglage."
+  },
+  "retention": {
+    "title": "Durée de conservation",
+    "content": "Les données de votre compte et de vos ruchers sont conservées tant que votre compte existe, puis supprimées ou anonymisées lors de sa suppression, sauf obligation légale contraire."
+  },
+  "recipients": {
+    "title": "Destinataires des données",
+    "content": "Nous ne vendons jamais vos données personnelles. Elles restent hébergées sur notre serveur privé et ne sont partagées avec aucun tiers commercial."
+  },
+  "rights": {
+    "title": "Vos droits",
+    "content": "Vous disposez d'un droit d'accès, de rectification, de suppression, de limitation, de portabilité et d'opposition concernant vos données personnelles. Contactez l'administrateur de votre espace De la Fleur Au Miel pour exercer ces droits.",
+    "complaint": "Vous pouvez également introduire une réclamation auprès de l'autorité de contrôle compétente (en France, la CNIL : cnil.fr)."
+  },
+  "children": {
+    "title": "Mineurs",
+    "content": "De la Fleur Au Miel n'est pas destiné aux enfants de moins de 16 ans."
+  },
+  "security": {
+    "title": "Sécurité",
+    "content": "Nous mettons en œuvre des mesures techniques et organisationnelles appropriées pour protéger vos données contre la perte, l'altération ou tout accès non autorisé."
+  },
+  "changes": {
+    "title": "Modifications de cette politique",
+    "content": "Cette politique peut être mise à jour si le fonctionnement du service évolue. La date ci-dessous indique la dernière mise à jour."
+  },
+  "deletion": {
+    "title": "Suppression de vos données",
+    "content": "Vous pouvez supprimer votre compte et toutes vos données à tout moment depuis l'application ou sur simple demande à l'administrateur.",
+    "link": "Comment supprimer vos données"
+  },
+  "illegalContent": {
+    "title": "Signalement de contenu illicite",
+    "content": "Les contenus enregistrés dans vos ruchers sont privés. Si vous constatez toutefois un contenu inapproprié sur un lien partagé, contactez immédiatement l'administrateur."
+  },
+  "contact": {
+    "title": "Contact",
+    "content": "Pour toute question relative à la protection de vos données personnelles, contactez-nous :"
+  },
+  "footer": {
+    "company": "De la Fleur Au Miel",
+    "lastUpdated": "Dernière mise à jour",
+    "lastUpdatedDate": "2026-12-05"
+  },
+  "dataDeletion": {
+    "title": "Suppression des données",
+    "intro": "Vous pouvez supprimer votre compte De la Fleur Au Miel ainsi que toutes les données associées à tout moment.",
+    "inApp": {
+      "title": "Supprimer votre compte dans l'application",
+      "content": "Connectez-vous, ouvrez les Paramètres et choisissez « {{action}} ». Votre compte et toutes vos données (ruchers, ruches, visites, photos) seront définitivement supprimés.",
+      "action": "Aller aux Paramètres"
+    },
+    "byEmail": {
+      "title": "Demander la suppression par e-mail",
+      "content": "Si vous ne pouvez plus vous connecter, envoyez une demande de suppression à",
+      "details": "Précisez l'adresse e-mail associée à votre compte De la Fleur Au Miel. Le compte et toutes les données associées seront supprimés sous 30 jours."
+    },
+    "facebook": {
+      "title": "Dissocier De la Fleur Au Miel de Facebook",
+      "content": "Dans Facebook, vous pouvez aussi retirer De la Fleur Au Miel dans Paramètres et confidentialité → Paramètres → Applications et sites web. Cela arrête le partage de données sans supprimer votre compte De la Fleur Au Miel."
+    },
+    "meta": {
+      "title": "Suppression des données - De la Fleur Au Miel",
+      "description": "Comment supprimer votre compte De la Fleur Au Miel et toutes les données associées."
+    }
+  },
+  "meta": {
+    "title": "Politique de confidentialité - De la Fleur Au Miel",
+    "description": "Consultez la politique de confidentialité de De la Fleur Au Miel."
+  }
+}

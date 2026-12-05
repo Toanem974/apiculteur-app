@@ -55,7 +55,7 @@ const LocationMarker: React.FC<LocationMarkerProps> = ({
     locationfound(e) {
       if (!readOnly && !initialPosition) {
         setPosition(e.latlng);
-        map.flyTo(e.latlng, 7);
+        map.flyTo(e.latlng, 13);
         onLocationSelect?.({ latitude: e.latlng.lat, longitude: e.latlng.lng });
       }
     },
@@ -87,14 +87,20 @@ type MapPickerProps = {
   readOnly?: boolean;
 };
 
+const DEFAULT_REUNION_LOCATION: LatLngLiteral = {
+  lat: -21.1151,
+  lng: 55.5364,
+};
+
 const MapPicker: React.FC<MapPickerProps> = ({
   onLocationSelect,
-  initialLocation = { lat: 50.4133645, lng: 10.8357111 },
+  initialLocation = DEFAULT_REUNION_LOCATION,
   readOnly = false,
 }) => {
   const { t } = useTranslation('apiary');
   const hasInitialLocation =
-    initialLocation.lat !== 50.4133645 || initialLocation.lng !== 10.8357111;
+    initialLocation.lat !== DEFAULT_REUNION_LOCATION.lat ||
+    initialLocation.lng !== DEFAULT_REUNION_LOCATION.lng;
   const initialPosition = hasInitialLocation
     ? new L.LatLng(initialLocation.lat, initialLocation.lng)
     : null;
@@ -113,7 +119,7 @@ const MapPicker: React.FC<MapPickerProps> = ({
           <MapContainer
             className={'w-full h-full'}
             center={initialLocation}
-            zoom={hasInitialLocation ? 10 : 4}
+            zoom={hasInitialLocation ? 13 : 10}
           >
             <TileLayer
               attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'

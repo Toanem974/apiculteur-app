@@ -1,0 +1,77 @@
+{
+  "dialog": {
+    "title": "Partager",
+    "description": "Partagez vos résultats apicoles avec d'autres personnes.",
+    "previewAlt": "Aperçu du partage",
+    "share": "Partager",
+    "facebook": "Facebook",
+    "twitter": "X / Twitter",
+    "image": "Image",
+    "instagramHint": "Pour Instagram, téléchargez l'image puis partagez-la depuis votre galerie.",
+    "revoke": "Révoquer le lien",
+    "nativeShareTitle": "Découvrez mes résultats apicoles !",
+    "tweetText": "Découvrez mes résultats apicoles sur De la Fleur Au Miel !",
+    "toast": {
+      "linkCopied": "Lien copié dans le presse-papiers",
+      "copyFailed": "Impossible de copier le lien",
+      "shareFailed": "Échec du partage",
+      "imageDownloaded": "Image téléchargée",
+      "downloadFailed": "Impossible de télécharger l'image",
+      "revoked": "Lien de partage révoqué",
+      "revokeFailed": "Impossible de révoquer le lien de partage"
+    }
+  },
+  "prompt": {
+    "harvest": {
+      "title": "Récolte enregistrée !",
+      "description": "Souhaitez-vous partager vos résultats de récolte avec vos proches ou d'autres apiculteurs ?"
+    },
+    "inspection": {
+      "title": "Visite enregistrée !",
+      "description": "Souhaitez-vous partager le résumé de votre visite avec vos proches ou d'autres apiculteurs ?"
+    },
+    "dontShowAgain": "Ne plus afficher ce message",
+    "skip": "Ignorer",
+    "share": "Partager",
+    "creating": "Création..."
+  },
+  "shared": {
+    "brand": "De la Fleur Au Miel",
+    "pageTitle": "{{title}} - De la Fleur Au Miel",
+    "signUpFree": "Connexion",
+    "notFound": {
+      "title": "Lien de partage introuvable",
+      "description": "Ce lien a peut-être expiré ou a été révoqué.",
+      "signUp": "Accéder à De la Fleur Au Miel"
+    },
+    "og": {
+      "harvestTitle": "Récolte : {{amount}}",
+      "inspectionTitle": "Visite de ruche : {{hiveName}}"
+    },
+    "cta": {
+      "title": "Gérez vos ruchers facilement",
+      "description": "Suivez vos visites, récoltes, transhumances et ruches avec De la Fleur Au Miel."
+    },
+    "harvest": {
+      "title": "Récolte",
+      "date": "Date",
+      "apiary": "Rucher",
+      "totalWeight": "Poids total",
+      "inProgress": "En cours",
+      "hives": "Ruches",
+      "breakdown": "Répartition par ruche",
+      "frames_one": "{{count}} cadre",
+      "frames_other": "{{count}} cadres"
+    },
+    "inspection": {
+      "title": "Visite : {{hiveName}}",
+      "date": "Date",
+      "temperature": "Température",
+      "weather": "Météo",
+      "observations": "Observations",
+      "notes": "Notes",
+      "yes": "Oui",
+      "no": "Non"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "list": {
+    "title": "Tâches",
+    "caption": "Suivez les tâches à faire pour ce rucher.",
+    "empty": "Aucune tâche pour le moment.",
+    "emptyOpen": "Aucune tâche en cours. Beau travail !",
+    "showCompleted": "Afficher les tâches terminées",
+    "captionAll": "Suivez les tâches à faire pour tous vos ruchers."
+  },
+  "quickAdd": {
+    "placeholder": "Ajouter une tâche…",
+    "button": "Ajouter",
+    "error": "Impossible d'ajouter la tâche"
+  },
+  "hive": {
+    "title": "Tâches",
+    "empty": "Aucune tâche pour cette ruche."
+  },
+  "edit": {
+    "title": "Modifier la tâche",
+    "description": "Mettez à jour les détails de cette tâche.",
+    "success": "Tâche mise à jour",
+    "error": "Impossible de mettre à jour la tâche"
+  },
+  "delete": {
+    "success": "Tâche supprimée",
+    "error": "Impossible de supprimer la tâche",
+    "confirmTitle": "Supprimer cette tâche ?",
+    "confirmDescription": "Cette action est irréversible."
+  },
+  "fields": {
+    "title": "Titre",
+    "description": "Description",
+    "dueDate": "Date d'échéance",
+    "hive": "Ruche"
+  },
+  "form": {
+    "titlePlaceholder": "Que faut-il faire ?",
+    "descriptionPlaceholder": "Ajouter des détails…",
+    "hivePlaceholder": "Sélectionner une ruche",
+    "noHive": "Aucune ruche"
+  },
+  "validation": {
+    "titleRequired": "Le titre est obligatoire"
+  },
+  "actions": {
+    "toggleComplete": "Marquer comme terminée ou en cours"
+  }
+}

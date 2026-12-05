@@ -12,8 +12,8 @@ import 'leaflet/dist/leaflet.css';
 import L from 'leaflet';
 import type { HiveTranshumance } from 'shared-schemas';
 
-export const DEFAULT_MAP_CENTER: [number, number] = [46.6, 2.4];
-export const DEFAULT_MAP_ZOOM = 5;
+export const DEFAULT_MAP_CENTER: [number, number] = [-21.1151, 55.5364];
+export const DEFAULT_MAP_ZOOM = 10;
 
 const HONEY = '#F5C518';
 const BLACK = '#0B0B0B';

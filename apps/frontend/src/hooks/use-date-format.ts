@@ -17,7 +17,7 @@ export function useDateFormat() {
   const { preferences } = usePreferences();
 
   const dateFormat =
-    (preferences.data?.dateFormat as DateFormatPreference) || 'MM/DD/YYYY';
+    (preferences.data?.dateFormat as DateFormatPreference) || 'DD/MM/YYYY';
 
   const timeFormat =
     (preferences.data?.timeFormat as TimeFormatPreference) || '24h';

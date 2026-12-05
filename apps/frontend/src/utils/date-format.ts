@@ -1,23 +1,90 @@
-import { format, parseISO } from 'date-fns';
+import { parseISO } from 'date-fns';
+
+export const DEFAULT_TIMEZONE = 'Indian/Reunion';
 
 export type DateFormatPreference = 'MM/DD/YYYY' | 'DD/MM/YYYY' | 'YYYY-MM-DD';
 
 export type TimeFormatPreference = '12h' | '24h';
 
-const FORMAT_MAP: Record<DateFormatPreference, string> = {
-  'MM/DD/YYYY': 'MM/dd/yyyy',
-  'DD/MM/YYYY': 'dd/MM/yyyy',
-  'YYYY-MM-DD': 'yyyy-MM-dd',
-};
+const DATE_ONLY_REGEX = /^(\d{4})-(\d{2})-(\d{2})$/;
 
-// date-fns time patterns: 'h:mm a' -> "5:00 PM", 'HH:mm' -> "17:00"
-const TIME_FORMAT_MAP: Record<TimeFormatPreference, string> = {
-  '12h': 'h:mm a',
-  '24h': 'HH:mm',
-};
+function getReunionDateParts(date: Date | string): {
+  year: string;
+  month: string;
+  day: string;
+  hour: string;
+  minute: string;
+  hour12: string;
+  dayPeriod: string;
+} | null {
+  if (typeof date === 'string') {
+    const match = DATE_ONLY_REGEX.exec(date.trim());
+    if (match) {
+      return {
+        year: match[1],
+        month: match[2],
+        day: match[3],
+        hour: '00',
+        minute: '00',
+        hour12: '12',
+        dayPeriod: 'AM',
+      };
+    }
+  }
+
+  const dateObj = typeof date === 'string' ? parseISO(date) : date;
+  if (isNaN(dateObj.getTime())) return null;
+
+  const parts24 = new Intl.DateTimeFormat('en-GB', {
+    timeZone: DEFAULT_TIMEZONE,
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: false,
+  }).formatToParts(dateObj);
+
+  const parts12 = new Intl.DateTimeFormat('en-US', {
+    timeZone: DEFAULT_TIMEZONE,
+    hour: 'numeric',
+    minute: '2-digit',
+    hour12: true,
+  }).formatToParts(dateObj);
+
+  const get = (parts: Intl.DateTimeFormatPart[], type: string) =>
+    parts.find(p => p.type === type)?.value ?? '';
+
+  const rawHour = get(parts24, 'hour');
+
+  return {
+    year: get(parts24, 'year'),
+    month: get(parts24, 'month'),
+    day: get(parts24, 'day'),
+    hour: rawHour === '24' ? '00' : rawHour,
+    minute: get(parts24, 'minute'),
+    hour12: get(parts12, 'hour'),
+    dayPeriod: get(parts12, 'dayPeriod'),
+  };
+}
+
+function formatDateFromParts(
+  parts: { year: string; month: string; day: string },
+  preference: DateFormatPreference,
+): string {
+  switch (preference) {
+    case 'MM/DD/YYYY':
+      return `${parts.month}/${parts.day}/${parts.year}`;
+    case 'YYYY-MM-DD':
+      return `${parts.year}-${parts.month}-${parts.day}`;
+    case 'DD/MM/YYYY':
+    default:
+      return `${parts.day}/${parts.month}/${parts.year}`;
+  }
+}
 
 /**
- * Format a time according to the user's 12h/24h preference
+ * Format a time according to the user's 12h/24h preference in La Réunion timezone (UTC+4)
  * @param date - Date object, Date string, or ISO string
  * @param preference - User's preferred time format (defaults to 24h)
  * @returns Formatted time string (e.g. "17:00" or "5:00 PM")
@@ -27,8 +94,11 @@ export function formatTimeWithPreference(
   preference: TimeFormatPreference = '24h',
 ): string {
   try {
-    const dateObj = typeof date === 'string' ? parseISO(date) : date;
-    return format(dateObj, TIME_FORMAT_MAP[preference]);
+    const parts = getReunionDateParts(date);
+    if (!parts) return typeof date === 'string' ? date : date.toISOString();
+    return preference === '12h'
+      ? `${parts.hour12}:${parts.minute} ${parts.dayPeriod}`
+      : `${parts.hour}:${parts.minute}`;
   } catch (error) {
     console.warn('Failed to format time:', error);
     return typeof date === 'string' ? date : date.toISOString();
@@ -36,19 +106,21 @@ export function formatTimeWithPreference(
 }
 
 /**
- * Format a date according to user preference
+ * Format a date according to user preference in La Réunion timezone (UTC+4)
  * @param date - Date object, Date string, or ISO string
- * @param preference - User's preferred date format
+ * @param preference - User's preferred date format (defaults to DD/MM/YYYY)
  * @returns Formatted date string
  */
 export function formatDateWithPreference(
   date: Date | string,
-  preference: DateFormatPreference = 'MM/DD/YYYY',
+  preference: DateFormatPreference = 'DD/MM/YYYY',
 ): string {
   try {
-    const dateObj = typeof date === 'string' ? parseISO(date) : date;
-    const formatString = FORMAT_MAP[preference];
-    return format(dateObj, formatString);
+    const parts = getReunionDateParts(date);
+    if (!parts) {
+      return typeof date === 'string' ? date : date.toISOString().split('T')[0];
+    }
+    return formatDateFromParts(parts, preference);
   } catch (error) {
     console.warn('Failed to format date:', error);
     return typeof date === 'string' ? date : date.toISOString().split('T')[0];
@@ -56,21 +128,25 @@ export function formatDateWithPreference(
 }
 
 /**
- * Format a date for display with time according to user preference
+ * Format a date for display with time according to user preference in La Réunion timezone (UTC+4)
  * @param date - Date object, Date string, or ISO string
- * @param preference - User's preferred date format
+ * @param preference - User's preferred date format (defaults to DD/MM/YYYY)
  * @returns Formatted date and time string
  */
 export function formatDateTimeWithPreference(
   date: Date | string,
-  preference: DateFormatPreference = 'MM/DD/YYYY',
+  preference: DateFormatPreference = 'DD/MM/YYYY',
   timeFormat: TimeFormatPreference = '24h',
 ): string {
   try {
-    const dateObj = typeof date === 'string' ? parseISO(date) : date;
-    const dateFormatString = FORMAT_MAP[preference];
-    const fullFormatString = `${dateFormatString} ${TIME_FORMAT_MAP[timeFormat]}`;
-    return format(dateObj, fullFormatString);
+    const parts = getReunionDateParts(date);
+    if (!parts) return typeof date === 'string' ? date : date.toISOString();
+    const datePart = formatDateFromParts(parts, preference);
+    const timePart =
+      timeFormat === '12h'
+        ? `${parts.hour12}:${parts.minute} ${parts.dayPeriod}`
+        : `${parts.hour}:${parts.minute}`;
+    return `${datePart} ${timePart}`;
   } catch (error) {
     console.warn('Failed to format date with time:', error);
     return typeof date === 'string' ? date : date.toISOString();
@@ -78,14 +154,15 @@ export function formatDateTimeWithPreference(
 }
 
 /**
- * Format a date for input fields (always returns YYYY-MM-DD for HTML date inputs)
+ * Format a date for input fields (always returns YYYY-MM-DD for HTML date inputs in La Réunion timezone)
  * @param date - Date object, Date string, or ISO string
  * @returns Date string in YYYY-MM-DD format for HTML date inputs
  */
 export function formatDateForInput(date: Date | string): string {
   try {
-    const dateObj = typeof date === 'string' ? parseISO(date) : date;
-    return format(dateObj, 'yyyy-MM-dd');
+    const parts = getReunionDateParts(date);
+    if (!parts) return '';
+    return `${parts.year}-${parts.month}-${parts.day}`;
   } catch (error) {
     console.warn('Failed to format date for input:', error);
     return '';
@@ -109,7 +186,7 @@ export function getDateFormatDisplay(preference: DateFormatPreference): string {
  */
 export function parseDateWithPreference(
   dateString: string,
-  preference: DateFormatPreference = 'MM/DD/YYYY',
+  preference: DateFormatPreference = 'DD/MM/YYYY',
 ): Date | null {
   if (!dateString.trim()) return null;
 

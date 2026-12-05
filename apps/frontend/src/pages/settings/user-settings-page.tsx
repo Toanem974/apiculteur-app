@@ -93,8 +93,8 @@ export const UserSettingsPage = () => {
   };
 
   const [settings, setSettings] = useState<Omit<UserPreferences, 'theme'>>({
-    language: normalizeLanguageCode(i18n.language || 'en'),
-    dateFormat: 'MM/DD/YYYY',
+    language: normalizeLanguageCode(i18n.language || 'fr'),
+    dateFormat: 'DD/MM/YYYY',
     weekStartsOn: 'monday',
     timeFormat: '24h',
     units: 'metric',
@@ -109,9 +109,9 @@ export const UserSettingsPage = () => {
     if (preferences.data) {
       setSettings({
         language: normalizeLanguageCode(
-          preferences.data.language || i18n.language || 'en',
+          preferences.data.language || i18n.language || 'fr',
         ),
-        dateFormat: preferences.data.dateFormat || 'MM/DD/YYYY',
+        dateFormat: preferences.data.dateFormat || 'DD/MM/YYYY',
         weekStartsOn: preferences.data.weekStartsOn || 'monday',
         timeFormat: preferences.data.timeFormat || '24h',
         units: preferences.data.units || 'metric',
