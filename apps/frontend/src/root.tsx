@@ -18,7 +18,7 @@ import GenericErrorPage from '@/pages/error-page';
 import { setFaroView } from '@/lib/faro';
 import { umamiBeforeSend } from '@/lib/analytics';
 import { useRestorePreferredLanguage } from '@/lib/i18n-client';
-import { DEFAULT_LANGUAGE, isSupportedLanguage } from '@/utils/language-utils';
+import { isSupportedLanguage } from '@/utils/language-utils';
 import './index.css';
 
 const SITE_TITLE = 'De la Fleur Au Miel';
@@ -88,7 +88,7 @@ export function meta(): MetaDescriptor[] {
 
 function languageFromPathname(pathname: string): string {
   const first = pathname.split('/')[1];
-  return first && isSupportedLanguage(first) ? first : DEFAULT_LANGUAGE;
+  return first && isSupportedLanguage(first) ? first : 'fr';
 }
 
 /**

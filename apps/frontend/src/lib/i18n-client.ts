@@ -5,7 +5,6 @@ import {
   type PrerenderPayload,
 } from '@/routes/public-routes';
 import {
-  DEFAULT_LANGUAGE,
   isSupportedLanguage,
   normalizeLanguageCode,
   type SupportedLanguage,
@@ -46,7 +45,7 @@ export function getPreferredLanguage(): SupportedLanguage {
   } catch {
     // localStorage may be unavailable (private mode) — fall back to the browser.
   }
-  return normalizeLanguageCode(stored || DEFAULT_LANGUAGE);
+  return normalizeLanguageCode(stored || 'fr');
 }
 
 /** The supported language a pathname is prefixed with, if any. */
