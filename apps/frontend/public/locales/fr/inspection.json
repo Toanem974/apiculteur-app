@@ -536,6 +536,10 @@
              },
     "dashboard":  {
                       "title":  "Statut des inspections",
+                      "activeHives_one":  "{{count}} ruche active",
+                      "activeHives_other":  "{{count}} ruches actives",
+                      "viewCalendar":  "Calendrier",
+                      "upcoming":  "À venir",
                       "overdue":  "En retard",
                       "dueToday":  "À effectuer aujourd\u0027hui",
                       "overdueCount":  "{{count}} inspection{{count, plural, one {} other{s}}} en retard",

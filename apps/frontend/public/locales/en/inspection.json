@@ -536,6 +536,10 @@
   },
   "dashboard": {
     "title": "Inspection Status",
+    "activeHives_one": "{{count}} active hive",
+    "activeHives_other": "{{count}} active hives",
+    "viewCalendar": "Calendar",
+    "upcoming": "Upcoming",
     "overdue": "Overdue",
     "dueToday": "Due Today",
     "overdueCount": "{{count}} inspection{{count, plural, one {} other{s}}} overdue",

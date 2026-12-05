@@ -27,7 +27,7 @@ export function ApiarySwitcher() {
   const navigate = useNavigate();
   const {
     activeApiary,
-    setActiveApiaryId,
+    selectApiary,
     setViewAllApiaries,
     viewAllApiaries,
     apiaries,
@@ -37,8 +37,7 @@ export function ApiarySwitcher() {
 
   // Select a single apiary: leave "view all" mode and refetch scoped data.
   const handleSetActiveApiary = (apiary: ApiaryResponse) => {
-    setActiveApiaryId(apiary.id);
-    setViewAllApiaries(false);
+    selectApiary(apiary.id);
     queryClient.invalidateQueries();
   };
 

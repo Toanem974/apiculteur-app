@@ -11,9 +11,14 @@ interface ApiaryState {
   // filtering to a single one. The concrete activeApiaryId is still kept around
   // as the default write target (creating hives etc. needs a target apiary).
   viewAllApiaries: boolean;
+  // Session-only flag (not persisted in localStorage): false on every fresh
+  // app open/login so the home dashboard prompts the user to pick an apiary.
+  hasSelectedApiary: boolean;
   setActiveApiaryId: (id: string) => void;
   clearActiveApiaryId: () => void;
   setViewAllApiaries: (value: boolean) => void;
+  selectApiary: (id: string) => void;
+  resetApiaryChoice: () => void;
 }
 
 export const useApiaryStore = create<ApiaryState>(set => {
@@ -29,6 +34,7 @@ export const useApiaryStore = create<ApiaryState>(set => {
   return {
     activeApiaryId: apiaryFromLocalStorage || null,
     viewAllApiaries: viewAllFromLocalStorage,
+    hasSelectedApiary: false,
     setActiveApiaryId: (id: string) => {
       // Always update localStorage first to ensure the interceptor has access to the latest value.
       // Note: this is the low-level setter for the concrete apiary (also used as
@@ -40,7 +46,7 @@ export const useApiaryStore = create<ApiaryState>(set => {
     },
     clearActiveApiaryId: () => {
       localStorage.removeItem(APIARY_SELECTION);
-      set({ activeApiaryId: null });
+      set({ activeApiaryId: null, hasSelectedApiary: false });
     },
     setViewAllApiaries: (value: boolean) => {
       if (value) {
@@ -48,7 +54,26 @@ export const useApiaryStore = create<ApiaryState>(set => {
       } else {
         localStorage.removeItem(VIEW_ALL_APIARIES);
       }
-      set({ viewAllApiaries: value });
+      set(state => ({
+        viewAllApiaries: value,
+        hasSelectedApiary: value ? true : state.hasSelectedApiary,
+      }));
+    },
+    selectApiary: (id: string) => {
+      localStorage.setItem(APIARY_SELECTION, id);
+      localStorage.removeItem(VIEW_ALL_APIARIES);
+      set({
+        activeApiaryId: id,
+        viewAllApiaries: false,
+        hasSelectedApiary: true,
+      });
+    },
+    resetApiaryChoice: () => {
+      localStorage.removeItem(VIEW_ALL_APIARIES);
+      set({
+        viewAllApiaries: false,
+        hasSelectedApiary: false,
+      });
     },
   };
 });
@@ -111,14 +136,20 @@ export const useApiary = () => {
   const {
     activeApiaryId,
     viewAllApiaries,
+    hasSelectedApiary,
     setActiveApiaryId,
     setViewAllApiaries,
+    selectApiary,
+    resetApiaryChoice,
   } = useApiaryStore(
     useShallow(state => ({
       activeApiaryId: state.activeApiaryId,
       viewAllApiaries: state.viewAllApiaries,
+      hasSelectedApiary: state.hasSelectedApiary,
       setActiveApiaryId: state.setActiveApiaryId,
       setViewAllApiaries: state.setViewAllApiaries,
+      selectApiary: state.selectApiary,
+      resetApiaryChoice: state.resetApiaryChoice,
     })),
   );
 
@@ -133,7 +164,10 @@ export const useApiary = () => {
     activeApiary,
     setActiveApiaryId,
     setViewAllApiaries,
+    selectApiary,
+    resetApiaryChoice,
     viewAllApiaries,
+    hasSelectedApiary,
     apiaries,
     activeApiaryId,
   };
