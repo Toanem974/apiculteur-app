@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { toast } from 'sonner';
 import { Loader2, LocateFixed, MapPin, Pencil, Plus, Route, Trash2 } from 'lucide-react';
@@ -31,11 +31,16 @@ import {
   useUpdateHiveTranshumance,
 } from '@/api/hooks';
 import { useDateFormat } from '@/hooks/use-date-format';
-import {
-  googleMapsUrl,
-  TranshumanceMap,
-  TranshumancePickerMap,
-} from './transhumance-map';
+const TranshumanceMap = lazy(() =>
+  import('./transhumance-map').then(m => ({ default: m.TranshumanceMap })),
+);
+const TranshumancePickerMap = lazy(() =>
+  import('./transhumance-map').then(m => ({
+    default: m.TranshumancePickerMap,
+  })),
+);
+const googleMapsUrl = (lat: number, lng: number) =>
+  `https://www.google.com/maps?q=${lat},${lng}`;
 
 const NO_APIARY = 'none';
 
@@ -268,11 +273,13 @@ const TranshumanceDialog = ({
                 {t('detail.transhumance.useGps')}
               </Button>
             </div>
-            {open && (
-              <TranshumancePickerMap
-                position={form.position}
-                onPick={(lat, lng) => patch({ position: { lat, lng } })}
-              />
+            {open && typeof window !== 'undefined' && (
+              <Suspense fallback={null}>
+                <TranshumancePickerMap
+                  position={form.position}
+                  onPick={(lat, lng) => patch({ position: { lat, lng } })}
+                />
+              </Suspense>
             )}
             {form.position && (
               <p className="text-xs text-muted-foreground">
@@ -404,14 +411,16 @@ export const TranshumanceTab = ({ hiveId, apiaryId }: TranshumanceTabProps) => {
       </div>
 
       {mounted && (
-        <TranshumanceMap
-          items={list}
-          currentId={currentId}
-          formatDate={formatDate}
-          currentLabel={t('detail.transhumance.current')}
-          openInMapsLabel={t('detail.transhumance.openInMaps')}
-          ongoingLabel={t('detail.transhumance.ongoing')}
-        />
+        <Suspense fallback={null}>
+          <TranshumanceMap
+            items={list}
+            currentId={currentId}
+            formatDate={formatDate}
+            currentLabel={t('detail.transhumance.current')}
+            openInMapsLabel={t('detail.transhumance.openInMaps')}
+            ongoingLabel={t('detail.transhumance.ongoing')}
+          />
+        </Suspense>
       )}
 
       <Card>
