@@ -20,7 +20,13 @@ import { PrometheusModule } from '../health/prometheus/prometheus.module';
     PrometheusModule,
   ],
   controllers: [HiveController],
-  providers: [\n    HiveService,\n    SplitService,\n    CombineService,\n    TranshumanceService,\n    MetricsService,\n  ],
+  providers: [
+    HiveService,
+    SplitService,
+    CombineService,
+    TranshumanceService,
+    MetricsService,
+  ],
   exports: [HiveService],
 })
 export class HiveModule {}
