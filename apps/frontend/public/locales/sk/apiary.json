@@ -1,0 +1,180 @@
+{
+  "title": "Včelnice",
+  "singular": "Včelnica",
+  "plural": "Včelnice",
+  "list": {
+    "title": "Zoznam včelníc",
+    "caption": "Zoznam všetkých vašich včelníc",
+    "searchPlaceholder": "Hľadať včelnice...",
+    "noApiaries": "Nenašli sa žiadne včelnice",
+    "noApiariesMatching": "Nenašli sa žiadne včelnice zodpovedajúce \"{{searchTerm}}\"",
+    "clearFilters": "Vymazať filtre",
+    "sharedEdit": "Zdieľaná · úpravy",
+    "sharedView": "Zdieľaná · prezeranie"
+  },
+  "create": {
+    "title": "Vytvoriť včelnicu",
+    "button": "Vytvoriť novú včelnicu",
+    "success": "Včelnica bola úspešne vytvorená"
+  },
+  "edit": {
+    "title": "Upraviť včelnicu",
+    "success": "Včelnica bola úspešne aktualizovaná"
+  },
+  "delete": {
+    "confirm": "Naozaj chcete vymazať túto včelnicu?",
+    "success": "Včelnica bola úspešne vymazaná"
+  },
+  "detail": {
+    "notFound": "Včelnica sa nenašla",
+    "noLocationSpecified": "Žiadna špecifikovaná poloha",
+    "tabs": {
+      "overview": "Prehľad",
+      "hives": "Úle",
+      "location": "Poloha",
+      "seasons": "Sezóny",
+      "sharing": "Zdieľanie"
+    },
+    "apiaryInformation": "Informácie o včelnici",
+    "locationMap": "Mapa polohy",
+    "apiaryLocation": "Poloha včelnice",
+    "noCoordinates": "Pre túto včelnicu nie sú k dispozícii súradnice polohy"
+  },
+  "seasons": {
+    "title": "Sezóny",
+    "description": "Nastavte celoročné predvolené hodnoty a sezóny, ktoré ich prepíšu. Úle tento harmonogram preberajú, kým si nenastavia vlastný.",
+    "emptyNotice": "Bez sezón používajú úle v tejto včelnici celoročný interval prehliadok po celý rok a nemajú cieľ kŕmenia.",
+    "save": "Uložiť sezóny",
+    "saving": "Ukladá sa...",
+    "saveSuccess": "Sezóny včelnice boli uložené",
+    "saveError": "Sezóny včelnice sa nepodarilo uložiť",
+    "validationError": "Sezóny sa nepodarilo uložiť — skontrolujte prekrývajúce sa dátumy a ciele kŕmenia.",
+    "applyToAll": "Použiť pre všetky úle",
+    "saveFirst": "Najprv uložte sezóny, potom ich použite pre úle.",
+    "applySuccess_one": "Sezóna bola použitá pre {{count}} úľ",
+    "applySuccess_few": "Sezóny boli použité pre {{count}} úle",
+    "applySuccess_many": "Sezóny boli použité pre {{count}} úľov",
+    "applySuccess_other": "Sezóny boli použité pre {{count}} úľov",
+    "applyError": "Sezóny sa nepodarilo použiť pre úle",
+    "applyConfirmTitle": "Použiť sezóny pre všetky úle?",
+    "applyConfirmDescription": "Týmto sa nahradia vlastné sezóny a celoročný interval prehliadok všetkých úľov vo včelnici vrátane starých nastavení jesenného kŕmenia.",
+    "applyConfirm": "Použiť pre všetky úle",
+    "applying": "Používa sa...",
+    "scheduleTitle": "Harmonogram",
+    "yearRound": {
+      "title": "Celoročne",
+      "description": "Platí v každý deň, ktorý nepokrýva žiadna sezóna.",
+      "inspectionInterval": "Interval prehliadok (dni)",
+      "inspectionIntervalPlaceholder": "Vlastný pre každý úľ",
+      "inspectionIntervalHint": "Nechajte prázdne, ak má každý úľ ponechať vlastný interval."
+    }
+  },
+  "fields": {
+    "name": "Názov",
+    "location": "Poloha",
+    "locationDescription": "Popis polohy",
+    "coordinates": "Súradnice",
+    "hivesCount": "Počet úľov",
+    "latitude": "Zemepisná šírka",
+    "longitude": "Zemepisná dĺžka",
+    "notSpecified": "Nešpecifikované",
+    "noLocation": "Žiadna poloha",
+    "noCoordinates": "Žiadne súradnice"
+  },
+  "actions": {
+    "details": "Podrobnosti",
+    "refreshData": "Obnoviť údaje",
+    "exportCSV": "Exportovať do CSV",
+    "print": "Tlačiť zoznam včelníc",
+    "share": "Zdieľať zoznam včelníc",
+    "dataOptions": "Možnosti údajov"
+  },
+  "messages": {
+    "exportComingSoon": "Funkcia exportu bude čoskoro k dispozícii",
+    "shareComingSoon": "Funkcia zdieľania bude čoskoro k dispozícii"
+  },
+  "switcher": {
+    "teams": "Tímy",
+    "addApiary": "Pridať včelnicu",
+    "noApiarySelected": "Žiadna včelnica nie je vybraná",
+    "selectOrCreate": "Vyberte alebo vytvorte včelnicu"
+  },
+  "map": {
+    "selectLocation": "Vybrať polohu včelnice",
+    "selectedLocation": "Vybraná poloha",
+    "apiaryLocation": "Poloha včelnice"
+  },
+  "calendarSubscription": {
+    "title": "Odber kalendára",
+    "description": "Prihláste sa na odber plánu prehliadok tejto včelnice vo vašej kalendárovej aplikácii",
+    "addToCalendar": "Pridať do kalendára",
+    "regenerateUrl": "Obnoviť URL",
+    "regenerated": "URL odberu bolo obnovené",
+    "regenerateFailed": "Nepodarilo sa obnoviť URL odberu",
+    "copied": "URL odberu bolo skopírované do schránky",
+    "copyFailed": "Nepodarilo sa skopírovať do schránky",
+    "readOnlyNote": "Táto URL poskytuje prístup len na čítanie k vášmu plánu prehliadok. Obnovenie URL zneplatní predchádzajúce.",
+    "copyUrl": "Kopírovať URL"
+  },
+  "form": {
+    "namePlaceholder": "Názov včelnice",
+    "locationPlaceholder": "Popis polohy",
+    "inspectionType": {
+      "label": "",
+      "placeholder": "",
+      "dataDriven": "",
+      "subjective": "",
+      "description": ""
+    }
+  },
+  "roles": {
+    "EDITOR": "Plný prístup",
+    "VIEWER": "Len na prezeranie"
+  },
+  "join": {
+    "goToDashboard": "Prejsť na Dashboard",
+    "notFound": {
+      "title": "Pozvánka sa nenašla",
+      "description": "Tento odkaz na pozvánku mohol byť zrušený alebo je neplatný."
+    },
+    "expired": {
+      "title": "Platnosť pozvánky vypršala",
+      "description": "Platnosť tohto odkazu na pozvánku vypršala. Požiadajte vlastníka včelnice o nový."
+    },
+    "alreadyMember": {
+      "title": "Už ste členom",
+      "description": "K včelnici <strong>{{apiaryName}}</strong> už máte prístup."
+    },
+    "requested": {
+      "title": "Žiadosť odoslaná!",
+      "description": "Vaša žiadosť o pripojenie k včelnici <strong>{{apiaryName}}</strong> bola odoslaná. Vlastník ju čoskoro posúdi."
+    },
+    "title": "Pripojiť sa k {{apiaryName}}",
+    "invited": "Boli ste pozvaní pripojiť sa k tejto včelnici s oprávnením <badge>{{role}}</badge>.",
+    "signInPrompt": "Pokračujte prihlásením alebo vytvorením účtu.",
+    "signIn": "Prihlásiť sa",
+    "createAccount": "Vytvoriť účet",
+    "requesting": "Odosiela sa...",
+    "requestToJoin": "Požiadať o pripojenie",
+    "joinFailed": "Pripojenie zlyhalo. Skúste to znova."
+  },
+  "sharing": {
+    "inviteLinks": {
+      "title": "Odkazy na pozvánky",
+      "createLink": "Vytvoriť odkaz",
+      "dialogTitle": "Vytvoriť odkaz na pozvánku",
+      "permissionLevel": "Úroveň oprávnení",
+      "viewerHint": "Môže prezerať všetky údaje, ale nemôže robiť zmeny.",
+      "editorHint": "Môže vytvárať, upravovať a mazať úle, prehliadky atď.",
+      "empty": "Žiadne aktívne odkazy na pozvánky. Vytvorte jeden a zdieľajte túto včelnicu."
+    },
+    "members": {
+      "title": "Členovia",
+      "empty": "Zatiaľ žiadni členovia. Začnite zdieľaním odkazu na pozvánku.",
+      "pending": "Čakajúce žiadosti ({{total}})",
+      "active": "Aktívni členovia ({{total}})",
+      "approve": "Schváliť",
+      "reject": "Zamietnuť"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "globalDependencies": ["tsconfig.json", ".env"],
+  "globalPassThroughEnv": [
+    "PRISMA_QUERY_ENGINE_LIBRARY",
+    "PRISMA_SCHEMA_ENGINE_BINARY",
+    "DATABASE_URL"
+  ],
+  "tasks": {
+    "typecheck": {
+      "dependsOn": ["^build", "^prisma:generate"],
+      "outputs": [],
+      "cache": false
+    },
+    "lint": {
+      "outputs": [],
+      "cache": false
+    },
+    "check": {
+      "dependsOn": ["lint"],
+      "outputs": [],
+      "cache": true
+    },
+    "test": {
+      "dependsOn": ["check"],
+      "outputs": ["coverage/**"],
+      "cache": true
+    },
+    "test:e2e": {
+      "dependsOn": ["^build"],
+      "outputs": [],
+      "cache": false
+    },
+    "prisma:generate": {
+      "outputs": ["node_modules/@prisma/client"],
+      "cache": true
+    },
+    "prisma:migrate": {
+      "cache": false
+    },
+    "swagger:generate": {
+      "dependsOn": ["prisma:generate"],
+      "outputs": ["docs/swagger.yaml", "docs/swagger.json"],
+      "cache": true
+    },
+    "build": {
+      "dependsOn": ["^build", "^prisma:generate"],
+      "outputs": ["dist/**", ".next/**", "build/**"],
+      "cache": true
+    },
+    "start": {
+      "dependsOn": ["build"],
+      "cache": false,
+      "persistent": true
+    },
+    "dev": {
+      "dependsOn": ["db:up", "^prisma:generate"],
+      "cache": false,
+      "persistent": true
+    },
+    "format": {
+      "outputs": [],
+      "cache": false
+    },
+    "format:check": {
+      "outputs": [],
+      "cache": false
+    },
+    "db:up": {
+      "cache": false
+    },
+    "db:up:test": {
+      "cache": false
+    }
+  }
+}

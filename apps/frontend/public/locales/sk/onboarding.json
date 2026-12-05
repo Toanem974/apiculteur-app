@@ -1,0 +1,46 @@
+{
+  "title": "Vitajte v Hive-Pal!",
+  "subtitle": "Nastavme vaše včelárske prostredie",
+  "steps": {
+    "welcome": "Vitajte",
+    "createApiary": "Vytvoriť včelnicu",
+    "addHive": "Pridať prvý úľ",
+    "complete": "Dokončiť"
+  },
+  "welcome": {
+    "title": "Začnite svoju včelársku cestu",
+    "description": "Vitajte v Hive-Pal, vašom digitálnom včelárskom asistentovi! Prevedieme vás nastavením vašej prvej včelnice a úľa, aby ste mohli začať.",
+    "action": "Začnime",
+    "logoAlt": "Logo Hive-Pal"
+  },
+  "apiary": {
+    "title": "Vytvorte svoju prvú včelnicu",
+    "description": "Včelnica je miesto, kde sú umiestnené vaše úle. Poďme vytvoriť vašu prvú."
+  },
+  "hive": {
+    "title": "Pridajte svoj prvý úľ",
+    "description": "Teraz pridajme váš prvý úľ do vašej novej včelnice: {{apiaryName}}.",
+    "skip": "Zatiaľ preskočiť"
+  },
+  "complete": {
+    "title": "Gratulujeme!",
+    "description": "Úspešne ste nastavili svoju prvú včelnicu a úľ. Ste pripravený začať sledovať svoje včelárske aktivity s Hive-Pal!",
+    "action": "Prejsť na nástenku"
+  },
+  "empty": {
+    "pendingApproval": {
+      "title": "Čaká sa na schválenie",
+      "description_one": "Požiadali ste o pripojenie k včelnici. Vlastník vašu žiadosť čoskoro posúdi.",
+      "description_few": "Požiadali ste o pripojenie k {{count}} včelniciam. Vlastníci vaše žiadosti čoskoro posúdia.",
+      "description_many": "Požiadali ste o pripojenie k {{count}} včelniciam. Vlastníci vaše žiadosti čoskoro posúdia.",
+      "description_other": "Požiadali ste o pripojenie k {{count}} včelniciam. Vlastníci vaše žiadosti čoskoro posúdia."
+    }
+  },
+  "nudges": {
+    "addHive": {
+      "title": "Vyzerá to, že si tu nový",
+      "description": "Pridajte svoj prvý úľ a začnite zaznamenávať prehliadky a aktivitu.",
+      "action": "Pridajte úľ"
+    }
+  }
+}

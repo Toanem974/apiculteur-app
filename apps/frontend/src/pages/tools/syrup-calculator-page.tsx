@@ -1,0 +1,408 @@
+import { useEffect, useState, useMemo } from 'react';
+import { useTranslation } from 'react-i18next';
+import {
+  Beaker,
+  Droplets,
+  Ruler,
+  Scale,
+  Lightbulb,
+  CookingPot,
+} from 'lucide-react';
+import {
+  PageGrid,
+  MainContent,
+  PageAside,
+} from '@/components/layout/page-grid-layout';
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from '@/components/ui/card';
+import { Input } from '@/components/ui/input';
+import { Pill } from '@/components/common/pill';
+import {
+  ToolMeta,
+  ToolPageHeader,
+  TipsCard,
+  ToolFaq,
+  buildFaqJsonLd,
+  buildHowToJsonLd,
+  type HowToStepItem,
+  buildStructuredData,
+  buildWebApplicationJsonLd,
+  type FaqItem,
+} from '@/components/tool-page';
+import { useUnitFormat } from '@/hooks/use-unit-format';
+import type { UnitPreference } from '@/utils/unit-conversion';
+
+type Ratio = '1:1' | '3:2' | '2:1';
+
+interface ContainerPreset {
+  label: string;
+  valueLiters: number;
+}
+
+const METRIC_CONTAINERS: ContainerPreset[] = [
+  { label: '0.5 L', valueLiters: 0.5 },
+  { label: '1 L', valueLiters: 1 },
+  { label: '2 L', valueLiters: 2 },
+  { label: '3 L', valueLiters: 3 },
+  { label: '5 L', valueLiters: 5 },
+  { label: '10 L', valueLiters: 10 },
+];
+
+const IMPERIAL_CONTAINERS: ContainerPreset[] = [
+  { label: '1 qt', valueLiters: 0.946353 },
+  { label: '2 qt', valueLiters: 1.892706 },
+  { label: '1 gal', valueLiters: 3.78541 },
+  { label: '2 gal', valueLiters: 7.57082 },
+];
+
+const RATIOS: { id: Ratio; sugar: number; water: number }[] = [
+  { id: '1:1', sugar: 1, water: 1 },
+  { id: '3:2', sugar: 3, water: 2 },
+  { id: '2:1', sugar: 2, water: 1 },
+];
+
+// 1 gram of dissolved sucrose occupies ~0.63 mL of volume
+const ML_PER_GRAM_SUGAR = 0.63;
+
+// Unit symbols for the custom-volume input; symbols are not translated.
+const VOLUME_INPUT_UNIT: Record<UnitPreference, string> = {
+  metric: 'L',
+  imperial: 'qt',
+};
+
+/** Rounds to `decimals` and drops trailing decimal zeros: 1.50 → "1.5", 310 → "310". */
+function formatNum(value: number, decimals: number = 0): string {
+  return String(Number(value.toFixed(decimals)));
+}
+
+/**
+ * Calculate sugar syrup ingredients for a given container volume and ratio.
+ *
+ * For ratio S:W (sugar:water by weight), with W grams of water and S*W/W grams of sugar:
+ *   totalVolumeML = waterML + sugarGrams * ML_PER_GRAM_SUGAR
+ *   sugarGrams = waterGrams * (S/W)
+ *   totalVolumeML = waterGrams + waterGrams * (S/W) * ML_PER_GRAM_SUGAR
+ *   waterGrams = totalVolumeML / (1 + (S/W) * ML_PER_GRAM_SUGAR)
+ */
+function calculateSyrup(containerLiters: number, sugar: number, water: number) {
+  const totalML = containerLiters * 1000;
+  const ratio = sugar / water;
+  const waterGrams = totalML / (1 + ratio * ML_PER_GRAM_SUGAR);
+  const sugarGrams = waterGrams * ratio;
+  const waterLiters = waterGrams / 1000;
+  const totalGrams = waterGrams + sugarGrams;
+
+  return { waterLiters, waterGrams, sugarGrams, totalGrams };
+}
+
+export function SyrupCalculatorPage() {
+  const { t } = useTranslation('common');
+  const { unitPreference } = useUnitFormat();
+
+  const [units, setUnits] = useState<UnitPreference>(unitPreference);
+
+  // Sync with user preference once it loads (logged-in users)
+  useEffect(() => {
+    setUnits(unitPreference);
+  }, [unitPreference]);
+
+  const isImperial = units === 'imperial';
+
+  const [ratio, setRatio] = useState<Ratio>('1:1');
+  const [selectedContainer, setSelectedContainer] = useState<number | null>(1);
+  const [customVolumeLiters, setCustomVolumeLiters] = useState<number>(1);
+  const [isCustomContainer, setIsCustomContainer] = useState(false);
+
+  const containers = isImperial ? IMPERIAL_CONTAINERS : METRIC_CONTAINERS;
+
+  const { sugar, water } = RATIOS.find(r => r.id === ratio)!;
+
+  const containerLiters = isCustomContainer
+    ? customVolumeLiters
+    : (selectedContainer ?? 1);
+
+  const results = useMemo(
+    () => calculateSyrup(containerLiters, sugar, water),
+    [containerLiters, sugar, water],
+  );
+
+  const formatWeight = (grams: number): string => {
+    if (isImperial) {
+      return `${formatNum(grams / 453.592, 1)} lb`;
+    }
+    return grams >= 1000
+      ? `${formatNum(grams / 1000, 2)} kg`
+      : `${formatNum(Math.round(grams))} g`;
+  };
+
+  const formatVolume = (liters: number): string => {
+    if (isImperial) {
+      const quarts = liters * 1.05669;
+      return quarts >= 4
+        ? `${formatNum(quarts / 4, 2)} gal`
+        : `${formatNum(quarts, 2)} qt`;
+    }
+    return liters < 1
+      ? `${formatNum(liters * 1000)} ml`
+      : `${formatNum(liters, 2)} L`;
+  };
+
+  const waterDisplay = formatVolume(results.waterLiters);
+  const waterWeightDisplay = formatWeight(results.waterGrams);
+  const sugarDisplay = formatWeight(results.sugarGrams);
+  const totalDisplay = formatWeight(results.totalGrams);
+
+  // Visible FAQ and FAQPage structured data share one translated source.
+  const faqItems = t('syrupCalculator.faq.items', {
+    returnObjects: true,
+  }) as FaqItem[];
+
+  const handleContainerSelect = (valueLiters: number) => {
+    setSelectedContainer(valueLiters);
+    setIsCustomContainer(false);
+  };
+
+  const handleCustomContainer = () => {
+    setIsCustomContainer(true);
+    setSelectedContainer(null);
+  };
+
+  const handleCustomVolumeChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const val = parseFloat(e.target.value);
+    if (!isNaN(val) && val > 0) {
+      setCustomVolumeLiters(isImperial ? val / 1.05669 : val);
+    }
+  };
+
+  const structuredData = buildStructuredData(
+    buildWebApplicationJsonLd({
+      name: t('syrupCalculator.meta.appName'),
+      path: '/tools/syrup-calculator',
+      kind: 'calculator',
+      description: t('syrupCalculator.meta.appDescription'),
+    }),
+    buildHowToJsonLd({
+      name: t('syrupCalculator.meta.howTo.name'),
+      description: t('syrupCalculator.meta.howTo.description'),
+      steps: t('syrupCalculator.meta.howTo.steps', {
+        returnObjects: true,
+        water: waterDisplay,
+        waterWeight: waterWeightDisplay,
+        sugar: sugarDisplay,
+      }) as HowToStepItem[],
+    }),
+    buildFaqJsonLd(faqItems),
+  );
+
+  return (
+    <PageGrid>
+      <ToolMeta
+        title={t('syrupCalculator.meta.title')}
+        description={t('syrupCalculator.meta.description')}
+        ogDescription={t('syrupCalculator.meta.ogDescription')}
+        path="/tools/syrup-calculator"
+        structuredData={structuredData}
+      />
+      <MainContent>
+        <ToolPageHeader
+          title={t('syrupCalculator.title')}
+          description={t('syrupCalculator.description')}
+          intro={t('syrupCalculator.intro')}
+        />
+
+        {/* Units */}
+        <Card className="mb-4">
+          <CardHeader>
+            <CardTitle className="flex items-center gap-2">
+              <Ruler className="h-5 w-5" />
+              {t('syrupCalculator.units')}
+            </CardTitle>
+            <CardDescription>
+              {t('syrupCalculator.unitsDescription')}
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <div className="flex flex-wrap gap-2">
+              <Pill
+                active={units === 'metric'}
+                onClick={() => setUnits('metric')}
+              >
+                {t('syrupCalculator.metric')}
+              </Pill>
+              <Pill
+                active={units === 'imperial'}
+                onClick={() => setUnits('imperial')}
+              >
+                {t('syrupCalculator.imperial')}
+              </Pill>
+            </div>
+          </CardContent>
+        </Card>
+
+        {/* Ratio Selection */}
+        <Card className="mb-4">
+          <CardHeader>
+            <CardTitle className="flex items-center gap-2">
+              <Beaker className="h-5 w-5" />
+              {t('syrupCalculator.ratio')}
+            </CardTitle>
+            <CardDescription>
+              {t('syrupCalculator.ratioDescription')}
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <div className="flex flex-wrap gap-2">
+              <Pill active={ratio === '1:1'} onClick={() => setRatio('1:1')}>
+                {t('syrupCalculator.thin')}
+              </Pill>
+              <Pill active={ratio === '3:2'} onClick={() => setRatio('3:2')}>
+                {t('syrupCalculator.medium')}
+              </Pill>
+              <Pill active={ratio === '2:1'} onClick={() => setRatio('2:1')}>
+                {t('syrupCalculator.thick')}
+              </Pill>
+            </div>
+          </CardContent>
+        </Card>
+
+        {/* Container Size */}
+        <Card className="mb-4">
+          <CardHeader>
+            <CardTitle className="flex items-center gap-2">
+              <CookingPot className="h-5 w-5" />
+              {t('syrupCalculator.containerSize')}
+            </CardTitle>
+            <CardDescription>
+              {t('syrupCalculator.containerDescription')}
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <div className="flex flex-wrap gap-2">
+              {containers.map(c => (
+                <Pill
+                  key={c.label}
+                  active={
+                    !isCustomContainer && selectedContainer === c.valueLiters
+                  }
+                  onClick={() => handleContainerSelect(c.valueLiters)}
+                >
+                  {c.label}
+                </Pill>
+              ))}
+              <Pill active={isCustomContainer} onClick={handleCustomContainer}>
+                {t('syrupCalculator.customSize')}
+              </Pill>
+            </div>
+
+            {isCustomContainer && (
+              <div className="mt-4 flex items-center gap-2">
+                <Input
+                  type="number"
+                  min={0.1}
+                  step={0.1}
+                  defaultValue={1}
+                  onChange={handleCustomVolumeChange}
+                  className="w-28"
+                />
+                <span className="text-sm text-muted-foreground">
+                  {VOLUME_INPUT_UNIT[units]}
+                </span>
+              </div>
+            )}
+          </CardContent>
+        </Card>
+
+        {/* Results */}
+        <Card className="mb-4">
+          <CardHeader>
+            <CardTitle className="flex items-center gap-2">
+              <Scale className="h-5 w-5" />
+              {t('syrupCalculator.results')}
+            </CardTitle>
+          </CardHeader>
+          <CardContent>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div className="rounded-lg bg-blue-50 dark:bg-blue-950/30 p-4 text-center">
+                <Droplets className="h-6 w-6 mx-auto mb-2 text-blue-500" />
+                <div className="text-sm text-muted-foreground mb-1">
+                  {t('syrupCalculator.water')}
+                </div>
+                <div className="text-2xl font-bold text-blue-700 dark:text-blue-300">
+                  {waterDisplay}
+                </div>
+                <div className="text-xs text-muted-foreground mt-1">
+                  ({waterWeightDisplay})
+                </div>
+              </div>
+
+              <div className="rounded-lg bg-amber-50 dark:bg-amber-950/30 p-4 text-center">
+                <Beaker className="h-6 w-6 mx-auto mb-2 text-amber-500" />
+                <div className="text-sm text-muted-foreground mb-1">
+                  {t('syrupCalculator.sugar')}
+                </div>
+                <div className="text-2xl font-bold text-amber-700 dark:text-amber-300">
+                  {sugarDisplay}
+                </div>
+              </div>
+
+              <div className="rounded-lg bg-green-50 dark:bg-green-950/30 p-4 text-center">
+                <Scale className="h-6 w-6 mx-auto mb-2 text-green-500" />
+                <div className="text-sm text-muted-foreground mb-1">
+                  {t('syrupCalculator.totalWeight')}
+                </div>
+                <div className="text-2xl font-bold text-green-700 dark:text-green-300">
+                  {totalDisplay}
+                </div>
+              </div>
+            </div>
+          </CardContent>
+        </Card>
+
+        {/* Instructions */}
+        <Card>
+          <CardHeader>
+            <CardTitle className="flex items-center gap-2">
+              <CookingPot className="h-5 w-5" />
+              {t('syrupCalculator.instructions')}
+            </CardTitle>
+          </CardHeader>
+          <CardContent>
+            <ol className="list-decimal list-inside space-y-3 text-sm">
+              <li>
+                {t('syrupCalculator.step1', {
+                  water: `${waterDisplay} (${waterWeightDisplay})`,
+                })}
+              </li>
+              <li>{t('syrupCalculator.step2')}</li>
+              <li>
+                {t('syrupCalculator.step3', {
+                  sugar: sugarDisplay,
+                })}
+              </li>
+              <li>{t('syrupCalculator.step4')}</li>
+              <li>{t('syrupCalculator.step5')}</li>
+            </ol>
+          </CardContent>
+        </Card>
+
+        <ToolFaq title={t('syrupCalculator.faq.title')} items={faqItems} />
+      </MainContent>
+
+      <PageAside>
+        <TipsCard
+          icon={<Lightbulb className="h-5 w-5" />}
+          title={t('syrupCalculator.tips')}
+          items={[1, 2, 3, 4].map(n => ({
+            title: t(`syrupCalculator.tip${n}Title`),
+            description: t(`syrupCalculator.tip${n}Description`),
+          }))}
+        />
+      </PageAside>
+    </PageGrid>
+  );
+}

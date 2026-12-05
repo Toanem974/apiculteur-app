@@ -1,0 +1,2834 @@
+{
+  "feedTypes": {
+    "title": "Feed types",
+    "description": "Your own feeds (e.g. a commercial invert syrup) with density and sugar content. They appear in the feeding form next to the standard types.",
+    "empty": "No custom feed types yet.",
+    "add": "Add feed type",
+    "name": "Name",
+    "namePlaceholder": "e.g. Apiinvert",
+    "form": "Form",
+    "sugarContent": "Sugar content (% by weight)",
+    "density": "Density (g/ml, liquids only)",
+    "densityHint": "Leave empty for solid feeds — they are entered by weight only.",
+    "sugarShort": "{{value}} % sugar",
+    "densityShort": "{{value}} g/ml",
+    "saveFailed": "Could not save the feed type. Is the name already in use?",
+    "deleteFailed": "Could not delete the feed type.",
+    "forms": {
+      "SYRUP": "Syrup",
+      "INVERT_SYRUP": "Invert syrup",
+      "FONDANT": "Fondant",
+      "CANDY": "Candy",
+      "DRY_SUGAR": "Dry sugar",
+      "HONEY": "Honey",
+      "PROTEIN": "Protein feed",
+      "OTHER": "Other"
+    }
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "apiaries": "Apiaries",
+    "hives": "Hives",
+    "inspections": "Inspections",
+    "queens": "Queens",
+    "allQueens": "All Queens",
+    "todos": "Todos",
+    "allTodos": "All Todos",
+    "settings": "Settings",
+    "admin": "Admin",
+    "users": "Users",
+    "feedback": "Feedback",
+    "logout": "Logout",
+    "allApiaries": "All Apiaries",
+    "createApiary": "Create Apiary",
+    "allHives": "All Hives",
+    "allInspections": "All Inspections",
+    "schedule": "Schedule",
+    "recent": "Recent",
+    "upcoming": "Upcoming",
+    "general": "General",
+    "harvests": "Harvests",
+    "allHarvests": "All Harvests",
+    "reports": "Reports",
+    "metrics": "Metrics",
+    "files": "Files",
+    "calendar": "Calendar",
+    "equipment": "Equipment",
+    "actions": "Bulk Add",
+    "tools": "Tools",
+    "syrupCalculator": "Syrup Calculator",
+    "broodTimeline": "Brood Timeline",
+    "swarmManagement": "Swarm Management",
+    "liebefelder": "Liebefelder Method",
+    "varroaManagement": "Varroa Management",
+    "documentation": "Documentation",
+    "hivehub": "HiveHub",
+    "treatmentProducts": "Treatment products",
+    "batchInspections": "Batch Inspections",
+    "frameSizes": "Frame Sizes",
+    "media": "Media",
+    "workerTokens": "Worker Tokens",
+    "userAvatar": "user avatar",
+    "more": "More",
+    "viewProject": "View Project",
+    "shareProject": "Share Project",
+    "deleteProject": "Delete Project",
+    "brand": "Hive Pal"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "add": "Add",
+    "remove": "Remove",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "import": "Import",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "confirm": "Confirm",
+    "view": "View",
+    "download": "Download",
+    "upload": "Upload",
+    "refresh": "Refresh",
+    "actions": "Actions",
+    "createNew": "Create New",
+    "navigate": "Navigate",
+    "refreshData": "Refresh Data",
+    "notifications": "Notifications",
+    "newHive": "New Hive",
+    "language": "Language",
+    "logout": "Log out",
+    "newInspection": "New Inspection",
+    "scheduleInspection": "Schedule Inspection",
+    "newQueen": "New Queen",
+    "recentInspections": "Recent Inspections",
+    "openMenu": "Open menu",
+    "deleting": "Deleting...",
+    "tryAgain": "Try Again",
+    "resolve": "Resolve",
+    "dismiss": "Dismiss"
+  },
+  "status": {
+    "loading": "Loading...",
+    "success": "Success",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Information",
+    "pending": "Pending",
+    "completed": "Completed",
+    "failed": "Failed",
+    "active": "Active",
+    "inactive": "Inactive",
+    "archived": "Archived"
+  },
+  "scoreLevel": {
+    "good": "Good",
+    "fair": "Fair",
+    "poor": "Poor"
+  },
+  "messages": {
+    "confirmDelete": "Are you sure you want to delete this item?",
+    "changesSaved": "Changes saved successfully",
+    "errorOccurred": "An error occurred",
+    "noData": "No data available",
+    "required": "This field is required",
+    "invalidEmail": "Invalid email address",
+    "invalidFormat": "Invalid format",
+    "notificationsComingSoon": "Notifications feature coming soon"
+  },
+  "releaseNotes": {
+    "title": "What's New in HivePal",
+    "version": "Version {{version}}",
+    "released": "Released {{date}}",
+    "newVersionAvailable": "New version v{{version}} is available!",
+    "checkLatestFeatures": "Check out the latest features and improvements.",
+    "whatsNew": "What's New",
+    "dismiss": "Dismiss"
+  },
+  "time": {
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "tomorrow": "Tomorrow",
+    "week": "Week",
+    "month": "Month",
+    "year": "Year",
+    "date": "Date",
+    "time": "Time",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds"
+  },
+  "months": {
+    "selectMonth": "Select month",
+    "january": "January",
+    "february": "February",
+    "march": "March",
+    "april": "April",
+    "may": "May",
+    "june": "June",
+    "july": "July",
+    "august": "August",
+    "september": "September",
+    "october": "October",
+    "november": "November",
+    "december": "December"
+  },
+  "season": {
+    "title": "Seasons",
+    "name": "Name",
+    "namePlaceholder": "e.g. Spring build-up",
+    "unnamedHint": "Shown as \"Autumn feeding\" until you give it a name.",
+    "start": "Starts",
+    "end": "Ends",
+    "pickDay": "Pick a day",
+    "takenHint": "Dotted days belong to another season. Picking one shortens that season.",
+    "shortened": "Shortened \"{{name}}\" to {{range}}.",
+    "undo": "Undo",
+    "editSeason": "Edit \"{{name}}\"",
+    "done": "Done",
+    "add": "Add season",
+    "remove": "Remove season",
+    "edit": "Edit season",
+    "empty": "No seasons yet. Add one to define your inspection and feeding calendar.",
+    "activeNow": "Now",
+    "inspectionInterval": "Inspection interval (days)",
+    "inspectionIntervalHint": "Leave empty to use the hive's base inspection interval.",
+    "inspectionEvery": "Inspect every {{days}} days",
+    "inspections": "Inspections",
+    "inspectionsHint": "Turn off for a season without inspections, e.g. winter. Nothing is scheduled or overdue until it ends.",
+    "noInspections": "No inspections",
+    "feeding": "Feeding season",
+    "feedingHint": "Track feedings against a target in this window.",
+    "feedingTarget": "Feeding target (kg sugar)",
+    "feedingTargetValue": "Feed {{amount}} kg sugar",
+    "overlapTitle": "Seasons overlap",
+    "overlap": "\"{{first}}\" and \"{{second}}\" both cover {{range}}. A date can only belong to one season.",
+    "unnamed": "Autumn feeding",
+    "untitled": "Unnamed season",
+    "noneConfigured": "No seasons configured.",
+    "source": {
+      "hive": "This hive",
+      "legacy": "Previous autumn feeding settings",
+      "apiary": "The apiary",
+      "default": "Hive Pal default"
+    },
+    "inheritedHint": "These seasons come from the apiary. Customise them to change dates, feeding or inspection intervals for this hive.",
+    "customHint": "These seasons apply to this hive only. Reset to inherit the apiary seasons again.",
+    "customise": "Customise for this hive",
+    "useApiarySeasons": "Use apiary seasons",
+    "strip": {
+      "today": "Today is {{date}}.",
+      "yearRound": "Year-round",
+      "yearRoundHint": "No season covers these days, so the year-round settings apply.",
+      "hiveInterval": "Each hive uses its own inspection interval",
+      "fromYearRound": "(year-round)",
+      "addSeason": "Add season here",
+      "more": "More options",
+      "key": {
+        "inspect": "Inspections",
+        "feeding": "Feeding",
+        "paused": "No inspections",
+        "yearRound": "Year-round",
+        "tick": "One inspection"
+      }
+    }
+  },
+  "unsavedChanges": "Unsaved changes",
+  "weather": {
+    "selectHiveToView": "Select a hive with an apiary to view weather",
+    "unableToLoad": "Unable to load weather data",
+    "noWeatherData": "No weather data available",
+    "currentWeather": "Current Weather",
+    "feelsLike": "Feels like {{temperature}}°C",
+    "humidity": "Humidity",
+    "wind": "Wind",
+    "nextHours": "Next 5 Hours",
+    "dayForecast": "7-Day Forecast",
+    "weatherForecast": "Weather Forecast"
+  },
+  "settings": {
+    "sso": "Single sign-on (SSO)",
+    "linkedAccounts": {
+      "title": "Linked accounts",
+      "description": "Other accounts you can use to sign in to Hive Pal",
+      "linked": "Linked",
+      "notLinked": "Not linked",
+      "link": "Link",
+      "unlink": "Unlink",
+      "linkFailed": "Could not link your {{provider}} account",
+      "unlinkFailed": "Could not unlink your {{provider}} account"
+    },
+    "managePreferences": "Manage your account and application preferences",
+    "generalSettings": "General Settings",
+    "configureLanguageRegional": "Configure your language and regional preferences",
+    "dateFormat": "Date Format",
+    "firstDayOfWeek": "First day of week",
+    "monday": "Monday",
+    "sunday": "Sunday",
+    "timeFormat": "Time format",
+    "time24h": "24-hour (17:00)",
+    "time12h": "12-hour (5:00 PM)",
+    "unitsOfMeasurement": "Units of Measurement",
+    "metric": "Metric (kg, km, °C)",
+    "imperial": "Imperial (lbs, miles, °F)",
+    "displayPreferences": "Display Preferences",
+    "customizeAppearance": "Customize the appearance of the application",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "notificationPreferences": "Notification Preferences",
+    "chooseNotificationMethod": "Choose how you want to be notified about important events",
+    "emailNotifications": "Email Notifications",
+    "receiveEmailUpdates": "Receive updates via email",
+    "pushNotifications": "Push Notifications",
+    "receiveBrowserNotifications": "Receive browser push notifications",
+    "inspectionReminders": "Inspection Reminders",
+    "upcomingInspectionsNotify": "Get notified about upcoming inspections",
+    "harvestReminders": "Harvest Reminders",
+    "harvestSchedulesNotify": "Get notified about harvest schedules",
+    "newsletter": {
+      "title": "Product updates",
+      "description": "Occasional emails about new Hive Pal features and beekeeping tips. Changes apply immediately.",
+      "label": "Send me product updates",
+      "subscribed": "You will receive product updates.",
+      "unsubscribed": "You will no longer receive product updates.",
+      "updateFailed": "Could not update your email preference. Please try again."
+    },
+    "accountSettings": "Account Settings",
+    "manageAccountInfo": "Manage your account information",
+    "name": "Name",
+    "enterName": "Enter your name",
+    "email": "Email",
+    "enterEmail": "Enter your email",
+    "password": "Password",
+    "changePassword": "Change your account password",
+    "passkeys": "Passkeys",
+    "passkeysDescription": "Sign in without a password using your device's biometrics or security key",
+    "passkeyNamePlaceholder": "Name (e.g. MacBook Touch ID)",
+    "passkeyAdd": "Add passkey",
+    "passkeyAdding": "Adding…",
+    "passkeyRemove": "Remove",
+    "passkeyUnnamed": "Unnamed passkey",
+    "passkeyAddedOn": "Added {{date}}",
+    "passkeysLoading": "Loading…",
+    "passkeysEmpty": "No passkeys yet.",
+    "passkeysLoadFailed": "Failed to load passkeys",
+    "passkeyAddFailed": "Failed to add passkey",
+    "passkeyAddCancelled": "Passkey enrollment cancelled or failed",
+    "passkeyDeleteFailed": "Failed to delete passkey",
+    "saveSettings": "Save Settings",
+    "preferencesUpdated": "Your preferences have been updated successfully.",
+    "failedToSavePreferences": "Failed to save your preferences. Please try again.",
+    "saving": "Saving...",
+    "dangerZone": "Danger Zone",
+    "dangerZoneDescription": "Irreversible actions for your account.",
+    "deleteAccount": "Delete account",
+    "deleteAccountDescription": "Permanently delete your account and all your apiaries, hives, inspections, photos, and other data. This cannot be undone. Export your data first if you want to keep a copy.",
+    "deleteAccountConfirmTitle": "Delete your account?",
+    "deleteAccountConfirmDescription": "This permanently deletes your account and all data you own. Apiaries shared with you by others are unaffected, and content you contributed to others' apiaries is kept but anonymized. This action cannot be undone.",
+    "deleteAccountExportReminder": "Want to keep a copy? Export your data before deleting.",
+    "deleteAccountExportLink": "Export my data",
+    "deleteAccountTypeEmail": "Type your email address {{email}} to confirm:",
+    "deleteAccountButton": "Delete my account",
+    "deleteAccountDeleting": "Deleting account...",
+    "accountDeleted": "Your account has been deleted.",
+    "deleteAccountFailed": "Failed to delete account. Please try again.",
+    "data": {
+      "title": "Data",
+      "description": "Export your account data for backup, or import from a previous export.",
+      "transferTitle": "Export and import",
+      "transferDescription": "Migrate between instances or keep your own backups.",
+      "open": "Open"
+    },
+    "dataTransfer": {
+      "title": "Data Transfer",
+      "description": "Export your account data for backup, or import a previous export to this account.",
+      "exportDescription": "Download a ZIP archive containing all apiaries you own and their data, including photos, documents, and audio.",
+      "startExport": "Start export",
+      "exportInProgress": "Export in progress…",
+      "importDescription": "Restore data from a previously created export ZIP. Imports are additive — every imported apiary becomes a new record under your account.",
+      "chooseFile": "Choose ZIP file…",
+      "importInProgress": "Import in progress…",
+      "recentJobs": "Recent jobs",
+      "recentJobsDescription": "Exports remain downloadable for 7 days.",
+      "noJobs": "No jobs yet.",
+      "columns": {
+        "type": "Type",
+        "status": "Status",
+        "created": "Created",
+        "progress": "Progress"
+      },
+      "failed": "Failed",
+      "expired": "Expired",
+      "viewSummary": "View summary",
+      "viewError": "View error",
+      "confirmImportTitle": "Import data into your account?",
+      "confirmImportDescription": "This will add all data from <bold>{{fileName}}</bold> to your account. Imports are additive and cannot be automatically undone.",
+      "startImport": "Start import",
+      "jobError": "Job error",
+      "importSummary": "Import summary",
+      "deleteConfirm": "Delete this job and its stored file?",
+      "toasts": {
+        "exportStarted": "Export started",
+        "exportStartedDescription": "Your export is being prepared. This may take a few minutes.",
+        "exportFailed": "Failed to start export",
+        "importStarted": "Import started",
+        "importStartedDescription": "Your data is being imported. This may take a few minutes.",
+        "importFailed": "Failed to start import",
+        "jobDeleted": "Job deleted",
+        "deleteFailed": "Failed to delete job"
+      }
+    }
+  },
+  "feedback": {
+    "title": "Send Feedback",
+    "description": "We value your feedback! Help us improve HivePal by sharing your thoughts, reporting bugs, or suggesting new features.",
+    "sendFeedback": "Send Feedback",
+    "type": "Feedback Type",
+    "selectType": "Select feedback type",
+    "typeBug": "Bug Report",
+    "typeSuggestion": "Feature Suggestion",
+    "typeOther": "Other",
+    "subject": "Subject",
+    "subjectPlaceholder": "Brief summary of your feedback",
+    "message": "Message",
+    "messagePlaceholder": "Please provide detailed information about your feedback...",
+    "email": "Email (Optional)",
+    "emailPlaceholder": "your@email.com",
+    "emailDescription": "Provide your email if you'd like to receive a response",
+    "submit": "Submit Feedback",
+    "thankYou": "Thank You!",
+    "submittedMessage": "Your feedback has been submitted successfully. We appreciate your input and will review it soon.",
+    "submitAnother": "Submit Another Feedback",
+    "toasts": {
+      "submitted": "Thank you for your feedback!",
+      "submitFailed": "Failed to submit feedback"
+    }
+  },
+  "alerts": {
+    "alert": "alert",
+    "alerts": "alerts",
+    "activeAlerts": "Active Alerts",
+    "activeAlert": "Active Alert"
+  },
+  "calendar": {
+    "title": "Calendar",
+    "both": "Both",
+    "inspections": "Inspections",
+    "actions": "Actions",
+    "today": "Today",
+    "noEventsScheduled": "No events scheduled",
+    "sevenDayViewTitle": "{{date}} - 7 Day View",
+    "previousWeek": "Previous Week",
+    "previousDay": "Previous Day",
+    "nextDay": "Next Day",
+    "nextWeek": "Next Week",
+    "dayHeader": "{{date}}",
+    "noEvents": "No events",
+    "overdueInspections": "Overdue Inspections ({{overdueInspectionsSize}})",
+    "viewInspection": "View Inspection",
+    "unknownHive": "Unknown hive",
+    "inspectionCount_one": "{{count}} inspection",
+    "inspectionCount_other": "{{count}} inspections",
+    "actionCount_one": "{{count}} action",
+    "actionCount_other": "{{count}} actions",
+    "inspectionOf": "Inspection of <hiveLink>{{hiveName}}</hiveLink>",
+    "actionsList": "Actions: {{types}}",
+    "actionOn": "{{type}} on <hiveLink>{{hiveName}}</hiveLink>"
+  },
+  "quickAdd": {
+    "title": "Add Entry",
+    "quickCheck": "Quick Check",
+    "inspection": "Inspection",
+    "action": "Action",
+    "photo": "Photo",
+    "document": "Document"
+  },
+  "photo": {
+    "title": "Add Photo",
+    "description": "Upload a photo with an optional caption.",
+    "caption": "Caption",
+    "optional": "optional",
+    "captionPlaceholder": "Describe the photo...",
+    "selectPhoto": "Select a photo",
+    "upload": "Upload Photo",
+    "uploading": "Uploading...",
+    "uploadSuccess": "Photo uploaded",
+    "uploadFailed": "Failed to upload photo",
+    "replace": "Replace",
+    "featurePhoto": "Feature Photo",
+    "deleteTitle": "Delete Photo?",
+    "deleteDescription": "This action cannot be undone. This will permanently delete this photo.",
+    "deleted": "Photo deleted",
+    "deleteFailed": "Failed to delete photo",
+    "featureAlt": "{{name}} photo",
+    "fileInfo": "{{name}} ({{size}} MB)",
+    "count_one": "{{count}} photo",
+    "count_other": "{{count}} photos",
+    "lightboxTitle": "Photo",
+    "featurePhotoAlt": "Feature photo"
+  },
+  "document": {
+    "title": "Add Document",
+    "description": "Upload a PDF or scanned document.",
+    "titleField": "Title",
+    "titlePlaceholder": "Document title",
+    "notes": "Notes",
+    "optional": "optional",
+    "notesPlaceholder": "Add notes about this document...",
+    "selectFile": "Select a file (PDF, JPEG, PNG)",
+    "upload": "Upload Document",
+    "uploading": "Uploading...",
+    "uploadSuccess": "Document uploaded",
+    "uploadFailed": "Failed to upload document",
+    "deleteTitle": "Delete Document?",
+    "deleteDescription": "This action cannot be undone. This will permanently delete this document.",
+    "deleted": "Document deleted",
+    "deleteFailed": "Failed to delete document"
+  },
+  "files": {
+    "title": "Files",
+    "allFiles": "All Files",
+    "photos": "Photos",
+    "documents": "Documents",
+    "audio": "Audio",
+    "search": "Search files...",
+    "filterByHive": "Filter by hive",
+    "filterByType": "Filter by type",
+    "noFiles": "No files uploaded yet",
+    "name": "Name",
+    "type": "Type",
+    "hive": "Hive",
+    "size": "Size",
+    "status": "Status",
+    "download": "Download",
+    "delete": "Delete",
+    "sendToAi": "Send to AI",
+    "sendAllPending": "Send all to AI ({{count}})",
+    "sentToAi": "Started AI for {{count}} recordings",
+    "audioStatus": {
+      "notTranscribed": "Not transcribed",
+      "queued": "Queued",
+      "transcribing": "Transcribing…",
+      "failed": "Transcription failed",
+      "transcribed": "Transcribed",
+      "analyzing": "Analyzing…",
+      "analysisFailed": "Analysis failed",
+      "ready": "AI suggestions ready"
+    },
+    "audioDeleteTitle": "Delete audio recording?",
+    "audioDeleted": "Audio deleted",
+    "apiary": "Apiary"
+  },
+  "quickCheck": {
+    "title": "Quick Check",
+    "description": "This action cannot be undone. This will permanently delete this quick check and its photos.",
+    "deleteTitle": "Delete Quick Check?",
+    "deleteDescription": "This action cannot be undone. This will permanently delete this quick check and its photos.",
+    "deleted": "Quick check deleted",
+    "deleteFailed": "Failed to delete quick check",
+    "dialogDescription": "Record a quick observation with tags and an optional note.",
+    "note": "Note",
+    "optional": "(optional)",
+    "notePlaceholder": "What did you observe?",
+    "photos": "Photos",
+    "photosOptional": "(optional, max 5)",
+    "addPhotos": "Add Photos",
+    "save": "Save Quick Check",
+    "saved": "Quick check saved",
+    "saveFailed": "Failed to save quick check",
+    "uploadFailed": "Failed to upload {{name}}",
+    "maxPhotos": "Maximum 5 photos allowed. You can add {{remaining}} more."
+  },
+  "timeline": {
+    "recentActivity": "Recent Activity",
+    "noActivity": "No activity recorded yet",
+    "noActivityApiary": "No activity recorded in this apiary yet",
+    "noMatchingFilters": "No events match the selected filters",
+    "allEvents": "All events",
+    "inspections": "Inspections",
+    "feeding": "Feeding",
+    "treatments": "Treatments",
+    "harvests": "Harvests",
+    "notes": "Notes",
+    "quickChecks": "Quick Checks",
+    "other": "Other",
+    "allTime": "All time",
+    "lastMonth": "Last month",
+    "last3Months": "Last 3 months",
+    "last6Months": "Last 6 months",
+    "lastYear": "Last year",
+    "allHives": "All hives",
+    "clearFilters": "Clear filters",
+    "showMore": "Show {{count}} more",
+    "showLess": "Show less",
+    "showDetails": "Show details",
+    "hideDetails": "Hide details",
+    "openInspection": "Open inspection",
+    "boxConfiguration": "Box configuration",
+    "maintenance": "Maintenance",
+    "inspection": "Inspection",
+    "overdue": "Overdue",
+    "scheduled": "Scheduled",
+    "cancelled": "Cancelled",
+    "doInspection": "Do inspection",
+    "reschedule": "Reschedule",
+    "inspectHive": "Inspect {{hiveName}}",
+    "strength": "Strength",
+    "honey": "Honey",
+    "queenSeen": "Queen seen",
+    "queenNotSeen": "Queen not seen",
+    "photo": "Photo",
+    "photos": "Photos",
+    "documents": "Documents",
+    "fromInspection": "From inspection",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "filterEventType": "Type",
+    "filterDateRange": "Range",
+    "filterHive": "Hive",
+    "undoSplit": "Undo split",
+    "actionLabel": {
+      "feeding": "Feeding",
+      "fed": "Fed {{amount}} of {{feed}}{{extra}}",
+      "sugarEquivalent": " (≈ {{kg}} kg sugar)",
+      "treatment": "Treatment",
+      "treatedWith": "Treated with {{product}} ({{quantity}} {{unit}})",
+      "frameManagement": "Frame management",
+      "addedFrames_one": "Added {{count}} frame",
+      "addedFrames_other": "Added {{count}} frames",
+      "harvest": "Harvest",
+      "harvested": "Harvested {{amount}} {{unit}}",
+      "note": "Note",
+      "statusChange": "Status change",
+      "statusChangedTo": "Status changed to {{to}}",
+      "statusChangedFromTo": "Status changed from {{from}} to {{to}}",
+      "split": "Colony split",
+      "splitSource_one": "Colony split: gave {{count}} brood frame to a new colony",
+      "splitSource_other": "Colony split: gave {{count}} brood frames to a new colony",
+      "splitTarget_one": "Colony split: created with {{count}} brood frame",
+      "splitTarget_other": "Colony split: created with {{count}} brood frames",
+      "cleaned": "Cleaned {{component}}",
+      "replaced": "Replaced {{component}}",
+      "combineSurvivor": "Colony combine: absorbed",
+      "combineAbsorbed": "Colony combine: merged into"
+    }
+  },
+  "syrupCalculator": {
+    "title": "Syrup Calculator",
+    "description": "Calculate sugar and water amounts for feeding syrup",
+    "intro": "Free sugar syrup calculator for beekeepers. Use 1:1 (thin) syrup for spring stimulation, 3:2 (medium) as an all-purpose feed, and 2:1 (thick) for fall feeding to build winter stores. Pick a container size and ratio — exact sugar and water weights are computed from sucrose displacement so the finished syrup fills your container.",
+    "units": "Units",
+    "unitsDescription": "Switch between metric and imperial measurements",
+    "metric": "Metric (L, g, kg)",
+    "imperial": "Imperial (qt, gal, lb)",
+    "ratio": "Syrup Ratio",
+    "ratioDescription": "Sugar to water ratio (by weight to volume)",
+    "thin": "Thin (1:1)",
+    "medium": "Medium (3:2)",
+    "thick": "Thick (2:1)",
+    "containerSize": "Container Size",
+    "containerDescription": "Total volume of syrup to prepare",
+    "customSize": "Custom",
+    "results": "Results",
+    "water": "Water",
+    "sugar": "Sugar",
+    "totalWeight": "Total weight",
+    "instructions": "Instructions",
+    "step1": "Measure {{water}} of water",
+    "step2": "Heat the water until warm (not boiling)",
+    "step3": "Add {{sugar}} of white granulated sugar",
+    "step4": "Stir until the sugar is completely dissolved",
+    "step5": "Let the syrup cool to room temperature before feeding",
+    "tips": "Tips & Usage Guide",
+    "tip1Title": "Thin syrup (1:1)",
+    "tip1Description": "Best for spring feeding to stimulate brood rearing and simulate a nectar flow. Use when bees need encouragement to build up.",
+    "tip2Title": "Medium syrup (3:2)",
+    "tip2Description": "A good all-purpose syrup. Works well for both spring stimulation and light fall feeding.",
+    "tip3Title": "Thick syrup (2:1)",
+    "tip3Description": "Best for fall/autumn feeding to build up winter stores. Bees can store it quickly with less effort to evaporate excess water.",
+    "tip4Title": "General tips",
+    "tip4Description": "Always use white granulated sugar — never brown sugar, molasses, or artificial sweeteners. Do not boil the syrup as it can create HMF (hydroxymethylfurfural) which is toxic to bees. Feed in the evening to reduce robbing.",
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "What sugar-to-water ratio should I use to feed bees?",
+          "answer": "Use 1:1 syrup (equal parts sugar and water by weight) in spring to stimulate brood rearing, 3:2 as a general-purpose feed, and 2:1 (two parts sugar to one part water) in fall to build winter stores. Thick syrup is easier for bees to convert to capped stores; thin syrup mimics a nectar flow."
+        },
+        {
+          "question": "When should I feed bees thin (1:1) syrup?",
+          "answer": "Feed 1:1 syrup in spring or whenever you want to stimulate brood rearing. Its water content mimics a natural nectar flow, encouraging the queen to lay and the colony to build up."
+        },
+        {
+          "question": "When should I feed bees thick (2:1) syrup?",
+          "answer": "Feed 2:1 syrup in late summer and fall to help colonies build winter stores. The lower water content means bees spend less energy evaporating it before capping."
+        },
+        {
+          "question": "Can I use brown sugar, honey, or molasses to make bee syrup?",
+          "answer": "No. Use only white granulated cane or beet sugar. Brown sugar, molasses, and unrefined sweeteners contain compounds that cause dysentery in bees. Honey from unknown sources can also transmit disease."
+        },
+        {
+          "question": "Should I boil sugar syrup for bees?",
+          "answer": "No. Heat the water until warm enough to dissolve the sugar, but do not boil. Boiling sugar syrup produces hydroxymethylfurfural (HMF), which is toxic to bees."
+        },
+        {
+          "question": "How much sugar do I need for one liter of 1:1 syrup?",
+          "answer": "For one liter of finished 1:1 syrup, you need roughly 613 g of water and 613 g of white granulated sugar. The exact amounts depend on the ratio and final volume — this calculator computes them based on sucrose displacement."
+        }
+      ]
+    },
+    "meta": {
+      "title": "Sugar Syrup Calculator for Beekeepers — Hive Pal",
+      "description": "Free sugar syrup calculator for beekeepers. Compute exact sugar and water amounts for 1:1, 3:2, or 2:1 syrup at any container size, in metric or imperial units.",
+      "ogDescription": "Free calculator for bee sugar syrup. Get precise sugar and water amounts for 1:1, 3:2, or 2:1 ratios at any container size.",
+      "appName": "Sugar Syrup Calculator",
+      "appDescription": "Free calculator for bee feeding syrup. Computes exact sugar and water amounts for 1:1, 3:2, or 2:1 ratios at any container size, in metric or imperial units.",
+      "howTo": {
+        "name": "How to make sugar syrup for bees",
+        "description": "Step-by-step recipe for preparing 1:1, 3:2, or 2:1 sugar syrup for feeding honey bees, with sugar and water amounts calculated for any container size.",
+        "steps": [
+          {
+            "name": "Measure the water",
+            "text": "Measure {{water}} ({{waterWeight}}) of water."
+          },
+          {
+            "name": "Warm the water",
+            "text": "Heat the water until warm (not boiling)."
+          },
+          {
+            "name": "Add the sugar",
+            "text": "Add {{sugar}} of white granulated sugar."
+          },
+          {
+            "name": "Stir to dissolve",
+            "text": "Stir until the sugar is completely dissolved."
+          },
+          {
+            "name": "Cool before feeding",
+            "text": "Let the syrup cool to room temperature before feeding."
+          }
+        ]
+      }
+    }
+  },
+  "liebefelder": {
+    "title": "Liebefelder Schätzmethode",
+    "description": "Colony strength estimator",
+    "intro": "The Liebefelder method estimates colony strength by assessing comb area in eighths (1/8 steps): how much is covered with bees, brood, pollen, and feed. Estimation values and seasonal guidelines are based on the population-estimation cheat sheet by Dr. Pia Aumeier, Germany.",
+    "source": "Source: Dr. Pia Aumeier, Germany",
+    "frameType": {
+      "title": "Frame type",
+      "description": "Choose the frame format used in your hive — it determines the estimation values per eighth.",
+      "custom": "Custom",
+      "customDescription": "Enter your own estimation values for one eighth of a comb side.",
+      "names": {
+        "zander": "Zander",
+        "dnm": "Deutsch-Normal",
+        "langstroth": "Langstroth",
+        "dadant": "Dadant"
+      },
+      "customHint": "Enter the comb-side frame dimensions. Hive Pal derives bees, drones, brood cells, pollen and feed per 1/8 from Zander by scaling with frame area.",
+      "customWidth": "Width (mm)",
+      "customHeight": "Height (mm)",
+      "customDerived": "Derived from Zander ({{dimensions}}) at {{ratio}}× area. The calculated per-1/8 values are shown in the reference card."
+    },
+    "counts": {
+      "title": "Counts — total eighths",
+      "description": "Sum the eighths of comb area across all comb sides for each category. One eighth holds about {{bees}} bees ({{frame}}). Brood and stores are optional — they are needed for split evaluation and feed assessment.",
+      "decrease": "Decrease",
+      "increase": "Increase"
+    },
+    "fields": {
+      "bees": "Bees",
+      "beesHint": "comb area covered with a layer of bees, both sides counted",
+      "cappedWorkerBrood": "Capped worker brood",
+      "cappedWorkerBroodHint": "emerges within 0–12 days",
+      "openWorkerBrood": "Open worker brood",
+      "openWorkerBroodHint": "emerges within 13–21 days",
+      "droneBrood": "Drone brood",
+      "droneBroodHint": "capped 0–14 d, open 15–24 d",
+      "pollen": "Pollen",
+      "pollenHint": "stored bee bread",
+      "feed": "Feed / honey",
+      "feedHint": "capped or open stores"
+    },
+    "result": {
+      "title": "Result",
+      "empty": "Enter your eighth counts above to see the estimate.",
+      "bees": "Bees",
+      "wabengassen": "Wabengassen",
+      "wabengassenNote": "≈ 1,000 bees each",
+      "strengthField": "Strength field",
+      "strengthFieldNote": "for inspection",
+      "cappedBrood": "Capped worker brood",
+      "openBrood": "Open worker brood",
+      "droneBrood": "Drone brood",
+      "cells": "cells",
+      "pollen": "Pollen",
+      "feed": "Feed / honey",
+      "emergeNote": "Within the next 12 days, ~{{cells}} bees will emerge from the capped worker brood — roughly {{gassen}} additional Wabengassen. Expand the hive in time."
+    },
+    "evaluation": {
+      "title": "Seasonal evaluation",
+      "description": "Compare the measured colony against the seasonal benchmarks by Dr. Pia Aumeier, Germany.",
+      "selectPrompt": "Select a context to evaluate the colony.",
+      "enterCountsFirst": "Enter your counts above first.",
+      "contexts": {
+        "split_mid_may": "Split by mid-May",
+        "split_end_may": "Split by end of May",
+        "split_mid_june": "Split by mid-June",
+        "winter_aug": "Wintering, mid-August",
+        "winter_oct": "Wintering, end of October"
+      },
+      "checks": {
+        "minBees": "≥ {{min}} bees (measured: ~{{measured}})",
+        "minCappedBrood": "≥ {{min}} capped worker brood cells (measured: ~{{measured}})",
+        "minOpenBrood": "≥ {{min}} open worker brood cells (measured: ~{{measured}})"
+      },
+      "splitNote": "A broodless mating split (Begattungsableger) created by mid-May needs only ≥ 1,000 bees and no brood.",
+      "winterAug": {
+        "check": "> 15,000 bees regardless of brood (measured: ~{{measured}})",
+        "note": "Applies to established colonies in mid-August: a colony this strong hangs through into the floor across more than 5 Wabengassen. Weaker, shrinking colonies and this year's splits are assessed at the end of October instead."
+      },
+      "winterOct": {
+        "ready": "Ready for winter — ~{{bees}} bees on {{gassen}} Wabengassen (5 or more occupied gaps; over 5,000 bees).",
+        "minimal": "Minimal wintering strength — ~{{bees}} bees on 4 Wabengassen (around 5,000 bees).",
+        "atRisk": "Strongly at risk of winter loss — ~{{bees}} bees on {{gassen}} Wabengassen (3 or fewer occupied gaps; under 5,000 bees). Combine or dissolve.",
+        "note": "Assess as late as possible, after a cold night (≈ 5 °C), by counting the Wabengassen occupied by bees."
+      }
+    },
+    "reference": {
+      "title": "One eighth of a {{frame}} comb side contains…",
+      "bees": "Bees",
+      "drones": "Drones",
+      "workerBroodCells": "Worker brood (capped/open)",
+      "droneBroodCells": "Drone brood (capped/open)",
+      "pollenG": "Pollen",
+      "feedG": "Feed / honey",
+      "cellsValue": "{{value}} cells"
+    },
+    "tips": {
+      "coverage": {
+        "title": "How to assess coverage",
+        "pullFrames": {
+          "title": "Pull out each frame",
+          "description": "Remove one frame at a time. Look straight at each side and estimate in eighths how much of the comb surface is covered with bees, brood, pollen, or feed."
+        },
+        "bothSides": {
+          "title": "Count both sides",
+          "description": "Each frame has two sides. A frame fully covered with bees on both sides adds 16 eighths to the total."
+        },
+        "roundDown": {
+          "title": "Round down when in doubt",
+          "description": "Underestimating is safer than overestimating — round to the nearest lower eighth."
+        }
+      },
+      "emergence": {
+        "title": "When does the brood emerge?",
+        "capped": {
+          "title": "Capped worker brood",
+          "description": "All currently capped worker cells emerge within 0–12 days."
+        },
+        "open": {
+          "title": "Open worker brood",
+          "description": "Open worker cells emerge within 13–21 days."
+        },
+        "drone": {
+          "title": "Drone brood",
+          "description": "Capped drone cells emerge within 0–14 days, open drone cells within 15–24 days."
+        },
+        "ruleOfThumb": {
+          "title": "Rule of thumb",
+          "description": "About 1,000 emerged bees fill one Wabengasse — expand the hive before the colony outgrows it."
+        }
+      },
+      "feed": {
+        "title": "Required feed stores",
+        "yearRound": {
+          "title": "Throughout the year",
+          "description": "At least 1 kg of feed at all times — for production colonies and splits alike."
+        },
+        "warmRegion": {
+          "title": "Wintering, warm region (e.g. NRW)",
+          "description": "Production colonies: 13 kg pure sugar = 18 kg / 13 L syrup ≈ 8 full Zander combs. Splits: 10 kg sugar = 14 kg / 10 L syrup ≈ 6 full Zander combs."
+        },
+        "coolRegion": {
+          "title": "Wintering, cool region (e.g. BW, Bavaria)",
+          "description": "Production colonies: 20 kg pure sugar = 28 kg / 20 L syrup ≈ 12 full Zander combs. Splits: 15 kg sugar = 21 kg / 15 L syrup ≈ 9 full Zander combs."
+        },
+        "spring": {
+          "title": "Before the spring flow (Feb–Mar)",
+          "description": "In a wet, cold early spring: at least 10 kg of feed remaining."
+        }
+      },
+      "development": {
+        "title": "Development times until emergence",
+        "queen": {
+          "title": "Queen — 16 days",
+          "description": "From the egg (swarm or silent supersedure): 3 d egg + 5 d larva + 8 d pupa. Emergency cells started from a ~2-day-old larva emerge after just 11 days. One queen per colony."
+        },
+        "worker": {
+          "title": "Worker — 21 days",
+          "description": "From the fertilized egg: 3 d egg + 6 d larva + 12 d pupa. A colony holds 5,000–40,000 workers."
+        },
+        "drone": {
+          "title": "Drone — 24 days",
+          "description": "From the unfertilized egg: 3 d egg + 7 d larva + 14 d pupa. A colony holds 0–1,000 drones."
+        }
+      }
+    },
+    "meta": {
+      "title": "Liebefelder Colony Strength Calculator — Hive Pal",
+      "description": "Free Liebefelder Schätzmethode calculator. Estimate bee population, brood cells, pollen and feed stores by counting comb eighths — with seasonal evaluation guidelines by Dr. Pia Aumeier.",
+      "ogDescription": "Estimate colony strength with the Liebefelder Schätzmethode: bees, brood, pollen and feed from 1/8 comb counts, plus seasonal strength evaluation.",
+      "appName": "Liebefelder Colony Strength Calculator",
+      "appDescription": "Free Liebefelder Schätzmethode calculator. Estimate bee population, brood cells, pollen and feed stores by counting comb eighths, with seasonal evaluation guidelines by Dr. Pia Aumeier."
+    }
+  },
+  "broodTimeline": {
+    "title": "Brood Development Timeline",
+    "description": "Explore the development stages of queen, worker, and drone bees from egg to adult",
+    "intro": "Visualize honey bee brood development from egg to adult. Queens emerge in 16 days, workers in 21, and drones in 24 — split across four stages: egg, larva, pupa, and adult. Pick a starting date to project capping and emergence days for inspection planning.",
+    "beeType": "Bee Type",
+    "beeTypeDescription": "Select a caste to view its development timeline",
+    "queen": "Queen",
+    "worker": "Worker",
+    "drone": "Drone",
+    "compareAll": "Compare All",
+    "dateSelector": "Start Date",
+    "dateSelectorDescription": "Optionally select when eggs were laid to see calendar dates on the timeline",
+    "pickDate": "Pick a date",
+    "timeline": "Development Timeline",
+    "totalDays": "Total: {{days}} days",
+    "daysUnit": "days",
+    "stage": {
+      "egg": "Egg",
+      "larva": "Larva",
+      "pupa": "Pupa",
+      "adult": "Adult"
+    },
+    "days": "Days {{start}}–{{end}}",
+    "day": "Day {{day}}",
+    "durationOne": "1 day",
+    "durationOther": "{{count}} days",
+    "queenEggDesc": "Laid in queen cup",
+    "queenLarvaDesc": "Fed exclusively royal jelly",
+    "queenPupaDesc": "Capped, rapidly develops",
+    "queenAdultDesc": "Emerges, mates within days",
+    "workerEggDesc": "Tiny white egg upright in cell",
+    "workerLarvaDesc": "Fed royal jelly, then bee bread & honey",
+    "workerPupaDesc": "Cell capped, metamorphosis",
+    "workerAdultDesc": "Emerges as fully formed worker",
+    "droneEggDesc": "Larger cells, unfertilised eggs",
+    "droneLarvaDesc": "Similar feeding to workers",
+    "dronePupaDesc": "Capped, develops into drone",
+    "droneAdultDesc": "Emerges as drone",
+    "funFacts": "Fun Facts",
+    "fact1Title": "Queen vs Worker",
+    "fact1Description": "The only difference between a queen and a worker is diet. Larvae fed exclusively royal jelly develop into queens — completing development in just 16 days compared to 21 for workers.",
+    "fact2Title": "Drone development",
+    "fact2Description": "Drones take the longest to develop (24 days) and come from unfertilised eggs. They have no father but do have a grandfather!",
+    "fact3Title": "The egg stage",
+    "fact3Description": "All three castes share the same 3-day egg stage. The queen lays each egg vertically in the cell; it gradually tilts over before hatching.",
+    "fact4Title": "Capping timing",
+    "fact4Description": "Workers cap queen cells on day 8, worker cells on day 9, and drone cells on day 10. Spotting capped cells helps identify what's developing inside.",
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "How long does it take for a honey bee to develop?",
+          "answer": "Queens emerge after 16 days, workers after 21 days, and drones after 24 days. All three pass through four stages — egg (3 days), larva, pupa, and adult — but the larval and pupal stages differ in length by caste."
+        },
+        {
+          "question": "When are worker bee cells capped?",
+          "answer": "Worker brood cells are capped on day 9, when the larva spins its cocoon and enters the pupal stage. Worker bees emerge on day 21."
+        },
+        {
+          "question": "When are queen cells capped and when do queens emerge?",
+          "answer": "Queen cells are capped on day 8 and virgin queens emerge on day 16 from the egg being laid. Queens develop fastest because they are fed royal jelly throughout the larval stage."
+        },
+        {
+          "question": "How long do drones take to emerge?",
+          "answer": "Drones take 24 days from egg to emergence — the longest of any caste. Drone cells are capped around day 10."
+        }
+      ]
+    },
+    "meta": {
+      "title": "Honey Bee Brood Development Timeline — Hive Pal",
+      "description": "Free brood development timeline for queen, worker, and drone honey bees. Visualize each stage (egg, larva, pupa, adult) with day counts and project capping or emergence dates from any start date.",
+      "ogDescription": "Visualize queen, worker, and drone brood stages with day counts and projected dates.",
+      "appName": "Honey Bee Brood Development Timeline",
+      "appDescription": "Visualize honey bee brood development stages (egg, larva, pupa, adult) for queens, workers, and drones. Project capping and emergence dates from any start date."
+    }
+  },
+  "swarmManagement": {
+    "backToOverview": "Back to Swarm Management",
+    "eyebrow": "Swarm control guidance",
+    "title": "Swarm Management",
+    "intro": "Free reference guides for honey bee swarm control. Compare proven methods like the Demaree, plan follow-up inspections, and reduce the risk of losing colonies to swarming during the busy spring season.",
+    "cards": {
+      "available": "Available",
+      "comingSoon": "Coming soon",
+      "placeholderCta": "Not available yet",
+      "demaree": {
+        "title": "Demaree Method",
+        "description": "A swarm-control method that separates the queen from most brood, reducing congestion while keeping the colony strong and productive.",
+        "detail": "Review the method, generate a follow-up plan, and save the checkpoints as scheduled inspections.",
+        "cta": "Open guide"
+      },
+      "pagden": {
+        "title": "Pagden split",
+        "description": "The classic artificial swarm technique. Move the original queen to a new hive on the original stand, controlling swarming impulse while maintaining colony strength.",
+        "detail": "Review the method, generate a follow-up plan, and save the checkpoints as scheduled inspections.",
+        "cta": "Open guide"
+      },
+      "artificialSwarm": {
+        "title": "Artificial swarm",
+        "description": "A variation where the queen stays in the parent colony. Move a frame with one queen cell to the new hive on the original stand — useful when the queen cannot be found.",
+        "detail": "Review the method, generate a follow-up plan, and save the checkpoints as scheduled inspections.",
+        "cta": "Open guide"
+      }
+    },
+    "aside": {
+      "title": "Choosing a method",
+      "description": "Use this section to compare swarm-control approaches and pick the one that fits your hive setup, labour rhythm, and management style.",
+      "points": [
+        "Start with a method whose follow-up schedule you can reliably meet during the swarm season.",
+        "Prefer techniques that match your preferred brood arrangement, available equipment, and comfort finding queens quickly.",
+        "Once you choose a method, open its guide page for the step-by-step reference and planning tools."
+      ],
+      "criticalTimingTitle": "Critical timing",
+      "criticalTimingLead": "The first follow-up is the point where timing matters most.",
+      "criticalTimingDetail": "If that queen-cell check slips beyond the recommended window, cells may be close to emergence and the colony can quickly return to swarm mode."
+    },
+    "demaree": {
+      "badge": "Reference method",
+      "title": "Demaree Method",
+      "description": "A reference Demaree workflow for strong colonies showing swarm pressure, with practical follow-up timing built into an inspection planner.",
+      "intro": "The Demaree method is a classic swarm-control technique for strong honey bee colonies that keeps the colony intact while relieving congestion. The queen stays below an excluder with fresh comb to lay; the bulk of the brood is moved above two honey supers, separating the queen pheromone trail from the broodnest. Follow up around day 7–8, day 14–15, and day 21–22 to remove emergency queen cells before they emerge.",
+      "overviewTitle": "Method overview",
+      "overviewLead": "Use the Demaree method when the colony is strong, the queen is laying well, and you want to ease swarm pressure without breaking the production colony into separate units.",
+      "overviewPoints": [
+        "Read through the full method before opening the hive, then carry it out consistently so the brood moves, box order, and flying-bee return pattern all support the same plan.",
+        "Keep the laying queen below the excluder with room to continue laying, move most brood above, and give the colony space upward so congestion does not rebuild immediately.",
+        "Once the initial setup is finished, generate the follow-up plan from the actual setup date and treat the warning banners as prompts to review your timing, especially around the day 7 to 8 queen-cell check."
+      ],
+      "prerequisitesTitle": "Prerequisites",
+      "prerequisites": [
+        "Check that the hive is a strong colony with enough bees and brood to justify the method.",
+        "Confirm there is clear swarm pressure, such as congestion, charged queen cells, or a colony building hard into the flow.",
+        "Make sure you can find and confidently retain the laying queen in the lower brood box.",
+        "Have a queen excluder ready, with at least two honey supers available to stack above it.",
+        "Prepare a spare brood box with drawn comb so the colony can be rearranged without leaving the queen cramped.",
+        "Choose a settled weather window so the colony can reorganise without a prolonged interruption."
+      ],
+      "stepsTitle": "Method Detail",
+      "stepsDescription": "If unexpected queen cells are found during an inspection follow the steps below",
+      "methodDetail": {
+        "preparation": {
+          "title": "Preparation",
+          "items": [
+            {
+              "text": "Find a spare brood box with foundation or drawn comb.",
+              "children": [
+                "Using foundation may reduce honey crop as the bees will use a lot of stores for wax generation."
+              ]
+            },
+            {
+              "text": "Move the brood box(es) off the hive floor and place the new empty box at the bottom."
+            }
+          ]
+        },
+        "huntTheQueen": {
+          "title": "Hunt the Queen",
+          "items": [
+            {
+              "text": "Inspect the old brood box(es) and locate the Queen."
+            },
+            {
+              "text": "Take her and the frame she was found on and place it in the centre of the new box, removing any queen cells that are on that frame."
+            }
+          ]
+        },
+        "broodManipulation": {
+          "title": "Brood Manipulation",
+          "items": [
+            {
+              "text": "If using double brood, manipulate the frames so that all brood is in a single box.",
+              "children": [
+                "If there are more than will fit, add the remainder to the bottom box with the queen and redistribute the empty frames."
+              ]
+            },
+            {
+              "text": "Make sure to knock down all queen cells.",
+              "children": [
+                "With the queen safe you can shake bees off the frames to make sure you find them all."
+              ]
+            },
+            {
+              "text": "(Double Brood) - You should now have three brood boxes.",
+              "children": [
+                "Box with the queen, mostly empty directly on the hive floor.",
+                "Box with no brood - place this on top of the queen to retain double brood status.",
+                "Box with all the brood - keep this aside for now."
+              ]
+            }
+          ]
+        },
+        "reassembly": {
+          "title": "Reassembly",
+          "items": [
+            {
+              "text": "Put the queen excluder on top of the new brood boxes."
+            },
+            {
+              "text": "Add the supers (minimum 2, add extra if more space is required)."
+            },
+            {
+              "text": "Place an additional queen excluder over the supers."
+            },
+            {
+              "text": "The box with all the brood now goes on top of the supers."
+            },
+            {
+              "text": "Fit crown board and roof and the job is done."
+            }
+          ]
+        }
+      },
+      "advantagesTitle": "Why the method works",
+      "advantagesDescription": "The Demaree method relieves swarm pressure by redistributing brood and flying bees without splitting the colony into separate working units.",
+      "advantages": [
+        "The queen keeps laying in the lower box while the upper brood area loses the support pattern that usually feeds swarm preparation.",
+        "Flying bees continue to return to the original stand, which helps maintain activity below and reduces congestion in the brood moved upward.",
+        "Because the colony stays together, the method can preserve honey-gathering momentum better than a full artificial split."
+      ],
+      "followUpTitle": "Follow-up timing",
+      "followUpDayHeader": "Day",
+      "followUpTaskHeader": "Task",
+      "followUp": [
+        {
+          "day": "Day 7-8",
+          "task": "Inspect the brood-above-super box for queen cells and remove any that have been started."
+        },
+        {
+          "day": "Day 14-15",
+          "task": "Review again for any late-started queen cells and confirm the brood arrangement still supports the Demaree setup."
+        },
+        {
+          "day": "Day 21-22",
+          "task": "Carry out a final review to decide whether the colony can be normalised or still needs close swarm-pressure monitoring."
+        }
+      ],
+      "prosConsTitle": "Pros and Cons",
+      "prosTitle": "Advantages",
+      "consTitle": "Disadvantages",
+      "pros": [
+        "Works well as a swarm control method.",
+        "Can be used for queen-right cell raising when queen rearing, without the need to set up another colony.",
+        "Comb renewal is simple.",
+        "Good brood combs can be drawn out in the top box.",
+        "The effect is similar to an artificial swarm, but the colony is kept together."
+      ],
+      "cons": [
+        "As with other swarm control methods one queen cell missed in the top box may result in a swarm.",
+        "Large colonies result, so probably not a good method for beginners as bees need to be shaken off all combs.",
+        "There may be heavy lifting.",
+        "Regular inspections are essential.",
+        "You MUST understand the basics."
+      ],
+      "faq": {
+        "title": "Frequently asked questions",
+        "items": [
+          {
+            "question": "What is the Demaree method?",
+            "answer": "The Demaree method is a classic swarm-control technique that vertically separates the laying queen from most of the brood within a single hive. The queen stays below a queen excluder on largely empty comb; the brood is moved above two or more honey supers so the colony stays together while swarm pressure eases."
+          },
+          {
+            "question": "When should I use the Demaree method?",
+            "answer": "Use the Demaree method on strong colonies showing clear swarm pressure — heavy congestion, charged queen cells, or a colony pushing hard into a flow — when you want to keep the colony intact rather than splitting it."
+          },
+          {
+            "question": "When should I inspect after a Demaree setup?",
+            "answer": "Inspect at day 7-8, day 14-15, and day 21-22 after the setup. The day 7-8 check is the most critical — emergency queen cells started during the swarm impulse must be removed before they approach emergence around day 14-16."
+          },
+          {
+            "question": "Does the Demaree method create a separate split or nucleus colony?",
+            "answer": "No. Unlike an artificial swarm or Pagden split, the Demaree method keeps all the bees in one hive. The colony remains a single working unit which often preserves honey-gathering momentum better than splitting."
+          },
+          {
+            "question": "What equipment do I need for the Demaree method?",
+            "answer": "You need a queen excluder (sometimes two), a spare brood box with drawn comb or foundation, and at least two honey supers to stack between the queen and the relocated brood."
+          },
+          {
+            "question": "What is the biggest risk with the Demaree method?",
+            "answer": "Missing a queen cell in the upper brood box during the day 7-8 check is the biggest risk — the colony can still swarm if a virgin queen emerges above the excluder. Shaking bees off every brood frame helps spot all cells."
+          }
+        ]
+      },
+      "meta": {
+        "title": "Demaree Method: Swarm Control Guide and Planner — Hive Pal",
+        "description": "Free reference guide and inspection planner for the Demaree swarm-control method. Prerequisites, step-by-step instructions, follow-up timing, and pros/cons for honey bee beekeepers.",
+        "ogDescription": "Step-by-step Demaree method for honey bee swarm control, with follow-up timing and an inspection planner.",
+        "appName": "Demaree Swarm-Control Method Guide and Planner",
+        "appDescription": "Reference guide and inspection planner for the Demaree swarm-control method, with prerequisites, step-by-step instructions, pros/cons, and follow-up timing.",
+        "howTo": {
+          "name": "How to perform the Demaree swarm-control method",
+          "description": "Step-by-step Demaree procedure for relieving swarm pressure in a strong honey bee colony without splitting it.",
+          "steps": [
+            {
+              "name": "Preparation",
+              "text": "Place a spare brood box with drawn comb or foundation on the hive floor below the existing brood."
+            },
+            {
+              "name": "Hunt the queen",
+              "text": "Find the laying queen, place her and the frame she is on into the centre of the new bottom box, and remove any queen cells from that frame."
+            },
+            {
+              "name": "Brood manipulation",
+              "text": "Consolidate brood frames above and knock down every queen cell. Shake bees off frames to make sure no cells are missed."
+            },
+            {
+              "name": "Reassembly",
+              "text": "Stack queen excluder, two or more honey supers, a second queen excluder, and the brood box above. Refit the crown board and roof."
+            },
+            {
+              "name": "Follow-up at day 7-8",
+              "text": "Inspect the upper brood box for emergency queen cells and remove any that have been started."
+            },
+            {
+              "name": "Follow-up at day 14-15",
+              "text": "Recheck for late-started queen cells and confirm the brood arrangement still supports the Demaree setup."
+            },
+            {
+              "name": "Follow-up at day 21-22",
+              "text": "Carry out a final review and decide whether the colony can be normalised or still needs close monitoring."
+            }
+          ]
+        }
+      }
+    },
+    "planner": {
+      "title": "Demaree inspection planner",
+      "description": "Generate the standard checkpoints, adjust dates if needed, and save them as scheduled inspections for one hive.",
+      "hiveLabel": "Hive",
+      "hivePlaceholder": "Select a hive",
+      "startDateLabel": "Demaree setup date",
+      "startDatePlaceholder": "Pick the setup date",
+      "generate": "Generate checkpoints",
+      "selectedHive": "Selected hive",
+      "emptyState": "Choose a hive and setup date, then generate the follow-up checkpoints.",
+      "notesLabel": "Inspection notes",
+      "notesChecklistLabel": "Checklist",
+      "checkpointPrefix": "Demaree checkpoint:",
+      "dayOffset_one": "Day {{count}}",
+      "dayOffset_other": "Day {{count}}",
+      "save": "Save scheduled inspections",
+      "saving": "Saving inspections...",
+      "saveSuccess_one": "Saved {{count}} Demaree checkpoint as scheduled inspection.",
+      "saveSuccess_other": "Saved {{count}} Demaree checkpoints as scheduled inspections.",
+      "partialSave": "Saved {{successCount}} checkpoints, but {{failedCount}} failed. Review upcoming inspections before retrying.",
+      "saveError": "Unable to save the Demaree plan. Some inspections may not have been created.",
+      "noHives": "You need at least one hive in the active apiary before you can create a Demaree plan.",
+      "signInTitle": "Sign in to plan your inspections",
+      "signInDescription": "Create a free account to generate Demaree checkpoints, link them to one of your hives, and save them as scheduled inspections.",
+      "signInCta": "Sign in",
+      "registerCta": "Create free account",
+      "atAGlanceTitle": "At a glance",
+      "atAGlanceDescription": "Quick reference for the standard Demaree follow-ups.",
+      "checkpoints": {
+        "setup": {
+          "title": "Initial Demaree setup",
+          "summary": "Perform the brood rearrangement, confirm the laying queen is below the excluder, and leave the colony with room above.",
+          "checklist": [
+            "Confirm the laying queen is in the lower brood box.",
+            "Place the brood and supers in the planned Demaree order.",
+            "Record any details you want visible at the next inspection."
+          ]
+        },
+        "queenCellCheck": {
+          "title": "Queen-cell check",
+          "summary": "Inspect the upper brood area around day 7 to 8 and remove emergency queen cells before they approach emergence.",
+          "checklist": [
+            "Inspect every brood frame above the excluder for queen cells.",
+            "Remove queen cells started during the swarm impulse.",
+            "Confirm the queen still has room and activity below."
+          ]
+        },
+        "secondQueenCellCheck": {
+          "title": "Second queen-cell check",
+          "summary": "Recheck about a week later to catch any late-started cells and make sure the brood nest remains balanced.",
+          "checklist": [
+            "Look again for newly started or missed queen cells.",
+            "Check whether brood and stores need to be rebalanced.",
+            "Note whether the colony is settling or still crowding upward."
+          ]
+        },
+        "colonyReview": {
+          "title": "Colony review",
+          "summary": "Confirm swarm pressure has eased, decide whether to normalise the stack, and record any next steps.",
+          "checklist": [
+            "Assess whether the colony can return to a more normal arrangement.",
+            "Check space, brood pattern, and nectar intake across the stack.",
+            "Schedule any additional inspection you want beyond the standard plan."
+          ]
+        }
+      }
+    },
+    "warnings": {
+      "bannerTitle": "Timing warnings",
+      "lateQueenCellCheck": {
+        "title": "First queen-cell check is later than day 8",
+        "description": "This delay increases the risk of queen cells reaching emergence before you remove them. Try to keep the first follow-up within the 7 to 8 day window."
+      },
+      "unsafeCheckpointSpacing": {
+        "title": "Checkpoint spacing looks risky",
+        "description": "These follow-up inspections are spread unusually far apart or packed too tightly, which can make queen-cell control and brood review less reliable."
+      },
+      "illogicalScheduleOrder": {
+        "title": "Checkpoint order is no longer chronological",
+        "description": "One of the later checkpoints is scheduled on or before an earlier visit. Reorder the dates before saving the plan."
+      }
+    },
+    "pagden": {
+      "badge": "Reference method",
+      "title": "Pagden Split",
+      "description": "A classic split method where the queen is moved to a new hive on the original stand, while the parent colony with brood is moved aside.",
+      "intro": "The Pagden split is a proven swarm-control and colony-increase method that separates the laying queen from most brood by moving the queen to a new hive positioned on the original stand. Flying bees return to the queen, while the parent colony with brood is placed nearby and allowed to raise a new queen from its existing queen cells. Follow up around day 7–8, day 14–15, and day 21–22 to monitor queen cell development and confirm the new queen has mated and is laying.",
+      "overviewTitle": "Method overview",
+      "overviewLead": "Use the Pagden split when you want to control swarm pressure while keeping both the queen and brood in active colonies, and when you have a spare hive body and drawn comb available.",
+      "overviewPoints": [
+        "The queen is moved to a new hive on the original stand, so flying bees return to her and the new colony builds up quickly.",
+        "The parent colony with brood is moved aside and left with its queen cells — it will raise a new queen, resulting in colony increase.",
+        "Both colonies remain active and productive, making the Pagden split a good choice when you want to increase colony numbers while controlling swarming."
+      ],
+      "prerequisitesTitle": "Prerequisites",
+      "prerequisites": [
+        "Confirm the colony is strong with enough bees and brood to justify the split.",
+        "Locate and confidently retain the laying queen — you will need to move her to the new hive.",
+        "Have a spare hive floor, brood box with drawn comb, queen excluder, crown board, and roof ready.",
+        "Prepare a second hive floor and stand for the parent colony with brood.",
+        "Choose a settled weather window so both colonies can reorganise without prolonged interruption."
+      ],
+      "stepsTitle": "Method Detail",
+      "stepsDescription": "Follow these steps to perform the Pagden split",
+      "methodDetail": {
+        "preparation": {
+          "title": "Preparation",
+          "items": [
+            {
+              "text": "Find a spare brood box with drawn comb (not foundation — foundation slows the new colony's build-up)."
+            },
+            {
+              "text": "Prepare a second hive floor and stand positioned a few metres away from the original location."
+            }
+          ]
+        },
+        "relocateQueen": {
+          "title": "Relocate the Queen",
+          "items": [
+            {
+              "text": "Inspect the original hive and locate the laying queen."
+            },
+            {
+              "text": "Take the frame with the queen and place it in the centre of the new brood box, removing any queen cells on that frame."
+            },
+            {
+              "text": "Fill the new box with frames of drawn comb, ensuring the queen has room to lay."
+            },
+            {
+              "text": "Place the new box on the original hive floor — flying bees will return here."
+            }
+          ]
+        },
+        "queenCells": {
+          "title": "Manage the Parent Colony",
+          "items": [
+            {
+              "text": "Move the original hive (now without the queen) to the second floor a few metres away."
+            },
+            {
+              "text": "Inspect all brood frames and reduce the queen cells down to one or two good, well-placed cells — do not destroy all of them, as the parent colony needs a queen cell to raise a new queen."
+            },
+            {
+              "text": "Ensure the parent colony has adequate stores and space to develop."
+            }
+          ]
+        },
+        "reassembly": {
+          "title": "Reassembly",
+          "items": [
+            {
+              "text": "Place a queen excluder on top of the new hive (with the queen) if you want to add supers for honey storage."
+            },
+            {
+              "text": "Add supers as needed for the season's nectar flow."
+            },
+            {
+              "text": "Fit crown board and roof on both hives."
+            }
+          ]
+        }
+      },
+      "advantagesTitle": "Why the method works",
+      "advantagesDescription": "The Pagden split relieves swarm pressure by separating the queen from brood while maintaining two productive colonies.",
+      "advantages": [
+        "The queen on the original stand attracts flying bees, building up the new colony quickly and maintaining foraging activity.",
+        "The parent colony with brood is moved aside and left with its queen cells, allowing it to raise a new queen and become a second productive colony.",
+        "Both colonies remain active and can contribute to honey production or build up for winter."
+      ],
+      "followUpTitle": "Follow-up timing",
+      "followUpDayHeader": "Day",
+      "followUpTaskHeader": "Task",
+      "followUp": [
+        {
+          "day": "Day 7-8",
+          "task": "Inspect the parent colony and reduce queen cells to one or two well-placed, well-formed cells. The colony needs at least one to raise a new queen."
+        },
+        {
+          "day": "Day 14-15",
+          "task": "Check that the retained queen cell is capped and developing. Look for any additional cells that may have been started and remove extras, leaving just one."
+        },
+        {
+          "day": "Day 21-22",
+          "task": "Carry out a final review to assess both colonies and decide on next steps for the season."
+        }
+      ],
+      "prosConsTitle": "Pros and Cons",
+      "prosTitle": "Advantages",
+      "consTitle": "Disadvantages",
+      "pros": [
+        "Effective swarm control that maintains two productive colonies.",
+        "The queen on the original stand attracts flying bees, building up quickly.",
+        "Both colonies can contribute to honey production.",
+        "Simpler than some methods — no complex stacking or excluders required.",
+        "Good for increasing colony numbers while managing swarm pressure."
+      ],
+      "cons": [
+        "Requires finding and moving the queen, which takes skill and confidence.",
+        "Requires a spare hive body with drawn comb and a second floor.",
+        "The parent colony may produce a virgin queen that needs to mate successfully.",
+        "Regular inspections are essential to manage queen cells.",
+        "Not suitable for beginners unfamiliar with queen handling."
+      ],
+      "faq": {
+        "title": "Frequently asked questions",
+        "items": [
+          {
+            "question": "What is the Pagden split?",
+            "answer": "The Pagden split is a swarm-control method where the laying queen is moved to a new hive positioned on the original stand, while the parent colony with brood is moved aside. Flying bees return to the queen, building up the new colony, while the parent colony develops and produces a new queen."
+          },
+          {
+            "question": "When should I use the Pagden split?",
+            "answer": "Use the Pagden split on strong colonies showing clear swarm pressure when you want to control swarming while maintaining two productive colonies. It works well when you have spare equipment and are confident finding and moving the queen."
+          },
+          {
+            "question": "What is the biggest risk with the Pagden split?",
+            "answer": "The main risk is leaving too many queen cells in the parent colony — the first virgin queen to emerge may swarm off with some bees if other sealed cells are present. Reduce to one or two well-placed cells at the day 7–8 check, shaking bees off frames to spot them all. Do not destroy all cells, as the colony needs one to raise a new queen."
+          },
+          {
+            "question": "How long does it take for the parent colony to produce a new queen?",
+            "answer": "The parent colony will raise an emergency queen from the youngest larvae. The new queen emerges around day 16 and needs 1-2 weeks to mate and start laying, so the parent colony is typically laying again by day 21-28."
+          }
+        ]
+      },
+      "planner": {
+        "title": "Pagden inspection planner",
+        "description": "Generate the standard checkpoints, adjust dates if needed, and save them as scheduled inspections for one hive.",
+        "selectHiveLabel": "Hive",
+        "selectHivePlaceholder": "Select a hive",
+        "startDateLabel": "Pagden split date",
+        "startDatePlaceholder": "Pick the split date",
+        "generateButton": "Generate checkpoints",
+        "saveButton": "Save scheduled inspections",
+        "checkpointPrefix": "Pagden checkpoint:",
+        "notesChecklistLabel": "Checklist",
+        "savedSuccess": "Saved {{count}} Pagden checkpoint as scheduled inspection.",
+        "savedPartial": "Saved {{successCount}} checkpoints, but {{failedCount}} failed. Review upcoming inspections before retrying.",
+        "savedError": "Unable to save the Pagden plan. Some inspections may not have been created.",
+        "noHivesMessage": "You need at least one hive in the active apiary before you can create a Pagden plan.",
+        "checkpoints": {
+          "setup": {
+            "title": "Initial Pagden split",
+            "summary": "Move the queen to the new hive on the original stand, move the parent colony with brood aside, and reduce queen cells to one or two well-placed cells.",
+            "checklist": [
+              "Locate and move the laying queen to the new hive on the original stand.",
+              "Move the parent colony with brood to a new location a few metres away.",
+              "Reduce queen cells on the parent colony to one or two well-formed, well-placed cells — the colony needs at least one to raise a new queen."
+            ]
+          },
+          "queenCellCheck": {
+            "title": "Queen-cell check",
+            "summary": "Inspect the parent colony around day 7 to 8 and reduce queen cells to one, leaving the best-placed, well-formed cell to raise the new queen.",
+            "checklist": [
+              "Inspect every brood frame in the parent colony for queen cells.",
+              "Retain one well-placed, well-formed queen cell and remove any others to reduce the risk of secondary swarming.",
+              "Confirm the parent colony has adequate stores and space."
+            ]
+          },
+          "secondQueenCellCheck": {
+            "title": "Second queen-cell check",
+            "summary": "Recheck about a week later to catch any late-started cells and confirm the new queen is developing.",
+            "checklist": [
+              "Look again for newly started or missed queen cells.",
+              "Check whether the parent colony is developing normally.",
+              "Note whether the new queen is emerging or has emerged."
+            ]
+          },
+          "colonyReview": {
+            "title": "Colony review",
+            "summary": "Assess both colonies, confirm the new queen is laying, and decide on next steps for the season.",
+            "checklist": [
+              "Check the new colony for laying pattern and stores.",
+              "Confirm the parent colony has a laying queen.",
+              "Assess space, brood pattern, and nectar intake in both colonies."
+            ]
+          }
+        }
+      },
+      "warnings": {
+        "lateQueenCellCheck": {
+          "title": "First queen-cell check is later than day 8",
+          "description": "This delay increases the risk of queen cells emerging before you can review and reduce them. Try to keep the first follow-up within the 7 to 8 day window."
+        },
+        "unsafeCheckpointSpacing": {
+          "title": "Checkpoint spacing looks risky",
+          "description": "These follow-up inspections are spread unusually far apart or packed too tightly, which can make queen-cell control less reliable."
+        },
+        "illogicalScheduleOrder": {
+          "title": "Checkpoint order is no longer chronological",
+          "description": "One of the later checkpoints is scheduled on or before an earlier visit. Reorder the dates before saving the plan."
+        }
+      },
+      "meta": {
+        "title": "Pagden Split Method: Swarm Control Guide and Planner — Hive Pal",
+        "description": "Free reference guide and inspection planner for the Pagden split swarm-control method. Prerequisites, step-by-step instructions, follow-up timing, and pros/cons for honey bee beekeepers.",
+        "ogDescription": "Step-by-step Pagden split method for honey bee swarm control, with follow-up timing and an inspection planner.",
+        "appName": "Pagden Split Method Guide and Planner",
+        "appDescription": "Reference guide and inspection planner for the Pagden split swarm-control method, with prerequisites, step-by-step instructions, pros/cons, and follow-up timing.",
+        "howTo": {
+          "name": "How to perform the Pagden split method",
+          "description": "Step-by-step Pagden procedure for relieving swarm pressure by moving the queen to a new hive on the original stand while relocating the parent colony with brood.",
+          "steps": [
+            {
+              "name": "Preparation",
+              "text": "Find a spare brood box with drawn comb and prepare a second hive floor and stand a few metres away."
+            },
+            {
+              "name": "Relocate the Queen",
+              "text": "Locate the laying queen, place her and her frame into the new brood box on the original stand. Flying bees return to her."
+            },
+            {
+              "name": "Manage the Parent Colony",
+              "text": "Move the original hive a few metres away. Reduce queen cells to one or two well-placed cells so the colony can raise a new queen."
+            },
+            {
+              "name": "Reassembly",
+              "text": "Add a queen excluder and supers to the new hive as needed. Fit crown board and roof on both hives."
+            },
+            {
+              "name": "Follow-up at day 7-8",
+              "text": "Inspect the parent colony and reduce queen cells to one well-placed cell."
+            },
+            {
+              "name": "Follow-up at day 14-15",
+              "text": "Check the retained queen cell is capped and developing. Remove any additional cells."
+            },
+            {
+              "name": "Follow-up at day 21-22",
+              "text": "Confirm the new queen is mated and laying in the parent colony."
+            }
+          ]
+        }
+      }
+    },
+    "artificialSwarm": {
+      "badge": "Reference method",
+      "title": "Artificial Swarm",
+      "description": "A swarm-control method where the queen stays in the parent hive while a new colony is created on the original stand with a frame containing a queen cell.",
+      "intro": "The artificial swarm method is a practical swarm-control technique when the queen cannot be found or you prefer not to move her. The parent colony is moved to a new stand, and a new hive is placed on the original stand with one frame of brood containing eggs or an existing queen cell, filled with drawn comb. Flying bees return to the original stand, building up the new hive quickly. Follow up around day 7–8, day 14–15, and day 21–22 to manage queen cells and monitor both colonies.",
+      "overviewTitle": "Method overview",
+      "overviewLead": "Use the artificial swarm method when you want to control swarm pressure without finding the queen, or when you prefer to keep the queen in the parent colony while creating a new unit.",
+      "overviewPoints": [
+        "The queen remains in the parent colony, which is moved aside to a new location.",
+        "A new hive is placed on the original stand with one frame of brood containing a queen cell, attracting flying bees.",
+        "The new colony builds up from the queen cell while the parent colony continues laying, creating two productive units."
+      ],
+      "prerequisitesTitle": "Prerequisites",
+      "prerequisites": [
+        "Confirm the colony is strong with enough bees and brood to justify the split.",
+        "Identify a frame with a queen cell (or one that will develop into a queen cell) to move to the new hive.",
+        "Have a spare hive floor, brood box with drawn comb, and roof ready for the new colony.",
+        "Prepare a second location for the parent colony.",
+        "Choose a settled weather window so both colonies can reorganise without prolonged interruption."
+      ],
+      "stepsTitle": "Method Detail",
+      "stepsDescription": "Follow these steps to perform the artificial swarm",
+      "methodDetail": {
+        "preparation": {
+          "title": "Preparation",
+          "items": [
+            {
+              "text": "Find a spare brood box with drawn comb (not foundation — foundation slows the new colony's build-up)."
+            },
+            {
+              "text": "Prepare a second hive floor and stand positioned a few metres away from the original location."
+            }
+          ]
+        },
+        "relocateQueen": {
+          "title": "Move the Parent Colony",
+          "items": [
+            {
+              "text": "Move the original hive (with the queen) to a new location a few metres away."
+            },
+            {
+              "text": "Inspect the brood frames and identify one frame with a queen cell (or one that will develop into a queen cell)."
+            },
+            {
+              "text": "Knock down any other queen cells on the parent colony brood frames."
+            }
+          ]
+        },
+        "queenCells": {
+          "title": "Set Up the New Colony",
+          "items": [
+            {
+              "text": "Place the new brood box on the original hive floor — flying bees will return here."
+            },
+            {
+              "text": "Move the frame with the queen cell into the centre of the new box."
+            },
+            {
+              "text": "Fill the new box with frames of drawn comb, ensuring adequate stores."
+            }
+          ]
+        },
+        "reassembly": {
+          "title": "Reassembly",
+          "items": [
+            {
+              "text": "Add a queen excluder on top of the new hive if you want to add supers for honey storage."
+            },
+            {
+              "text": "Add supers as needed for the season's nectar flow."
+            },
+            {
+              "text": "Fit crown board and roof on both hives."
+            }
+          ]
+        }
+      },
+      "advantagesTitle": "Why the method works",
+      "advantagesDescription": "The artificial swarm relieves swarm pressure by creating a new colony on the original stand while keeping the queen in the parent colony.",
+      "advantages": [
+        "The queen is not moved, making the method simpler when the queen is hard to find or you prefer not to handle her.",
+        "Flying bees return to the original stand, building up the new colony quickly.",
+        "The parent colony continues laying and remains productive, contributing to honey production or building up for winter."
+      ],
+      "followUpTitle": "Follow-up timing",
+      "followUpDayHeader": "Day",
+      "followUpTaskHeader": "Task",
+      "followUp": [
+        {
+          "day": "Day 7-8",
+          "task": "Inspect the new colony to confirm the queen cell is developing and check for any additional queen cells."
+        },
+        {
+          "day": "Day 14-15",
+          "task": "Review the new colony for capped queen cells and confirm the parent colony is settling."
+        },
+        {
+          "day": "Day 21-22",
+          "task": "Carry out a final review to assess both colonies and decide on next steps for the season."
+        }
+      ],
+      "prosConsTitle": "Pros and Cons",
+      "prosTitle": "Advantages",
+      "consTitle": "Disadvantages",
+      "pros": [
+        "Effective swarm control without needing to find and move the queen.",
+        "Flying bees return to the original stand, building up the new colony quickly.",
+        "Both colonies remain productive and can contribute to honey production.",
+        "Simpler than methods requiring queen handling.",
+        "Good for increasing colony numbers while managing swarm pressure."
+      ],
+      "cons": [
+        "Requires identifying a frame with a suitable queen cell.",
+        "Requires a spare hive body with drawn comb and a second floor.",
+        "The new colony depends on the queen cell developing successfully.",
+        "Regular inspections are essential to monitor queen cell development.",
+        "The parent colony may still show swarm pressure if not managed carefully."
+      ],
+      "faq": {
+        "title": "Frequently asked questions",
+        "items": [
+          {
+            "question": "What is the artificial swarm method?",
+            "answer": "The artificial swarm method is a swarm-control technique where the queen remains in the parent colony (moved to a new location) while a new hive is placed on the original stand with one frame containing a queen cell. Flying bees return to the new hive, building it up from the queen cell."
+          },
+          {
+            "question": "When should I use the artificial swarm method?",
+            "answer": "Use the artificial swarm method when you want to control swarm pressure but cannot find the queen, or when you prefer not to move her. It works well when you have spare equipment and can identify a suitable queen cell."
+          },
+          {
+            "question": "What frame should I move to the new hive?",
+            "answer": "Move one frame of brood containing a queen cell (or one that will develop into a queen cell) to the new hive. The frame should have adequate stores and be positioned in the centre of the new box so the queen cell develops properly."
+          },
+          {
+            "question": "How long does it take for the new queen to start laying?",
+            "answer": "The queen cell will emerge around day 16, and the new queen needs 1-2 weeks to mate and start laying. The new colony is typically laying again by day 21-28."
+          }
+        ]
+      },
+      "planner": {
+        "title": "Artificial swarm inspection planner",
+        "description": "Generate the standard checkpoints, adjust dates if needed, and save them as scheduled inspections for one hive.",
+        "selectHiveLabel": "Hive",
+        "selectHivePlaceholder": "Select a hive",
+        "startDateLabel": "Artificial swarm date",
+        "startDatePlaceholder": "Pick the swarm date",
+        "generateButton": "Generate checkpoints",
+        "saveButton": "Save scheduled inspections",
+        "checkpointPrefix": "Artificial swarm checkpoint:",
+        "notesChecklistLabel": "Checklist",
+        "savedSuccess": "Saved {{count}} artificial swarm checkpoint as scheduled inspection.",
+        "savedPartial": "Saved {{successCount}} checkpoints, but {{failedCount}} failed. Review upcoming inspections before retrying.",
+        "savedError": "Unable to save the artificial swarm plan. Some inspections may not have been created.",
+        "noHivesMessage": "You need at least one hive in the active apiary before you can create an artificial swarm plan.",
+        "checkpoints": {
+          "setup": {
+            "title": "Initial artificial swarm setup",
+            "summary": "Move the parent colony aside, place the new hive on the original stand with a frame containing a queen cell, and knock down other queen cells.",
+            "checklist": [
+              "Move the parent colony with the queen to a new location.",
+              "Identify and move one frame with a queen cell to the new hive on the original stand.",
+              "Knock down all other queen cells on the parent colony brood frames."
+            ]
+          },
+          "queenCellCheck": {
+            "title": "Queen-cell check",
+            "summary": "Inspect the new colony around day 7 to 8 to confirm the queen cell is developing and check for any additional cells.",
+            "checklist": [
+              "Inspect the new colony to confirm the queen cell is developing.",
+              "Check for any additional queen cells that may have been started.",
+              "Confirm the new colony has adequate stores and space."
+            ]
+          },
+          "secondQueenCellCheck": {
+            "title": "Second queen-cell check",
+            "summary": "Recheck about a week later to confirm the queen cell is capped and monitor the parent colony.",
+            "checklist": [
+              "Confirm the queen cell is capped and developing normally.",
+              "Check the parent colony for any new queen cells.",
+              "Assess space and stores in both colonies."
+            ]
+          },
+          "colonyReview": {
+            "title": "Colony review",
+            "summary": "Assess both colonies, confirm the new queen is emerging or laying, and decide on next steps for the season.",
+            "checklist": [
+              "Check the new colony for queen emergence or laying pattern.",
+              "Confirm the parent colony is settling and laying normally.",
+              "Assess space, brood pattern, and nectar intake in both colonies."
+            ]
+          }
+        }
+      },
+      "warnings": {
+        "lateQueenCellCheck": {
+          "title": "First queen-cell check is later than day 8",
+          "description": "This delay increases the risk of missing queen cell development. Try to keep the first follow-up within the 7 to 8 day window."
+        },
+        "unsafeCheckpointSpacing": {
+          "title": "Checkpoint spacing looks risky",
+          "description": "These follow-up inspections are spread unusually far apart or packed too tightly, which can make monitoring less reliable."
+        },
+        "illogicalScheduleOrder": {
+          "title": "Checkpoint order is no longer chronological",
+          "description": "One of the later checkpoints is scheduled on or before an earlier visit. Reorder the dates before saving the plan."
+        }
+      },
+      "meta": {
+        "title": "Artificial Swarm Method: Swarm Control Guide and Planner — Hive Pal",
+        "description": "Free reference guide and inspection planner for the artificial swarm swarm-control method. Prerequisites, step-by-step instructions, follow-up timing, and pros/cons for honey bee beekeepers.",
+        "ogDescription": "Step-by-step artificial swarm method for honey bee swarm control when the queen cannot be found, with follow-up timing and an inspection planner.",
+        "appName": "Artificial Swarm Method Guide and Planner",
+        "appDescription": "Reference guide and inspection planner for the artificial swarm swarm-control method, with prerequisites, step-by-step instructions, pros/cons, and follow-up timing.",
+        "howTo": {
+          "name": "How to perform the artificial swarm method",
+          "description": "Step-by-step artificial swarm procedure for moving the parent colony aside while placing a new hive on the original stand with a frame containing a queen cell.",
+          "steps": [
+            {
+              "name": "Preparation",
+              "text": "Find a spare brood box with drawn comb and prepare a second hive floor and stand a few metres away."
+            },
+            {
+              "name": "Move the Parent Colony",
+              "text": "Move the original hive (with the queen) to a new location. Identify a frame with a queen cell or eggs and reduce other queen cells."
+            },
+            {
+              "name": "Set Up the New Colony",
+              "text": "Place the new brood box on the original stand with the selected brood frame in the centre, filled with drawn comb."
+            },
+            {
+              "name": "Reassembly",
+              "text": "Add a queen excluder and supers to the new hive as needed. Fit crown board and roof on both hives."
+            },
+            {
+              "name": "Follow-up at day 7-8",
+              "text": "Inspect the new colony to confirm the queen cell is developing and check for additional queen cells."
+            },
+            {
+              "name": "Follow-up at day 14-15",
+              "text": "Confirm the queen cell is capped and developing. Monitor the parent colony."
+            },
+            {
+              "name": "Follow-up at day 21-22",
+              "text": "Confirm the new queen is mated and laying in the new colony."
+            }
+          ]
+        }
+      }
+    },
+    "cushmanCredit": {
+      "text": "Method references sourced from the Dave Cushman Beekeeping Website.",
+      "linkLabel": "Dave Cushman Beekeeping Website"
+    },
+    "meta": {
+      "title": "Honey Bee Swarm Management Methods — Hive Pal",
+      "description": "Free reference guides for honey bee swarm-control methods. Compare the Demaree, Pagden, and artificial swarm techniques and plan follow-up inspections.",
+      "ogDescription": "Compare proven honey bee swarm-control methods and plan follow-up inspections.",
+      "collectionName": "Honey Bee Swarm Management Methods",
+      "collectionDescription": "Reference guides for honey bee swarm-control methods, including the Demaree method, Pagden split, and artificial swarm technique, with prerequisites, step-by-step procedures, and follow-up inspection timing.",
+      "parts": {
+        "demaree": {
+          "name": "Demaree Method",
+          "description": "Reference workflow for the Demaree swarm-control method with an inspection planner."
+        },
+        "pagden": {
+          "name": "Pagden Split",
+          "description": "Reference workflow for the Pagden split swarm-control method with an inspection planner."
+        },
+        "artificial": {
+          "name": "Artificial Swarm",
+          "description": "Reference workflow for the artificial swarm swarm-control method with an inspection planner."
+        }
+      }
+    }
+  },
+  "varroaManagement": {
+    "eyebrow": "Free Tool",
+    "title": "Varroa Management Plan",
+    "intro": "A season-long varroa control schedule for production colonies (Wirtschaftsvölker) and nucleus colonies (Ableger), based on the proven concept by Dr. Pia Aumeier, Dr. Gerhard Liebig, and Dr. Otto Boecking. The key rule: never treat on a fixed schedule — measure the natural mite fall first and treat only when a threshold is exceeded.",
+    "columns": {
+      "production": {
+        "title": "Production colony",
+        "subtitle": "Wirtschaftsvolk (incl. shook swarm)"
+      },
+      "nucleus": {
+        "title": "Nucleus colony",
+        "subtitle": "Ableger (young colony)"
+      }
+    },
+    "treatments": {
+      "biotech": "Biotechnical",
+      "lactic": "Lactic acid",
+      "formic": "Formic acid",
+      "oxalic": "Oxalic acid"
+    },
+    "legend": {
+      "title": "Legend:",
+      "threshold": "red box = treat only above the stated natural mite fall per day"
+    },
+    "timeline": {
+      "springSummer": {
+        "time": "April – July",
+        "production": {
+          "badge": "3–4×",
+          "title": "Cut drone brood",
+          "items": [
+            "At cherry blossom, expand every colony with a queen excluder and honey super, and hang an empty drone frame in the upper brood box between the outermost comb and drawn combs.",
+            "Cut the frame out after 14 days at the earliest and 24 days at the latest — never let the drones emerge. Repeat as often as possible from April to July."
+          ]
+        },
+        "nucleus": {
+          "badge": "1×",
+          "title": "Spray with lactic acid",
+          "items": [
+            "In the broodless phase right after the nucleus is made up, spray the bees on every comb (both sides, about 3 bursts per side) with 15% lactic acid.",
+            "With heavy varroa infestation, repeat the treatment after a few days."
+          ],
+          "note": "Wear gloves, long clothing, and safety glasses. Sprayed colonies must not be used for honey production in the same year."
+        }
+      },
+      "endOfJuly": {
+        "time": "End of July",
+        "production": {
+          "monitor": "After the last honey harvest: insert the sticky board for exactly 3 days and count the natural mite fall.",
+          "threshold": {
+            "condition": "Natural mite fall above 10 varroa per day:",
+            "action": "1× emergency treatment"
+          },
+          "note": "Very rarely necessary. Below the threshold, do not treat — spare the brood and bees."
+        },
+        "nucleus": {
+          "monitor": "3-day mite-fall count.",
+          "threshold": {
+            "condition": "Natural mite fall above 5 varroa per day:",
+            "action": "1× emergency treatment"
+          },
+          "note": "Very rarely necessary. Below the threshold, do not treat."
+        }
+      },
+      "lateAugust": {
+        "time": "2nd half of August",
+        "production": {
+          "title": "Start late-summer care",
+          "items": [
+            "Condense the colony by removing the lower brood box (comb hygiene).",
+            "1× treatment with formic acid.",
+            "Then feed the winter stores in one large portion."
+          ],
+          "note": "Alternative: make the colony broodless with “divide and treat” and use oxalic acid instead of formic acid — see the detailed guide below."
+        },
+        "nucleus": {
+          "title": "No treatment",
+          "items": [
+            "Simply keep feeding small portions and let the colony develop and draw out its combs."
+          ]
+        }
+      },
+      "september": {
+        "time": "Early – mid September",
+        "production": {
+          "monitor": "After feeding is finished: 3-day mite-fall count.",
+          "threshold": {
+            "condition": "Natural mite fall above 5 varroa per day:",
+            "action": "1× treatment"
+          },
+          "note": "Below the threshold, no further treatment is needed."
+        },
+        "nucleus": {
+          "monitor": "3-day mite-fall count.",
+          "threshold": {
+            "condition": "Natural mite fall above 1 varroa per day:",
+            "action": "1× treatment"
+          },
+          "note": "Winter feeding follows after the treatment."
+        }
+      },
+      "novemberDecember": {
+        "time": "End of Nov – mid Dec",
+        "production": {
+          "monitor": "In the broodless winter period: 3-day mite-fall count.",
+          "threshold": {
+            "condition": "Natural mite fall above 1 varroa per day:",
+            "action": "1× residual de-miting"
+          },
+          "note": "Trickle 30–50 ml of 3.5% oxalic acid solution onto the bees in the occupied seams. Below the threshold, no treatment is needed."
+        },
+        "nucleus": {
+          "monitor": "In the broodless winter period: 3-day mite-fall count.",
+          "threshold": {
+            "condition": "Natural mite fall above 1 varroa per day:",
+            "action": "1× residual de-miting"
+          },
+          "note": "Trickle 30–50 ml of 3.5% oxalic acid solution. Below the threshold, no treatment is needed."
+        }
+      }
+    },
+    "divideAndTreat": {
+      "title": "Divide and treat (Teilen und Behandeln)",
+      "summary": "Had enough of formic acid? Divide and treat makes a production colony broodless after the last honey harvest, so a single, weather-independent oxalic or lactic acid treatment hits every mite. Here is the flightling and broodling method, step by step.",
+      "intro": {
+        "0": "In late July a strong production colony holds up to 30,000 bees and 30,000 brood cells. The more brood, the harder it is to get a good treatment result with formic acid without brood damage — especially in cool, damp weather. Divide and treat, refined from the Celle rotation system in the German “Betriebsweisen im Vergleich” project, sidesteps the problem entirely: the colony is split into two broodless halves that can each be treated reliably with oxalic or lactic acid, independent of the weather.",
+        "1": "You split the production colony into a queenright flightling and a queenless broodling. All you need is a spare floor, a crown board or foil, a lid, and a queen cage with a candy or marshmallow closure. Five apiary visits and about 15 minutes of total work de-mite the colony in two moves, allow complete comb renewal, and — if you want — raise a young queen and a new colony on the side."
+      },
+      "concepts": {
+        "flightling": {
+          "title": "Flightling (Flugling)",
+          "subtitle": "Queenright flight-bee colony",
+          "points": [
+            "The harvested honey super with its bees, placed on the original floor at the original location — all flight bees return to it.",
+            "Keeps the old queen, caged under a candy closure until the workers free her.",
+            "Broodless immediately: every mite sits on the bees, so one treatment on day X+2 catches them all.",
+            "Two days after splitting it holds up to two thirds of the bees; the queen is already released and laying again."
+          ]
+        },
+        "broodling": {
+          "title": "Broodling (Brutling)",
+          "subtitle": "Queenless brood colony",
+          "points": [
+            "Both brood boxes on a new floor — either directly on top of the flightling (same flight direction) or a few metres away.",
+            "Contains all the brood and roughly 90% of the mites, but loses its flight bees to the flightling.",
+            "Raises an emergency queen from the youngest larvae; in about 90% of cases she is successfully mated.",
+            "Broodless on day X+21, once all the worker brood has emerged — the moment to treat."
+          ]
+        }
+      },
+      "stepsTitle": "Step by step",
+      "steps": {
+        "preparation": {
+          "day": "Before day X",
+          "title": "Preparation",
+          "items": [
+            "Between mid July and mid August, harvest the summer honey. Take the queen excluder home and slide the sticky board in for the mite-fall count.",
+            "If possible, put the extracted honey super back on one day later and let the bees clean it for two to three days.",
+            "Count the natural mite fall from the 2–3 days the board was in: it should be no more than 30 mites per day. More heavily infested colonies can collapse before day X+21 — treat those with formic acid instead."
+          ]
+        },
+        "dayZero": {
+          "day": "Day X",
+          "title": "Split the colony",
+          "items": [
+            "In good weather, take the colony apart. Set the honey super with the bees inside it onto the colony's original floor — this becomes the flightling. If it holds no feed at all, hang in a feed comb (1–2 kg, usually found at the edge of the upper brood box).",
+            "Find the queen in the brood chamber (she is usually in the upper box), cage her under a candy or marshmallow closure, and hang the cage into the flightling.",
+            "Can't find the queen, or are the bees too defensive? Hang one comb of open brood into the flightling instead and swap it for the queen two days later — she is far easier to find in the bee-depleted broodling. Day X+21 then becomes X+23.",
+            "Place both brood boxes (older combs at the bottom) on a new floor, either directly on top of the flightling facing the same way, or several metres away — this becomes the broodling. Never right next to the flightling, or the flight bees drift back into the bigger unit.",
+            "Reduce the entrances of both units to about 2 cm — the broodling has neither queen nor flight bees for a few days and is highly prone to robbing.",
+            "Never give liquid feed on splitting day: it triggers robbing."
+          ]
+        },
+        "dayTwo": {
+          "day": "Day X+2",
+          "title": "Treat the flightling",
+          "items": [
+            "Up to two thirds of the bees now sit in the flightling; the queen is free and laying.",
+            "Early in the morning, while the bees sit tightly, trickle 100–200 ml of 3.5% oxalic acid solution — or better, pull every comb during the day and spray the bees with 3% oxalic acid solution (spraying works better than trickling in summer).",
+            "One treatment is enough: about 90% of the mites sit in the brood and on the nurse bees, i.e. in the broodling.",
+            "If no late nectar flow is expected, feed the flightling up to 6 litres of syrup now — then nothing more until October, so brood rearing isn't choked."
+          ]
+        },
+        "dayTwentyOne": {
+          "day": "Day X+21",
+          "title": "Treat the broodling",
+          "items": [
+            "All worker brood has now emerged, so the broodling is broodless. The emergency queen has usually hatched but is not laying yet — don't search for eggs unnecessarily.",
+            "Take the broodling apart and condense it onto a single box: remove the old combs (classically the 10 older, lower ones) and shake their bees into the broodling or in front of its entrance. If the brood combs hold forest or heather honey, you can harvest all of them and put the colony onto foundation plus one feed comb.",
+            "Treat exactly like the flightling before: trickle or spray with oxalic acid in the broodless state.",
+            "A second treatment four days later is often needed here: if more than 5,000 mites fall within a week of the treatment, re-treat immediately.",
+            "Feed after the treatment — or wait until the young queen is confirmed laying; a laying queen lowers the robbing risk."
+          ]
+        },
+        "dayTwentyEight": {
+          "day": "Day X+28",
+          "title": "Check the young queen",
+          "items": [
+            "Was the past week mating-flight weather (20 °C, sunny, calm)? Then 9 out of 10 broodlings now have a young, laying queen — check for eggs.",
+            "If there is no laying queen, dissolve the broodling by shaking its bees off the combs in front of the flightling's entrance."
+          ]
+        },
+        "october": {
+          "day": "October",
+          "title": "Reunite — or overwinter separately",
+          "items": [
+            "If you want one strong colony: simply set the broodling on top of the flightling, no newspaper needed. As a rule the queen of the upper colony survives — to be sure a specific queen survives, remove the other one beforehand. Late reunification gives rock-solid winter colonies headed by a young queen.",
+            "If you keep both units, feed each so it goes into winter with at least 15 kg of stores (roughly 15 litres of syrup if the combs are empty), ideally split into an early and a late portion."
+          ]
+        }
+      },
+      "advantagesTitle": "Why divide and treat?",
+      "advantages": [
+        "Weather-independent varroa control on a freely chosen schedule — no formic acid evaporation worries.",
+        "Complete comb hygiene and comb renewal in the same operation.",
+        "Honey can be harvested even from honey-clogged brood chambers (including late forest or heather honey).",
+        "No unwanted emergency queen cells to hunt down and break, unlike caging the queen for weeks.",
+        "No risk to the queen from weeks of caging: about one in five caged queens is rejected by her workers after release — this method avoids that entirely.",
+        "Usually exceptionally strong winter colonies with young queens when both halves are reunited in October.",
+        "Alternatively, a free colony increase in July/August instead of reuniting."
+      ],
+      "caution": {
+        "title": "When not to use it",
+        "body": "Count the natural mite fall before splitting. Above roughly 30 mites per day the brood is so heavily infested that the emerging broodling bees die quickly and the broodling collapses before day X+21 — treat such colonies with formic acid right away instead.",
+        "robbing": "And never feed liquid feed on the day of splitting — the queenless, guard-poor broodling would be robbed out immediately."
+      }
+    },
+    "monitoring": {
+      "title": "Measuring natural mite fall (Gemülldiagnose)",
+      "summary": "Every treatment decision in this plan hangs on one number: the natural mite fall per day. Here is how to measure it correctly.",
+      "intro": "Too early, too often, too late — late-summer varroa treatment is rarely well matched to the colony's needs. Whoever records the natural mite fall with a suitable sticky board knows exactly where each colony stands, fights the mite precisely, and avoids unpleasant surprises.",
+      "items": [
+        "Use a screened floor (3 mm mesh) under which a sticky board can be slid in bee-tight.",
+        "Remove any entrance reducers or mouse guards before diagnosing.",
+        "Slide the board in for exactly 3 days before every planned treatment (first time: end of July, before the first treatment).",
+        "Pull the board and count the dark and light-brown mites — use a magnifier if needed.",
+        "Divide the count by 3: that is the natural mite fall per day, the number every threshold in the plan refers to."
+      ],
+      "conversionTitle": "What one dead mite per day means",
+      "conversion": [
+        "End of July – mid August: roughly 150–250 living mites in the colony",
+        "Early – mid September: roughly 250–350 living mites",
+        "End of November: roughly 500 living mites"
+      ],
+      "note": "Don't leave the board in permanently — it attracts ants and wax moths and only needs to be in for diagnosis (or during a formic acid treatment). Washing bee samples is more laborious and no more reliable than the debris diagnosis."
+    },
+    "aside": {
+      "thresholdsTitle": "Treatment thresholds",
+      "thresholdsDescription": "Treatment is urgently required at a natural mite fall above ... per day:",
+      "periodHeader": "When",
+      "productionHeader": "Prod.",
+      "nucleusHeader": "Nuc",
+      "thresholdRows": [
+        {
+          "period": "Mid July – mid Aug (after harvest)",
+          "production": "10 /day",
+          "nucleus": "5 /day"
+        },
+        {
+          "period": "Early Sept – mid Sept (after feeding)",
+          "production": "5 /day",
+          "nucleus": "1 /day"
+        },
+        {
+          "period": "Mid Nov – early Dec",
+          "production": "1 /day",
+          "nucleus": "1 /day"
+        }
+      ],
+      "thresholdsNote": "Natural mite fall per day, measured over exactly 3 days with a sticky board under a screened floor.",
+      "principleTitle": "Don't treat blindly!",
+      "principleBody": "The recipe's success factor: record the natural mite fall with screened floors and sticky boards instead of treating on a fixed calendar. Every treatment is matched to the actual infestation and the colony's development. Used nationwide since 2008 in 140 hobby, professional, and institute apiaries, this approach kept colony losses at 7% or less — with no chemicals during the nectar flow and no residue-forming or resistance-building varroacides.",
+      "sourceTitle": "Source",
+      "sourceBody": "Concept by Dr. Pia Aumeier, developed with Dr. Gerhard Liebig and Dr. Otto Boecking at Ruhr-Universität Bochum in the “Imkerberatung NRW” project; divide-and-treat method as published in Deutsches Bienen-Journal (DNB 07/2017)."
+    },
+    "meta": {
+      "title": "Varroa Management Plan: Production Colony and Nucleus Schedule — Hive Pal",
+      "description": "Free season-long varroa treatment schedule for production colonies and nuclei. Mite-fall thresholds, drone brood removal, formic and oxalic acid timing, and the divide-and-treat method explained step by step.",
+      "ogDescription": "When to treat which colony against varroa — threshold-based schedule plus the divide-and-treat method.",
+      "appName": "Varroa Management Plan for Production Colonies and Nuclei",
+      "appDescription": "Season-long varroa treatment schedule for production colonies and nucleus colonies, based on natural mite-fall thresholds, with a step-by-step divide-and-treat guide.",
+      "howTo": {
+        "name": "How to keep varroa under control through the season",
+        "description": "Five-step varroa management plan combining drone brood removal, nucleus formation, mite-fall monitoring, formic acid, and oxalic acid in broodless periods.",
+        "steps": [
+          {
+            "name": "April to July: cut drone brood",
+            "text": "Remove capped drone brood from production colonies 3-4 times between April and July."
+          },
+          {
+            "name": "April to July: treat new nuclei with lactic acid",
+            "text": "Spray nucleus colonies once with 15% lactic acid in the broodless phase after they are made up."
+          },
+          {
+            "name": "End of July: monitor mite fall after the harvest",
+            "text": "Count natural mite fall for exactly 3 days. Treat with formic acid only above 10 mites/day (production colony) or 5 mites/day (nucleus)."
+          },
+          {
+            "name": "August/September: late-summer care",
+            "text": "Condense the production colony, treat once with formic acid, feed, and re-check mite fall — or make the colony broodless with divide-and-treat and use oxalic acid instead."
+          },
+          {
+            "name": "Late November to mid December: oxalic acid",
+            "text": "In the broodless winter period, trickle oxalic acid once if natural mite fall exceeds 1 mite/day."
+          }
+        ]
+      }
+    }
+  },
+  "reports": {
+    "title": "Reports",
+    "selectApiary": "Select an apiary to view reports",
+    "tabs": {
+      "overview": "Overview",
+      "charts": "Charts",
+      "trends": "Trends"
+    },
+    "honeyProduction": "Honey Production",
+    "feedingTotals": "Feeding Totals",
+    "healthScores": "Health Scores",
+    "hiveComparison": "Hive Comparison",
+    "table": {
+      "hiveName": "Hive",
+      "honey": "Honey",
+      "sugarFed": "Sugar Fed",
+      "overall": "Overall",
+      "population": "Population",
+      "stores": "Stores",
+      "queen": "Queen",
+      "lastInspection": "Last Inspection",
+      "kgValue": "{{value}} kg"
+    },
+    "charts": {
+      "hiveScoreTrends": "Hive Score Trends",
+      "sugarKg": "Sugar (kg)",
+      "honeyKg": "Honey (kg)",
+      "noInspectionData": "No inspection data available for the selected period",
+      "scoreType": "Score Type:"
+    },
+    "periods": {
+      "1month": "1 Month",
+      "3months": "3 Months",
+      "6months": "6 Months",
+      "ytd": "Year to Date",
+      "1year": "1 Year",
+      "all": "All Time"
+    },
+    "filters": {
+      "period": "Period",
+      "selectPeriod": "Select period"
+    },
+    "export": {
+      "title": "Export",
+      "csv": "Export as CSV",
+      "pdf": "Export as PDF",
+      "success": "Report exported successfully",
+      "error": "Failed to export report"
+    },
+    "widget": {
+      "title": "Apiary Statistics",
+      "viewReports": "View Reports",
+      "apiaryDetails": "Apiary Details",
+      "noApiary": "Select an apiary to view statistics"
+    },
+    "treatmentTotals": "Active ingredients applied (across products)",
+    "treatmentTotalsEmpty": "No treatments recorded for this period.",
+    "feedingTotalsDescription": "Total sugar fed per hive (kg)",
+    "honeyProductionDescription": "Total honey harvested per hive (kg)"
+  },
+  "footer": {
+    "privacyPolicy": "Privacy Policy",
+    "dataDeletion": "Data Deletion",
+    "copyright": "© {{year}} HRVN s.r.o."
+  },
+  "bulkAdd": {
+    "title": "Bulk Add",
+    "subtitle": "Pick a date and the hives this applies to, build an action, inspection, or queen entry, then add it to the queue.",
+    "loading": "Loading hives…",
+    "sections": {
+      "when": "When",
+      "hives": "Hives",
+      "what": "What",
+      "queue": "Queue"
+    },
+    "tabs": {
+      "actions": "Actions",
+      "inspections": "Inspections",
+      "queens": "Queens"
+    },
+    "hives": {
+      "filterPlaceholder": "Filter hives",
+      "selectAll": "Select all",
+      "clearVisible": "Clear visible",
+      "noMatches": "No hives match \"{{filter}}\""
+    },
+    "datePlaceholder": "Pick a date",
+    "applyHint": "Apply to {{count}} hive on {{date}}",
+    "applyHintPlural": "Apply to {{count}} hives on {{date}}",
+    "selectHivesHint": "Select at least one hive on the left",
+    "addToQueue": {
+      "action": "Add action to queue",
+      "inspection": "Add inspection to queue",
+      "queen": "Add queen to queue"
+    },
+    "queue": {
+      "clear": "Clear",
+      "emptyTitle": "Queue is empty",
+      "emptyBody": "Build something on the left and add it to the queue.",
+      "submit": "Submit",
+      "submitOne": "Submit {{count}} item",
+      "submitMany": "Submit {{count}} items",
+      "submitting": "Submitting…"
+    },
+    "kind": {
+      "action": "Action",
+      "inspection": "Inspection",
+      "queen": "Queen"
+    },
+    "edit": {
+      "title": "Edit Action",
+      "hive": "Hive",
+      "type": "Type",
+      "date": "Date",
+      "cancel": "Cancel",
+      "save": "Save Changes"
+    },
+    "errors": {
+      "noHives": "Please select at least one hive",
+      "emptyAction": "Add at least one action to send to the queue",
+      "emptyInspection": "Fill in some inspection fields first",
+      "emptyQueen": "Fill in the queen details first",
+      "noItems": "No items to submit"
+    },
+    "toast": {
+      "addedOne": "Added {{count}} item to the queue",
+      "addedMany": "Added {{count}} items to the queue",
+      "actionUpdated": "Action updated",
+      "createdOne": "Created {{count}} item: {{breakdown}}",
+      "createdMany": "Created {{count}} items: {{breakdown}}",
+      "partial": "Created {{success}}, failed {{failed}}. Failed items kept in queue.",
+      "breakdown": {
+        "actionOne": "{{count}} action",
+        "actionMany": "{{count}} actions",
+        "inspectionOne": "{{count}} inspection",
+        "inspectionMany": "{{count}} inspections",
+        "queenOne": "{{count}} queen",
+        "queenMany": "{{count}} queens"
+      }
+    }
+  },
+  "marketing": {
+    "nav": {
+      "features": "Features",
+      "freeTools": "Free tools",
+      "documentation": "Documentation",
+      "releaseNotes": "Release notes",
+      "github": "GitHub",
+      "signIn": "Sign in",
+      "startFree": "Start free",
+      "ariaLabel": "Main"
+    },
+    "footer": {
+      "tagline": "Free, open-source beekeeping management. Making the craft simpler, more productive, and a little more enjoyable.",
+      "product": "Product",
+      "features": "Features",
+      "freeTools": "Free tools",
+      "releaseNotes": "Release notes",
+      "project": "Project",
+      "documentation": "Documentation",
+      "reportIssue": "Report an issue",
+      "privacyPolicy": "Privacy policy",
+      "source": "Source",
+      "github": "GitHub",
+      "signIn": "Sign in",
+      "createAccount": "Create account",
+      "copyright": "© 2025 Hive Pal · MIT Licensed",
+      "builtWith": "Built with care for beekeepers everywhere."
+    },
+    "ai": {
+      "eyebrow": "Voice & AI",
+      "title": "Inspect with your voice,<br/><accent>not your keyboard</accent>.",
+      "lede": "Hive Pal records audio during inspections, transcribes it automatically, and uses AI to draft structured notes — so the busywork happens while you’re still at the apiary.",
+      "items": {
+        "record": {
+          "title": "Record at the hive",
+          "body": "Tap record on your phone, talk through what you see on each frame, and move on. Recordings upload straight into the inspection — even if you lose signal mid-yard."
+        },
+        "transcribe": {
+          "title": "Automatic transcription",
+          "body": "Whisper-powered speech-to-text turns every recording into a searchable transcript attached to the inspection. Multilingual out of the box."
+        },
+        "draft": {
+          "title": "AI-drafted notes",
+          "body": "Local LLMs extract queen sightings, brood patterns, treatments, and observations into a pre-filled inspection — you just review and save."
+        },
+        "mcp": {
+          "title": "Bring your own assistant",
+          "body": "Connect Claude or another MCP-compatible assistant to your Hive Pal. Ask which hives are due for an inspection, or have it log a feeding for you, once you sign in and approve access."
+        }
+      },
+      "assuranceLead": "Your recordings, your models.",
+      "assuranceBody": "The AI stack runs on open-source models (faster-whisper + Ollama) and can be self-hosted alongside your data — or run as a pull worker on your home machine.",
+      "assuranceNote": "No third-party cloud required"
+    },
+    "landing": {
+      "meta": {
+        "title": "Hive Pal — AI-Powered Beekeeping Management Software",
+        "description": "Manage your beehives efficiently with Hive Pal. Record voice notes at the hive and let AI transcribe and draft your inspections. Open source, self-hostable, and free for early adopters.",
+        "ogTitle": "Hive Pal — AI-Powered Beekeeping Management Software",
+        "ogDescription": "Free, open-source beekeeping platform with AI voice inspections. Record audio in the apiary and let AI draft your inspection notes automatically."
+      },
+      "hero": {
+        "badge": "New · AI voice inspections",
+        "title": "Your open-source<br/>beekeeping <accent>companion</accent>.",
+        "lede": "Record voice notes at the hive. Let AI transcribe and draft your inspections automatically — so you keep your hands on the frames, not the keyboard.",
+        "ctaSignup": "Sign up — it’s free",
+        "ctaSelfHost": "Self-host",
+        "tagline": "MIT licensed · self-hostable · voice-first"
+      },
+      "features": {
+        "label": "Modern beekeeping",
+        "title": "Everything you need to <accent>tend</accent> your hives.",
+        "lede": "Professional tools designed by beekeepers, for beekeepers — to keep colonies healthy, productive, and well-documented through every season.",
+        "pillars": "Four pillars · built into one platform",
+        "seeAll": "Explore all features",
+        "items": {
+          "apiary": {
+            "title": "Apiary management",
+            "body": "Organize and track multiple apiaries with detailed location information, weather data, and site-specific notes."
+          },
+          "inspections": {
+            "title": "Hive inspections",
+            "body": "Schedule and record detailed inspections with customizable checklists, photos, and health assessments."
+          },
+          "queen": {
+            "title": "Queen tracking",
+            "body": "Monitor queen performance, breeding records, and replacement schedules to maintain strong colonies."
+          },
+          "harvest": {
+            "title": "Harvest management",
+            "body": "Track honey production, processing dates, and yields across seasons and hive locations."
+          }
+        }
+      },
+      "run": {
+        "label": "How to run it",
+        "title": "Self-host, or let us <accent>run it</accent> for you.",
+        "lede": "Two ways to use Hive Pal — both free, both run the same open-source code.",
+        "selfHosted": {
+          "title": "Self-hosted",
+          "badge": "Free, forever",
+          "body": "Full control over your data and infrastructure. Run it on your own server, your laptop, a Raspberry Pi — wherever suits you.",
+          "items": [
+            "MIT licensed — read, fork, ship",
+            "Host anywhere Docker runs",
+            "Your data stays on your hardware",
+            "Community support via GitHub"
+          ],
+          "cta": "Read the docs"
+        },
+        "hosted": {
+          "title": "Hosted by us",
+          "badge": "Free",
+          "body": "Zero setup required. We run the servers, handle updates, and keep things ticking. Same open-source app — just on our hardware.",
+          "items": [
+            "Sign up and go — no installation",
+            "Automatic updates & backups",
+            "Best-effort uptime, monitored",
+            "Community support via GitHub"
+          ],
+          "cta": "Sign up — it’s free"
+        }
+      },
+      "tools": {
+        "label": "Free tools",
+        "title": "Free tools, no signup.",
+        "lede": "Handy calculators and planners you can use directly in the browser — bookmark them for the apiary.",
+        "seeAll": "See all tools",
+        "items": {
+          "syrup": {
+            "title": "Sugar Syrup Calculator",
+            "body": "Precise sugar and water amounts for 1:1, 3:2, or 2:1 syrup at any container size. Metric or imperial."
+          },
+          "brood": {
+            "title": "Brood Development Timeline",
+            "body": "Visualize queen, worker, and drone brood stages with day counts and project dates from any starting day."
+          },
+          "swarm": {
+            "title": "Swarm Management",
+            "body": "Step-by-step Demaree swarm-control workflow with follow-up timing and an inspection planner."
+          },
+          "liebefelder": {
+            "title": "Liebefelder Estimation Method",
+            "body": "Estimate colony strength — bees, brood, pollen and feed — by counting comb eighths, with seasonal evaluation guidelines."
+          },
+          "varroa": {
+            "title": "Varroa Management Plan",
+            "body": "Season-long treatment schedule for production colonies and nuclei with mite-fall thresholds, plus the divide-and-treat method explained step by step."
+          }
+        }
+      },
+      "cta": {
+        "title": "Give it a <accent>try</accent>.",
+        "lede": "Sign up for the hosted version, or grab the source and run it yourself. Either way, it’s free.",
+        "signup": "Sign up free",
+        "github": "View on GitHub"
+      }
+    },
+    "features": {
+      "meta": {
+        "title": "Features — Everything Hive Pal Does for Beekeepers",
+        "description": "Explore every Hive Pal feature: AI voice inspections with automatic transcription, hive and queen management, batch inspections, planning and reports, harvest tracking, collaboration, and open-source, self-hostable, privacy-first software.",
+        "ogTitle": "Hive Pal Features — AI Voice Inspections & Beekeeping Management",
+        "ogDescription": "AI voice inspections, hive & queen management, planning, reports, collaboration, and open-source self-hosting. See everything Hive Pal does."
+      },
+      "hero": {
+        "eyebrow": "Everything in one place",
+        "title": "Everything you need to <accent>run the bees</accent>.",
+        "lede": "Hive Pal brings voice-first AI inspections, colony and queen records, planning, reports, and collaboration into a single open-source platform — free to use and yours to host.",
+        "ctaSignup": "Sign up — it’s free",
+        "ctaSelfHost": "Self-host",
+        "tagline": "MIT licensed · self-hostable · voice-first"
+      },
+      "groups": {
+        "inspections": {
+          "label": "Inspections & record-keeping",
+          "title": "Every inspection, captured in detail",
+          "lede": "Record what you see at the hive with structured, repeatable inspections — then find it again the moment you need it.",
+          "items": {
+            "structured": {
+              "title": "Structured inspections",
+              "body": "Log brood pattern, stores, temperament, space, and queen status with consistent fields, so colonies are comparable across visits and seasons."
+            },
+            "quickChecks": {
+              "title": "Quick checks",
+              "body": "A lightweight inspection flow for fast yard walk-throughs when you only need to note the essentials and move on."
+            },
+            "batch": {
+              "title": "Batch inspections",
+              "body": "Inspect a whole apiary in one sitting — step through every hive in sequence without re-opening each record by hand."
+            },
+            "scheduled": {
+              "title": "Scheduled inspections & reminders",
+              "body": "Plan future visits and get release-note and task reminders so nothing slips between sessions."
+            },
+            "photos": {
+              "title": "Photos & observations",
+              "body": "Attach photos and free-text notes to any inspection to document disease signs, comb, or anything worth a second look."
+            },
+            "actions": {
+              "title": "Actions & treatments",
+              "body": "Record feeding, treatments, and management actions as part of the inspection, building a full history per colony."
+            }
+          }
+        },
+        "colony": {
+          "label": "Colony & hive management",
+          "title": "Organize apiaries, hives, and queens",
+          "lede": "A clear model of your operation — from yards down to individual frames and queen lineages.",
+          "items": {
+            "apiaries": {
+              "title": "Multiple apiaries",
+              "body": "Group hives by location with site-specific notes and local weather context for each yard."
+            },
+            "hiveConfig": {
+              "title": "Hive configuration",
+              "body": "Track boxes, frames, and configuration per hive so the record reflects the real equipment in the field."
+            },
+            "queens": {
+              "title": "Queen tracking",
+              "body": "Follow each queen’s marking, origin, lineage, performance, and replacement history to keep colonies strong."
+            },
+            "equipment": {
+              "title": "Equipment planning",
+              "body": "Plan and account for boxes, frames, and gear across your hives so you know what to build before the season."
+            },
+            "qrCodes": {
+              "title": "QR codes",
+              "body": "Generate and print QR labels for hives, then scan in the apiary to jump straight to the right record."
+            },
+            "hiveScale": {
+              "title": "Hive scale monitoring",
+              "body": "Connect hive scales to follow weight trends — nectar flow, consumption, and overwintering at a glance."
+            }
+          }
+        },
+        "planning": {
+          "label": "Planning & insight",
+          "title": "See the season, not just the day",
+          "lede": "Turn your records into a plan and a picture of how the operation is doing.",
+          "items": {
+            "calendar": {
+              "title": "Calendar",
+              "body": "A unified calendar of inspections and scheduled tasks across every apiary, so the week ahead is always visible."
+            },
+            "reports": {
+              "title": "Reports & analytics",
+              "body": "Roll your data up into colony-health and productivity reports to spot trends and weak hives early."
+            },
+            "harvest": {
+              "title": "Harvest tracking",
+              "body": "Record honey harvests, processing dates, and yields across hives and seasons to measure real output."
+            },
+            "assistant": {
+              "title": "AI assistant",
+              "body": "Ask questions about your apiary and get help making sense of your records, right inside the app."
+            },
+            "mcp": {
+              "title": "Works with AI assistants (MCP)",
+              "body": "Connect Claude and other MCP clients to read your apiary records and record inspections, feedings and todos for you, after you approve access."
+            },
+            "bulkActions": {
+              "title": "Bulk actions",
+              "body": "Apply the same action across many hives at once instead of editing them one by one."
+            }
+          }
+        },
+        "collaboration": {
+          "label": "Collaboration & sharing",
+          "title": "Beekeeping is rarely a solo job",
+          "lede": "Work the bees with partners, clubs, or mentees — and share what matters without handing over the keys.",
+          "items": {
+            "sharing": {
+              "title": "Apiary sharing",
+              "body": "Invite other beekeepers to collaborate on an apiary so the whole team works from the same records."
+            },
+            "inviteLinks": {
+              "title": "Invite links",
+              "body": "Share a join link to bring someone into an apiary quickly, without manual account juggling."
+            },
+            "sharedViews": {
+              "title": "Shared views",
+              "body": "Give read access to colonies or data so a mentor or club can follow along without editing."
+            }
+          }
+        },
+        "data": {
+          "label": "Your data, your rules",
+          "title": "Open source, private, and portable",
+          "lede": "Hive Pal is free software you can run yourself — your records stay yours.",
+          "items": {
+            "openSource": {
+              "title": "Open source (MIT)",
+              "body": "The entire app is MIT-licensed. Read it, fork it, audit it, or contribute — no black boxes."
+            },
+            "selfHostable": {
+              "title": "Self-hostable",
+              "body": "Run it anywhere Docker runs: a server, a laptop, or a Raspberry Pi. The hosted version runs the same code."
+            },
+            "importExport": {
+              "title": "Import & export",
+              "body": "Move your data in and out freely. Your beekeeping history is never locked inside the app."
+            },
+            "privacyAI": {
+              "title": "Privacy-first AI",
+              "body": "The voice and AI stack uses open models (faster-whisper + Ollama) and can run on your own hardware — no third-party cloud required."
+            },
+            "multilingual": {
+              "title": "Multilingual",
+              "body": "Use Hive Pal in your language, with community translations managed through Weblate and growing over time."
+            },
+            "pwa": {
+              "title": "Installable & offline-ready",
+              "body": "Install it as a PWA on your phone and keep working in the apiary even when the signal drops."
+            }
+          }
+        }
+      },
+      "tools": {
+        "label": "No signup required",
+        "title": "Free tools you can use right now",
+        "lede": "Calculators and planners that work in the browser, no account needed — a taste of how Hive Pal thinks about beekeeping.",
+        "seeAll": "See all tools"
+      },
+      "cta": {
+        "title": "Ready to <accent>try it</accent>?",
+        "lede": "Sign up for the hosted version, or grab the source and run it yourself. Either way, it’s free.",
+        "signup": "Sign up free",
+        "github": "View on GitHub"
+      }
+    },
+    "toolsIndex": {
+      "meta": {
+        "title": "Free Beekeeping Tools — Hive Pal",
+        "description": "Free, open-source calculators and reference guides for beekeepers. Sugar syrup calculator, brood development timeline, and swarm management workflows.",
+        "ogDescription": "Free calculators and reference guides for beekeepers — no signup required."
+      },
+      "eyebrow": "Free Tools",
+      "title": "Beekeeping tools, no signup required",
+      "intro": "Open-source calculators and reference guides you can use directly in the browser. Bookmark them for the apiary.",
+      "items": {
+        "syrup": {
+          "title": "Sugar Syrup Calculator",
+          "body": "Precise sugar and water amounts for 1:1, 3:2, or 2:1 syrup at any container size. Metric or imperial."
+        },
+        "brood": {
+          "title": "Brood Development Timeline",
+          "body": "Visualize queen, worker, and drone brood stages with day counts and project dates from any starting day."
+        },
+        "swarm": {
+          "title": "Swarm Management",
+          "body": "Step-by-step Demaree swarm-control workflow with follow-up timing and an inspection planner."
+        },
+        "liebefelder": {
+          "title": "Liebefelder Schätzmethode",
+          "body": "Estimate colony strength and bee population by counting covered frame sides in 1/8 increments — the standard method from the Swiss Bee Research Centre."
+        },
+        "varroa": {
+          "title": "Varroa Management Plan",
+          "body": "Season-long treatment schedule for production colonies and nuclei with mite-fall thresholds, plus the divide-and-treat method explained step by step."
+        }
+      }
+    },
+    "brand": "Hive Pal"
+  },
+  "pwa": {
+    "updateAvailable": "A new version is available",
+    "reload": "Reload"
+  },
+  "actionTypes": {
+    "feeding": "Feeding",
+    "treatment": "Treatment",
+    "frame": "Frames",
+    "harvest": "Harvest",
+    "boxConfiguration": "Box config",
+    "maintenance": "Maintenance",
+    "note": "Note",
+    "other": "Other",
+    "weighing": "Weighing",
+    "combine": "Combine"
+  },
+  "table": {
+    "columns": "Columns",
+    "toggleColumns": "Toggle columns",
+    "resetColumns": "Reset to default"
+  },
+  "treatmentProducts": {
+    "title": "Treatment products",
+    "subtitle": "Define your own treatment products and their active-ingredient composition.",
+    "add": "Add product",
+    "noComposition": "No composition set",
+    "withdrawalDays": "Withdrawal: {{d}} days",
+    "withdrawalUnknown": "Withdrawal: n/a",
+    "editTitle": "Edit product",
+    "dialogHint": "Set the physical form and the active ingredients with their concentration.",
+    "name": "Name",
+    "form": "Physical form",
+    "method": "Application (optional)",
+    "defaultUnit": "Amount unit",
+    "withdrawal": "Withdrawal (days)",
+    "composition": "Active ingredients",
+    "addIngredient": "Add ingredient",
+    "density": "Density (g/ml)",
+    "densityHint": "Density is required to convert between the amount unit and a concentration measured differently.",
+    "advanced": "Advanced",
+    "cancel": "Cancel",
+    "save": "Save",
+    "deleteTitle": "Delete treatment product?",
+    "deleteDesc": "This removes your custom product. This cannot be undone.",
+    "toasts": {
+      "created": "Treatment product created",
+      "createFailed": "Failed to create product",
+      "updated": "Treatment product updated",
+      "updateFailed": "Failed to update product",
+      "deleted": "Treatment product deleted",
+      "deleteFailed": "Failed to delete product",
+      "ingredientAdded": "Active ingredient added",
+      "ingredientAddFailed": "Failed to add ingredient"
+    },
+    "loading": "Loading…",
+    "namePlaceholder": "VarroMed",
+    "ingredientPlaceholder": "Ingredient"
+  },
+  "imageDisplay": {
+    "label": "Images: {{mode}}",
+    "modes": {
+      "banner": "Banner",
+      "side": "Side",
+      "hidden": "Hidden"
+    }
+  },
+  "releasesPage": {
+    "meta": {
+      "title": "Release Notes - Hive Pal",
+      "description": "Stay up to date with the latest Hive Pal features, improvements, and bug fixes. See what's new in each release."
+    },
+    "brand": "Hive Pal",
+    "openSource": "Open Source",
+    "home": "Home",
+    "github": "GitHub",
+    "signIn": "Sign In",
+    "startFree": "Start Free",
+    "backToHome": "Back to Home",
+    "title": "Release Notes",
+    "intro": "Stay up to date with the latest features, improvements, and bug fixes in Hive Pal. Follow our development on <githubLink>GitHub</githubLink>.",
+    "versionBadge": "v{{version}}",
+    "latest": "Latest",
+    "empty": "No release notes available.",
+    "footer": {
+      "tagline": "Free and open-source beekeeping management platform. Making beekeeping simpler, more productive, and more enjoyable.",
+      "documentation": "Documentation",
+      "reportIssue": "Report Issue",
+      "copyright": "© 2025 Hive Pal. Released under MIT License. All rights reserved."
+    }
+  },
+  "breadcrumbs": {
+    "queen": "Queen",
+    "details": "Details",
+    "inspectionFrom": "Inspection from {{date}}",
+    "harvestFrom": "Harvest from {{date}}"
+  },
+  "pageTitles": {
+    "home": "Hive Pal - Modern Beekeeping Management Software"
+  },
+  "errorPage": {
+    "notFound": {
+      "title": "Page not found",
+      "message": "We couldn't find the page you were looking for.",
+      "pageTitle": "Page not found - Hive Pal",
+      "heading": "Not Found"
+    },
+    "heading": "Error",
+    "title": "Something went wrong",
+    "message": "We're having trouble loading this page. Please try again or return home.",
+    "code": "Error {{code}}",
+    "tryAgain": "Try Again",
+    "backToHome": "Back to Home",
+    "persists": "If this problem persists, please check your internet connection or try again later."
+  },
+  "publicLayout": {
+    "brand": "Hive Pal",
+    "logoAlt": "Hive Pal logo",
+    "openSource": "Open Source",
+    "liebefelder": "Liebefelder Schätzmethode",
+    "docs": "Docs",
+    "signIn": "Sign In",
+    "startFree": "Start Free",
+    "tagline": "Free and open-source beekeeping management platform.",
+    "freeTools": "Free Tools",
+    "project": "Project",
+    "documentation": "Documentation",
+    "releaseNotes": "Release Notes",
+    "github": "GitHub",
+    "privacyPolicy": "Privacy Policy",
+    "copyright": "© {{year}} Hive Pal. Released under MIT License."
+  },
+  "frameSizeToasts": {
+    "submitted": "Frame size submitted for review",
+    "submitFailed": "Failed to submit frame size",
+    "updated": "Frame size updated",
+    "updateFailed": "Failed to update frame size"
+  },
+  "frameSizes": {
+    "title": "My frame sizes",
+    "description": "Custom frame sizes you created. Editing one updates every box that uses it.",
+    "empty": "No custom frame sizes yet: add one while editing a hive's boxes.",
+    "emptyCta": "Go to hives",
+    "dimensions": "{{width}} × {{height}} × {{depth}} mm",
+    "statusShared": "Shared",
+    "statusPending": "Pending review",
+    "statusRejected": "Rejected"
+  },
+  "frameSizeEdit": {
+    "title": "Edit frame size",
+    "description": "Correct the name or dimensions. Every box using this frame size picks up the change.",
+    "sharedNotice": "This size is approved and shared with the community, so the change applies to other beekeepers' boxes too.",
+    "name": "Name",
+    "width": "Width (mm)",
+    "height": "Height (mm)",
+    "depth": "Depth (mm)"
+  },
+  "audioRecorder": {
+    "notSupported": "Audio recording is not supported in this browser.",
+    "preview": "Recording Preview",
+    "discard": "Discard",
+    "save": "Save Recording",
+    "paused": "Paused",
+    "recording": "Recording...",
+    "start": "Start Recording",
+    "hint": "Record audio notes for this inspection",
+    "empty": "No audio recordings"
+  },
+  "fab": {
+    "addInspection": "Add Inspection",
+    "open": "Open quick actions",
+    "close": "Close quick actions"
+  },
+  "qrScanner": {
+    "title": "Scan QR Code",
+    "description": "Point your camera at a hive QR code to navigate to it",
+    "cameraUnavailable": "Camera access is not available in this browser."
+  },
+  "temperatureField": {
+    "placeholder": "Enter temperature"
+  },
+  "numericField": {
+    "increment": "Increase value",
+    "decrement": "Decrease value"
+  },
+  "pagination": {
+    "label": "Pagination",
+    "pageOf": "Page {{page}} of {{pages}}"
+  }
+}

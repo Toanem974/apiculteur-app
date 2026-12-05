@@ -1,0 +1,90 @@
+handover.md
+
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+.turbo
+# Build output
+dist
+build
+out
+.next
+.nuxt
+.output
+.cache
+.devenv
+
+# Testing
+coverage
+.nyc_output
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.preview
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Prisma
+packages/prisma/.env
+# Don't ignore the Prisma schema file itself
+!packages/prisma/prisma/schema.prisma
+# But do ignore Prisma migration dev folders
+packages/prisma/prisma/migrations/dev
+# Generated Prisma client
+packages/prisma/node_modules/.prisma
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# pnpm
+.pnpm-store/
+
+# Turborepo (if you're using it)
+.turbo
+
+# Vercel (if you're deploying there)
+.vercel
+
+# Local development SSL certificates
+*.pem
+.direnv
+
+/apps/backend/uploads
+.opencode/
+.openspec/
+.codex/
+.github/
+
+#Dev tool directories
+openspec
+apps/backend/TEST_REPORT_GROUP_2.md
+# Local Claude Code state stays private; project skills are shared
+**/.claude/*
+!/.claude/skills/
+.vscode/settings.json
+
+# Python bytecode (apps/ai-app)
+__pycache__/
+*.pyc

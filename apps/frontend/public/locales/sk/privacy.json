@@ -1,0 +1,127 @@
+{
+  "title": "Ochrana osobných údajov",
+  "back": "Späť",
+  "intro": "Tieto zásady vysvetľujú, aké osobné údaje spracúva HRVN s.r.o. pri návšteve hivepal.app, pri vytvorení účtu a pri používaní Hive Pal, a aké práva máte.",
+  "operator": "Osobné údaje spracúvame v súlade s nariadením (EÚ) 2016/679 (GDPR) a zákonom č. 18/2018 Z. z. o ochrane osobných údajov v znení neskorších predpisov. Prevádzkovateľom webovej stránky je HRVN s.r.o.",
+  "controller": {
+    "title": "Prevádzkovateľ a kontakt",
+    "content": "Prevádzkovateľom vašich osobných údajov je HRVN s.r.o. V prípade akýchkoľvek otázok k týmto zásadám, na uplatnenie svojich práv alebo na vznesenie námietky voči spracúvaniu nám napíšte na info@hivepal.app."
+  },
+  "dataProtection": {
+    "title": "Aké údaje spracúvame a prečo",
+    "content": "Spracúvame len údaje, ktoré jednotlivý účel vyžaduje, a len počas nevyhnutnú dobu. Pri každom účele uvádzame právny základ v zátvorke.",
+    "account": {
+      "title": "Údaje účtu a aplikácie",
+      "content": "Pri registrácii spracúvame vaše meno, e-mailovú adresu, hash hesla a včelníce, úle, prehliadky, zbery a ďalšie záznamy, ktoré zadáte. Tieto údaje používame na poskytnutie služby, o ktorú ste požiadali, a na zabezpečenie vášho účtu (čl. 6 ods. 1 písm. b) GDPR)."
+    },
+    "uploads": {
+      "title": "Fotografie, dokumenty a hlasové poznámky",
+      "content": "Fotografie, dokumenty a hlasové poznámky, ktoré nahráte, uchovávame v našom úložisku súborov a vidíte ich len vy a ľudia, s ktorými včelnicu zdieľate. Fotografie z fotoaparátu často obsahujú vložené metadáta vrátane GPS polohy, kde vznikli. Pred uložením obrázka vo formáte JPEG, PNG alebo WebP tieto metadáta (EXIF, XMP, IPTC) odstránime; fotografie HEIC zatiaľ ukladáme tak, ako boli nahrané (čl. 6 ods. 1 písm. b) GDPR)."
+    },
+    "signIn": {
+      "title": "Prihlásenie cez Google alebo Facebook",
+      "content": "Ak sa rozhodnete prihlásiť cez Google alebo Facebook, tento poskytovateľ overí vašu totožnosť a pošle nám vaše meno, e-mailovú adresu a identifikátor účtu; vaše heslo ani iné údaje z tohto účtu nedostávame. Poskytovateľ sa dozvie, že ste sa prihlásili do Hive Pal, a spracúva to podľa vlastných zásad ochrany osobných údajov. Údaje používame na vytvorenie a zabezpečenie vášho účtu (čl. 6 ods. 1 písm. b) GDPR)."
+    },
+    "analytics": {
+      "title": "Analytika webu",
+      "content": "Používanie verejných stránok a aplikácie meriame nástrojom Umami, ktorý prevádzkujeme na vlastnej infraštruktúre na adrese umami.hrvn.eu. Jeho skript nenastavuje žiadne cookies a nič neukladá do vášho zariadenia. Odosiela adresu stránky, odkazujúcu stránku, jazyk prehliadača, veľkosť obrazovky a krátkodobý identifikátor relácie odvodený zo soľou ošetreného hashu IP adresy a používateľského agenta; samotná IP adresa sa neukladá. Slúži nám to na zistenie, ktoré stránky sa používajú, a na ich zlepšovanie (oprávnený záujem, čl. 6 ods. 1 písm. f) GDPR). Kedykoľvek môžete vzniesť námietku – pozri „Analytika a vaša voľba“."
+    },
+    "monitoring": {
+      "title": "Monitorovanie chýb a výkonu",
+      "content": "Na hlásenia chýb používame Sentry a na meranie rýchlosti stránok Grafana Faro. Zaznamenávajú technické informácie o zlyhanej požiadavke alebo pomalom načítaní: text chyby a stack trace, adresu stránky, typ prehliadača a zariadenia a čas. Ani jeden z nich nenastavuje cookies. Používame ich na vyhľadávanie a opravu chýb a na udržanie rýchlosti aplikácie (oprávnený záujem, čl. 6 ods. 1 písm. f) GDPR)."
+    },
+    "newsletter": {
+      "title": "Novinky o produkte",
+      "content": "Ak ste pri registrácii alebo v nastaveniach účtu zaškrtli odber noviniek, používame vašu e-mailovú adresu na občasné zasielanie informácií o produkte a včelárskych tipov. Základom je váš súhlas (čl. 6 ods. 1 písm. a) GDPR), ktorý môžete kedykoľvek odvolať v nastaveniach účtu alebo prostredníctvom odkazu na odhlásenie v každom e-maile."
+    },
+    "logs": {
+      "title": "Serverové logy a bezpečnosť",
+      "content": "Naše servery uchovávajú krátkodobé technické logy (IP adresa, čas, požadovaná adresa, stav odpovede) na prevádzku služby, diagnostiku porúch a obranu proti zneužitiu (oprávnený záujem, čl. 6 ods. 1 písm. f) GDPR)."
+    }
+  },
+  "cookies": {
+    "title": "Cookies a ukladanie v zariadení",
+    "content": "Nepoužívame reklamné, profilovacie ani cross-site sledovacie cookies. V zariadení sa neukladá nič nevyhnutné, a preto neuvidíte ani cookie lištu. Ukladáme však:",
+    "session": "Reláciu cookie po prihlásení, aby server vedel, že ste prihlásený. Je nevyhnutne potrebná (čl. 6 ods. 1 písm. b) GDPR) a zmaže sa pri odhlásení alebo po uplynutí platnosti.",
+    "ui": "Cookie sidebar_state, ktorá si pamätá, či je bočná navigácia zbalená. Ide o funkčnú preferenciu, ktorá nikdy neopustí aplikáciu.",
+    "preferences": "Tému a jazyk rozhrania v lokálnom úložisku prehliadača, aby sa stránka otvorila tak, ako ste ju opustili. Tieto preferencie zostávajú vo vašom zariadení.",
+    "noThirdParties": "Nenačítavame reklamné siete, sociálne pluginy ani vložené trackery. Webfonty a assety aplikácie poskytuje hivepal.app; jediné externé služby sú analytika a monitorovanie chýb opísané vyššie."
+  },
+  "analyticsChoice": {
+    "title": "Analytika a vaša voľba",
+    "content": "Analytika vychádza z nášho oprávneného záujmu, a preto máte právo vzniesť námietku. Vypnite ju nižšie: tracker okamžite prestane odosielať údaje a voľba sa uloží len v tomto prehliadači. Vypnutie analytiky nemá vplyv na váš účet ani na službu.",
+    "on": "Analytika zapnutá",
+    "off": "Analytika vypnutá",
+    "toggleLabel": "Analytika webu",
+    "note": "Voľba sa ukladá len v tomto prehliadači. Vymazaním údajov stránky sa analytika opäť zapne."
+  },
+  "retention": {
+    "title": "Ako dlho údaje uchovávame",
+    "content": "Údaje účtu a aplikácie uchovávame počas existencie vášho účtu a po jeho vymazaní ich zmažeme alebo anonymizujeme, ak zákon nevyžaduje dlhšie uchovanie. Analytické a monitorovacie záznamy uchovávame len tak dlho, ako je potrebné na ich vyhodnotenie, a potom ich v rámci bežnej prevádzky týchto systémov mažeme. Serverové logy sa pravidelne rotujú a uchovávajú sa len krátko."
+  },
+  "recipients": {
+    "title": "S kým údaje zdieľame",
+    "content": "Osobné údaje nepredávame. Zdieľame ich len so spracovateľmi, ktorí nám pomáhajú prevádzkovať službu – hosting, monitorovanie chýb a doručovanie e-mailov – na základe zmlúv o spracúvaní údajov a len na účely uvedené vyššie. Ak spracovateľ spracúva údaje mimo EHP, prenos sa opiera o rozhodnutie o primeranosti alebo o štandardné zmluvné doložky EÚ. Orgány verejnej moci dostanú údaje len vtedy, keď to vyžaduje zákon."
+  },
+  "rights": {
+    "title": "Vaše práva",
+    "content": "Máte právo na prístup k svojim údajom, na ich opravu, vymazanie alebo obmedzenie spracúvania, na ich prenos v strojovo čitateľnom formáte, právo vzniesť námietku proti spracúvaniu založenému na oprávnenom záujme (vrátane analytiky) a právo kedykoľvek odvolať súhlas bez vplyvu na už vykonané spracúvanie. Napíšte nám na info@hivepal.app a odpovieme do jedného mesiaca.",
+    "complaint": "Ak sa domnievate, že sme vaše údaje spracúvali protiprávne, môžete podať sťažnosť Úradu na ochranu osobných údajov Slovenskej republiky, Hraničná 12, 820 07 Bratislava 27, dataprotection.gov.sk."
+  },
+  "children": {
+    "title": "Deti",
+    "content": "Hive Pal nie je určený deťom. Na vytvorenie účtu musíte mať aspoň 16 rokov. Ak sa domnievate, že nám osobné údaje poskytlo dieťa mladšie ako 16 rokov, napíšte na info@hivepal.app a údaje vymažeme."
+  },
+  "security": {
+    "title": "Bezpečnosť",
+    "content": "Prijímame technické a organizačné opatrenia na ochranu osobných údajov pred stratou, zmenou a neoprávneným prístupom a pravidelne ich prehodnocujeme."
+  },
+  "changes": {
+    "title": "Zmeny týchto zásad",
+    "content": "Tieto zásady aktualizujeme, keď sa zmení to, čo robíme. Dátum nižšie uvádza poslednú revíziu."
+  },
+  "deletion": {
+    "title": "Vymazanie vašich údajov",
+    "content": "Svoj účet a všetky svoje údaje môžete kedykoľvek vymazať priamo v aplikácii alebo nám môžete poslať žiadosť.",
+    "link": "Ako vymazať svoje údaje"
+  },
+  "illegalContent": {
+    "title": "Nahlasovanie nezákonného obsahu",
+    "content": "Obsah, ktorý nahráte, je súkromný pre vaše včelnice a nezverejňuje sa. Ak napriek tomu v Hive Pal narazíte na obsah, ktorý považujete za nezákonný – napríklad cez odkaz na zdieľanie – nahláste ho na info@hivepal.app, jednotné kontaktné miesto podľa aktu EÚ o digitálnych službách. Uveďte, kde sa obsah nachádza a prečo ho považujete za nezákonný; hlásenie posúdime, bez zbytočného odkladu podnikneme kroky a oznámime vám výsledok. Rovnakú adresu môžu použiť aj orgány, v angličtine alebo slovenčine."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "content": "V prípade akýchkoľvek otázok týkajúcich sa ochrany osobných údajov nás kontaktujte na:"
+  },
+  "footer": {
+    "company": "HRVN s.r.o.",
+    "lastUpdated": "Naposledy aktualizované",
+    "lastUpdatedDate": "2026-11-11"
+  },
+  "dataDeletion": {
+    "title": "Vymazanie údajov",
+    "intro": "Svoj účet Hive Pal a všetky súvisiace údaje môžete kedykoľvek vymazať. Patria sem aj údaje, ktoré sme dostali pri prihlásení cez Facebook alebo Google: vaše meno, e-mailová adresa a identifikátor účtu.",
+    "inApp": {
+      "title": "Vymazanie účtu v aplikácii",
+      "content": "Prihláste sa, otvorte Nastavenia a zvoľte „{{action}}“. Váš účet a všetky údaje, ktoré vlastníte (včelnice, úle, prehliadky, fotografie a prepojené účty na prihlásenie), sa okamžite vymažú a nedajú sa obnoviť.",
+      "action": "Prejsť do nastavení"
+    },
+    "byEmail": {
+      "title": "Žiadosť o vymazanie e-mailom",
+      "content": "Ak sa už nemôžete prihlásiť, pošlite žiadosť o vymazanie na",
+      "details": "Pošlite ju z e-mailovej adresy svojho účtu Hive Pal alebo nám uveďte, akú adresu účet používa. Účet a všetky súvisiace údaje vymažeme do 30 dní a potvrdíme vám to e-mailom."
+    },
+    "facebook": {
+      "title": "Odstránenie Hive Pal z Facebooku",
+      "content": "Na Facebooku môžete Hive Pal odstrániť aj v časti Nastavenia a súkromie → Nastavenia → Aplikácie a webové stránky. Facebook tak prestane zdieľať údaje s Hive Pal, váš účet Hive Pal sa však nevymaže. Na to použite jednu z možností vyššie."
+    },
+    "meta": {
+      "title": "Vymazanie údajov - Hive Pal",
+      "description": "Ako vymazať účet Hive Pal a súvisiace údaje vrátane údajov z prihlásenia cez Facebook alebo Google."
+    }
+  },
+  "meta": {
+    "title": "Ochrana osobných údajov - Hive Pal",
+    "description": "Prečítajte si zásady ochrany osobných údajov Hive Pal a zistite, ako zhromažďujeme, používame a chránime vaše osobné údaje."
+  }
+}
