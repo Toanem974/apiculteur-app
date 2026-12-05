@@ -1,4 +1,9 @@
-import { Injectable, Logger, NotFoundException } from '@nestjs/common';
+import {
+  BadRequestException,
+  Injectable,
+  Logger,
+  NotFoundException,
+} from '@nestjs/common';
 import { PrismaService } from '../prisma/prisma.service';
 import { PrometheusService } from '../health/prometheus/prometheus.service';
 import { WeatherCondition, Prisma } from '@/prisma/client';
@@ -39,6 +44,38 @@ const HOURLY_FETCH_INTERVAL_HOURS = 3;
 // scheduled run itself is never skipped.
 const HOURLY_FRESH_MS = (HOURLY_FETCH_INTERVAL_HOURS - 0.5) * 60 * 60 * 1000;
 const DAILY_FRESH_MS = 20 * 60 * 60 * 1000;
+const COORDINATES_CACHE_TTL_MS = 15 * 60 * 1000; // 15 minutes
+const COORDINATES_CACHE_MAX_ENTRIES = 500;
+
+export interface CoordinatesWeatherPoint {
+  id: string;
+  apiaryId: string;
+  timestamp: string;
+  fetchedAt: string;
+  condition: WeatherCondition;
+  temperature: number;
+  feelsLike: number;
+  humidity: number;
+  windSpeed: number;
+}
+
+export interface CoordinatesDailyForecastPoint {
+  id: string;
+  apiaryId: string;
+  date: string;
+  fetchedAt: string;
+  condition: WeatherCondition;
+  temperatureMin: number;
+  temperatureMax: number;
+  humidity: number;
+  windSpeed: number;
+}
+
+export interface CoordinatesWeatherResponse {
+  current: CoordinatesWeatherPoint | null;
+  hourly: CoordinatesWeatherPoint[];
+  daily: CoordinatesDailyForecastPoint[];
+}
 
 // Which forecast types a weather update should fetch.
 interface WeatherUpdateOptions {
@@ -64,6 +101,10 @@ const WEATHER_CODE_RANGES: [number, number, WeatherCondition][] = [
 @Injectable()
 export class WeatherService {
   private readonly logger = new Logger(WeatherService.name);
+  private readonly coordinatesCache = new Map<
+    string,
+    { data: CoordinatesWeatherResponse; expiresAt: number }
+  >();
 
   constructor(
     private readonly prisma: PrismaService,
@@ -486,6 +527,133 @@ export class WeatherService {
     if (!apiary) {
       throw new NotFoundException(`Apiary with ID ${apiaryId} not found`);
     }
+  }
+
+  /**
+   * Fetch current, hourly (next 5h), and daily (next 7d) weather directly from
+   * Open-Meteo for arbitrary coordinates, with a short in-memory cache keyed
+   * by coordinates rounded to 2 decimal places (~1.1 km).
+   */
+  async getWeatherByCoordinates(
+    latitude: number,
+    longitude: number,
+  ): Promise<CoordinatesWeatherResponse> {
+    if (
+      !Number.isFinite(latitude) ||
+      !Number.isFinite(longitude) ||
+      latitude < -90 ||
+      latitude > 90 ||
+      longitude < -180 ||
+      longitude > 180
+    ) {
+      throw new BadRequestException(
+        'Invalid coordinates: lat must be in [-90, 90] and lng in [-180, 180]',
+      );
+    }
+
+    const cacheKey = `${latitude.toFixed(2)},${longitude.toFixed(2)}`;
+    const now = Date.now();
+    const cached = this.coordinatesCache.get(cacheKey);
+    if (cached && cached.expiresAt > now) {
+      return cached.data;
+    }
+
+    const [hourlyRes, dailyRes] = await Promise.all([
+      this.fetchHourlyWeather(latitude, longitude),
+      this.fetchDailyForecast(latitude, longitude),
+    ]);
+
+    const fetchedAt = new Date().toISOString();
+    let current: CoordinatesWeatherPoint | null = null;
+    const hourly: CoordinatesWeatherPoint[] = [];
+
+    if (hourlyRes.hourly && hourlyRes.hourly.time.length > 0) {
+      const {
+        time,
+        temperature_2m,
+        apparent_temperature,
+        relative_humidity_2m,
+        wind_speed_10m,
+        weather_code,
+      } = hourlyRes.hourly;
+
+      current = {
+        id: `coord-current-${cacheKey}-${time[0]}`,
+        apiaryId: 'coordinates',
+        timestamp: new Date(time[0]).toISOString(),
+        fetchedAt,
+        temperature: temperature_2m[0],
+        feelsLike: apparent_temperature[0],
+        humidity: Math.round(relative_humidity_2m[0]),
+        windSpeed: wind_speed_10m[0],
+        condition: this.mapWeatherCode(weather_code[0]),
+      };
+
+      for (let i = 1; i <= 5 && i < time.length; i++) {
+        hourly.push({
+          id: `coord-hourly-${cacheKey}-${time[i]}`,
+          apiaryId: 'coordinates',
+          timestamp: new Date(time[i]).toISOString(),
+          fetchedAt,
+          temperature: temperature_2m[i],
+          feelsLike: apparent_temperature[i],
+          humidity: Math.round(relative_humidity_2m[i]),
+          windSpeed: wind_speed_10m[i],
+          condition: this.mapWeatherCode(weather_code[i]),
+        });
+      }
+    }
+
+    const daily: CoordinatesDailyForecastPoint[] = [];
+    if (dailyRes.daily && dailyRes.daily.time.length > 0) {
+      const {
+        time,
+        temperature_2m_max,
+        temperature_2m_min,
+        weather_code,
+        wind_speed_10m_max,
+        relative_humidity_2m_mean,
+      } = dailyRes.daily;
+
+      for (let i = 0; i < 7 && i < time.length; i++) {
+        const date = new Date(time[i]);
+        date.setHours(0, 0, 0, 0);
+        daily.push({
+          id: `coord-daily-${cacheKey}-${time[i]}`,
+          apiaryId: 'coordinates',
+          date: date.toISOString(),
+          fetchedAt,
+          temperatureMax: temperature_2m_max[i],
+          temperatureMin: temperature_2m_min[i],
+          humidity: Math.round(relative_humidity_2m_mean[i]),
+          windSpeed: wind_speed_10m_max[i],
+          condition: this.mapWeatherCode(weather_code[i]),
+        });
+      }
+    }
+
+    const result: CoordinatesWeatherResponse = { current, hourly, daily };
+
+    if (this.coordinatesCache.size >= COORDINATES_CACHE_MAX_ENTRIES) {
+      for (const [key, entry] of this.coordinatesCache.entries()) {
+        if (entry.expiresAt <= now) {
+          this.coordinatesCache.delete(key);
+        }
+      }
+      if (this.coordinatesCache.size >= COORDINATES_CACHE_MAX_ENTRIES) {
+        const oldestKey = this.coordinatesCache.keys().next().value;
+        if (oldestKey !== undefined) {
+          this.coordinatesCache.delete(oldestKey);
+        }
+      }
+    }
+
+    this.coordinatesCache.set(cacheKey, {
+      data: result,
+      expiresAt: now + COORDINATES_CACHE_TTL_MS,
+    });
+
+    return result;
   }
 
   /**

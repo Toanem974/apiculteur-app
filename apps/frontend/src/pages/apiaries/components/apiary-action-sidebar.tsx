@@ -8,6 +8,7 @@ import {
   ActionSidebarGroup,
   DataOptionsSection,
   MenuItemButton,
+  WeatherForecastSection,
 } from '@/components/sidebar';
 import { RefreshButton } from '@/components/sidebar/refresh-button';
 import { DeleteConfirmDialog } from '@/components/common/delete-confirm-dialog';
@@ -19,11 +20,13 @@ import { useApiaryPermission } from '@/hooks/useApiaryPermission';
 
 interface ApiaryActionSidebarProps {
   apiaryId?: string;
+  coordinates?: { lat: number; lng: number };
   onRefreshData?: () => void;
 }
 
 export const ApiaryActionSidebar: React.FC<ApiaryActionSidebarProps> = ({
   apiaryId,
+  coordinates,
   onRefreshData,
 }) => {
   const { t } = useTranslation(['apiary', 'common']);
@@ -40,7 +43,13 @@ export const ApiaryActionSidebar: React.FC<ApiaryActionSidebarProps> = ({
   );
 
   return (
-    <ActionSidebarContainer>
+    <div className="space-y-4">
+      <WeatherForecastSection
+        apiaryId={apiaryId}
+        coordinates={coordinates}
+        compact
+      />
+      <ActionSidebarContainer>
       <ActionSidebarGroup
         title={t('common:actions.actions', { defaultValue: 'Actions' })}
       >
@@ -107,5 +116,6 @@ export const ApiaryActionSidebar: React.FC<ApiaryActionSidebarProps> = ({
         })}
       />
     </ActionSidebarContainer>
+    </div>
   );
 };

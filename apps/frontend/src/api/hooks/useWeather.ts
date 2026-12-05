@@ -7,9 +7,22 @@ import {
 } from 'shared-schemas';
 import type { UseQueryOptions } from '@tanstack/react-query';
 
+export interface CoordinatesWeatherResponse {
+  current: WeatherResponse | null;
+  hourly: WeatherHourlyForecastResponse[];
+  daily: WeatherForecastResponse[];
+}
+
 // Query keys
 const WEATHER_KEYS = {
   all: ['weather'] as const,
+  coordinates: (lat?: number, lng?: number) =>
+    [
+      ...WEATHER_KEYS.all,
+      'coordinates',
+      lat != null ? Number(lat.toFixed(2)) : null,
+      lng != null ? Number(lng.toFixed(2)) : null,
+    ] as const,
   current: () => [...WEATHER_KEYS.all, 'current'] as const,
   currentByApiary: (apiaryId: string) =>
     [...WEATHER_KEYS.current(), apiaryId] as const,
@@ -24,6 +37,33 @@ const WEATHER_KEYS = {
     apiaryId: string,
     params?: { startDate?: string; endDate?: string; limit?: number },
   ) => [...WEATHER_KEYS.history(), apiaryId, params] as const,
+};
+
+// Get current + hourly + daily weather for arbitrary coordinates
+export const useWeatherByCoordinates = (
+  lat?: number,
+  lng?: number,
+  queryOptions?: Partial<UseQueryOptions<CoordinatesWeatherResponse>>,
+) => {
+  const hasCoords =
+    lat != null &&
+    lng != null &&
+    Number.isFinite(lat) &&
+    Number.isFinite(lng);
+
+  return useQuery<CoordinatesWeatherResponse>({
+    queryKey: WEATHER_KEYS.coordinates(lat, lng),
+    queryFn: async () => {
+      const response = await apiClient.get<CoordinatesWeatherResponse>(
+        `/api/weather/coordinates`,
+        { params: { lat, lng } },
+      );
+      return response.data;
+    },
+    enabled: hasCoords,
+    staleTime: 10 * 60 * 1000,
+    ...queryOptions,
+  });
 };
 
 // Get current weather for an apiary

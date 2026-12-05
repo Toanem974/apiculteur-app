@@ -12,7 +12,7 @@ import {
 } from 'lucide-react';
 
 import { CalendarSidebar } from '@/components/calendar-sidebar';
-import { useApiaryStore } from '@/hooks/use-apiary';
+import { useApiary } from '@/hooks/use-apiary';
 import { useApiaryPermission } from '@/hooks/useApiaryPermission';
 import {
   ActionSidebarContainer,
@@ -25,14 +25,34 @@ import { RefreshButton } from '@/components/sidebar/refresh-button';
 export const HomeActionSidebar: React.FC = () => {
   const { t } = useTranslation('common');
   const queryClient = useQueryClient();
-  const activeApiaryId = useApiaryStore(state => state.activeApiaryId);
+  const {
+    activeApiaryId,
+    activeApiary,
+    hasSelectedApiary,
+    viewAllApiaries,
+  } = useApiary();
   const { canEdit } = useApiaryPermission();
+
+  const useCurrentLocation = !hasSelectedApiary && !viewAllApiaries;
+  const weatherApiaryId = useCurrentLocation
+    ? undefined
+    : (activeApiaryId ?? undefined);
+  const apiaryCoordinates =
+    !useCurrentLocation &&
+    activeApiary?.latitude != null &&
+    activeApiary?.longitude != null
+      ? { lat: activeApiary.latitude, lng: activeApiary.longitude }
+      : undefined;
 
   return (
     <div className="space-y-4">
       <CalendarSidebar />
 
-      <WeatherForecastSection apiaryId={activeApiaryId ?? undefined} />
+      <WeatherForecastSection
+        apiaryId={weatherApiaryId}
+        coordinates={apiaryCoordinates}
+        useCurrentLocation={useCurrentLocation}
+      />
 
       <ActionSidebarContainer>
         {canEdit && (

@@ -15,6 +15,7 @@ import { Separator } from '../ui/separator';
 import { Button } from '../ui/button';
 import { Tooltip, TooltipContent, TooltipTrigger } from '../ui/tooltip';
 import { FloatingActionButton } from '../common/floating-action-button';
+import { MobileSwipeBack } from './mobile-swipe-back';
 import {
   useImageDisplayStore,
   type ImageDisplayMode,
@@ -101,6 +102,7 @@ const DashboardLayout = () => {
           <Outlet />
         </main>
         <FloatingActionButton />
+        <MobileSwipeBack />
       </SidebarInset>
     </>
   );

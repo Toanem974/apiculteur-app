@@ -216,6 +216,11 @@ export const ApiaryDetailPage = () => {
       <PageAside>
         <ApiaryActionSidebar
           apiaryId={apiary.id}
+          coordinates={
+            apiary.latitude != null && apiary.longitude != null
+              ? { lat: apiary.latitude, lng: apiary.longitude }
+              : undefined
+          }
           onRefreshData={() => refetch()}
         />
       </PageAside>

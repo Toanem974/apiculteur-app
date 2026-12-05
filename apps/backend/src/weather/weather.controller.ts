@@ -1,4 +1,12 @@
-import { Controller, Get, Param, Query, Req, UseGuards } from '@nestjs/common';
+import {
+  BadRequestException,
+  Controller,
+  Get,
+  Param,
+  Query,
+  Req,
+  UseGuards,
+} from '@nestjs/common';
 import type { Request } from 'express';
 import { WeatherService } from './weather.service';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
@@ -17,6 +25,25 @@ type AuthedRequest = Request & { user: { id: string } };
 @ApiBearerAuth()
 export class WeatherController {
   constructor(private readonly weatherService: WeatherService) {}
+
+  @Get('coordinates')
+  @ApiOperation({
+    summary:
+      'Get current weather and hourly/daily forecasts for given coordinates',
+  })
+  @ApiQuery({ name: 'lat', required: true, type: Number })
+  @ApiQuery({ name: 'lng', required: true, type: Number })
+  async getWeatherByCoordinates(
+    @Query('lat') lat?: string,
+    @Query('lng') lng?: string,
+  ) {
+    if (!lat || !lng) {
+      throw new BadRequestException('Both lat and lng query parameters are required');
+    }
+    const latitude = Number(lat);
+    const longitude = Number(lng);
+    return this.weatherService.getWeatherByCoordinates(latitude, longitude);
+  }
 
   @Get('current/:apiaryId')
   @ApiOperation({ summary: 'Get current weather for an apiary' })

@@ -3,6 +3,7 @@ import {
   useCurrentWeather,
   useWeatherHourlyForecast,
   useWeatherDailyForecast,
+  useWeatherByCoordinates,
 } from '@/api/hooks/useWeather';
 import {
   Cloud,
@@ -26,7 +27,8 @@ import { WeatherCondition } from 'shared-schemas';
 import { useUnitFormat } from '@/hooks/use-unit-format';
 
 interface WeatherForecastProps {
-  apiaryId: string | undefined;
+  apiaryId?: string;
+  coordinates?: { lat: number; lng: number };
   compact?: boolean;
   showHourly?: boolean;
 }
@@ -95,33 +97,81 @@ const getSmallWeatherIcon = (condition: WeatherCondition) =>
 
 export const WeatherForecast: React.FC<WeatherForecastProps> = ({
   apiaryId,
+  coordinates,
   showHourly = true,
 }) => {
   const { t } = useTranslation('common');
   const { formatSpeed, formatTemperature } = useUnitFormat();
   const [showHourlyForecast, setShowHourlyForecast] = useState(false);
   const [showDailyForecast, setShowDailyForecast] = useState(false);
-  const {
-    data: currentWeather,
-    isLoading: loadingCurrent,
-    error: currentError,
-  } = useCurrentWeather(apiaryId || '', { enabled: !!apiaryId });
+
+  const useApiaryMode = !!apiaryId;
+  const hasCoordinates =
+    coordinates != null &&
+    Number.isFinite(coordinates.lat) &&
+    Number.isFinite(coordinates.lng);
 
   const {
-    data: hourlyForecast,
-    isLoading: loadingHourly,
-    error: hourlyError,
+    data: apiaryCurrentWeather,
+    isLoading: loadingApiaryCurrent,
+    error: apiaryCurrentError,
+  } = useCurrentWeather(apiaryId || '', { enabled: useApiaryMode });
+
+  const {
+    data: apiaryHourlyForecast,
+    isLoading: loadingApiaryHourly,
+    error: apiaryHourlyError,
   } = useWeatherHourlyForecast(apiaryId || '', {
-    enabled: !!apiaryId && showHourly,
+    enabled: useApiaryMode && showHourly,
   });
 
   const {
-    data: dailyForecast,
-    isLoading: loadingDaily,
-    error: dailyError,
-  } = useWeatherDailyForecast(apiaryId || '', { enabled: !!apiaryId });
+    data: apiaryDailyForecast,
+    isLoading: loadingApiaryDaily,
+    error: apiaryDailyError,
+  } = useWeatherDailyForecast(apiaryId || '', { enabled: useApiaryMode });
 
-  if (!apiaryId) {
+  const apiaryDataMissing =
+    useApiaryMode &&
+    !loadingApiaryCurrent &&
+    !loadingApiaryHourly &&
+    !loadingApiaryDaily &&
+    !apiaryCurrentError &&
+    !apiaryHourlyError &&
+    !apiaryDailyError &&
+    !apiaryCurrentWeather &&
+    (!apiaryHourlyForecast || apiaryHourlyForecast.length === 0) &&
+    (!apiaryDailyForecast || apiaryDailyForecast.length === 0);
+
+  const useCoordinatesMode =
+    hasCoordinates && (!useApiaryMode || apiaryDataMissing);
+
+  const {
+    data: coordWeather,
+    isLoading: loadingCoord,
+    error: coordError,
+  } = useWeatherByCoordinates(coordinates?.lat, coordinates?.lng, {
+    enabled: useCoordinatesMode,
+  });
+
+  const currentWeather = useCoordinatesMode
+    ? coordWeather?.current ?? null
+    : apiaryCurrentWeather;
+  const hourlyForecast = useCoordinatesMode
+    ? coordWeather?.hourly
+    : apiaryHourlyForecast;
+  const dailyForecast = useCoordinatesMode
+    ? coordWeather?.daily
+    : apiaryDailyForecast;
+
+  const isLoading = useCoordinatesMode
+    ? loadingCoord
+    : loadingApiaryCurrent || loadingApiaryHourly || loadingApiaryDaily;
+  const hasError = useCoordinatesMode
+    ? !!coordError
+    : !!(apiaryCurrentError || apiaryHourlyError || apiaryDailyError);
+
+  if (!useApiaryMode && !hasCoordinates) {
     return (
       <div className="p-4 text-sm text-muted-foreground">
         {t('weather.selectHiveToView')}
@@ -129,7 +179,7 @@ export const WeatherForecast: React.FC<WeatherForecastProps> = ({
     );
   }
 
-  if (loadingCurrent || loadingHourly || loadingDaily) {
+  if (isLoading) {
     return (
       <div className="p-4 space-y-3">
         <Skeleton className="h-16 w-full" />
@@ -139,7 +189,7 @@ export const WeatherForecast: React.FC<WeatherForecastProps> = ({
     );
   }
 
-  if (currentError || hourlyError || dailyError) {
+  if (hasError) {
     return (
       <Alert className="m-4">
         <AlertDescription>{t('weather.unableToLoad')}</AlertDescription>
