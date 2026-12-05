@@ -363,7 +363,7 @@ export const auth = betterAuth({
           // intentionally — weather stays off until the user sets coordinates.
           await authDeps.prisma.apiary.create({
             data: {
-              name: 'My Apiary',
+              name: 'Mon Rucher',
               userId: user.id,
               settings: { inspectionType: 'data_driven' },
             },

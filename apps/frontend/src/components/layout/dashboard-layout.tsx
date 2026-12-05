@@ -6,7 +6,11 @@ import { Image, PanelLeft, EyeOff } from 'lucide-react';
 import { useAuth } from '@/context/auth-context';
 import { AppSidebar } from '../app-sidebar';
 import { Breadcrumbs } from '../breadcrumbs';
-import { SidebarInset, SidebarTrigger } from '@/components/ui/sidebar.tsx';
+import {
+  SidebarInset,
+  SidebarTrigger,
+  useSidebar,
+} from '@/components/ui/sidebar.tsx';
 import { Separator } from '../ui/separator';
 import { Button } from '../ui/button';
 import { Tooltip, TooltipContent, TooltipTrigger } from '../ui/tooltip';
@@ -33,6 +37,9 @@ const DashboardLayout = () => {
   const navigate = useNavigate();
   const { pathname } = useLocation();
   const { logout } = useAuth();
+  const { state: sidebarState, isMobile } = useSidebar();
+  // The sidebar already shows the logo when expanded on desktop.
+  const showHeaderLogo = isMobile || sidebarState === 'collapsed';
   const mode = useImageDisplayStore(state => state.mode);
   const cycleMode = useImageDisplayStore(state => state.cycleMode);
   const ModeIcon = modeIcons[mode];
@@ -57,11 +64,13 @@ const DashboardLayout = () => {
             <SidebarTrigger className="-ml-1" />
             <Separator orientation="vertical" className="mr-2 h-4" />
             {/* Logo/Title */}
-            <h1 className="text-xl font-semibold">
-              <Link to="/" className="flex items-center gap-3 text-white" aria-label={t('navigation.brand')}>
-                <BrandLogo className="h-10 w-auto" />
-              </Link>
-            </h1>
+            {showHeaderLogo && (
+              <h1 className="text-xl font-semibold">
+                <Link to="/" className="flex items-center gap-3 text-white" aria-label={t('navigation.brand')}>
+                  <BrandLogo className="h-10 w-auto" />
+                </Link>
+              </h1>
+            )}
             <div className="flex items-center gap-4 grow justify-end">
               <Tooltip>
                 <TooltipTrigger asChild>

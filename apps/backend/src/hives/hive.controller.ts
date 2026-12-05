@@ -19,6 +19,7 @@ import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { HiveService } from './hive.service';
 import { SplitService } from './split.service';
 import { CombineService } from './combine.service';
+import { TranshumanceService } from './transhumance.service';
 import { ApiConsumes, ApiTags } from '@nestjs/swagger';
 import { ApiaryContextGuard } from '../guards/apiary-context.guard';
 import { ApiaryPermissionGuard } from '../guards/apiary-permission.guard';
@@ -45,6 +46,10 @@ import {
   combineHivesSchema,
   CombineHives,
   CombineHivesResponse,
+  createHiveTranshumanceSchema,
+  updateHiveTranshumanceSchema,
+  CreateHiveTranshumance,
+  UpdateHiveTranshumance,
 } from 'shared-schemas';
 
 @UseInterceptors(ClassSerializerInterceptor)
@@ -56,6 +61,7 @@ export class HiveController {
     private readonly hiveService: HiveService,
     private readonly splitService: SplitService,
     private readonly combineService: CombineService,
+    private readonly transhumanceService: TranshumanceService,
     private readonly logger: CustomLoggerService,
   ) {
     this.logger.setContext('HiveController');
@@ -108,6 +114,62 @@ export class HiveController {
       `Combining hive ${dto.absorbedHiveId} into ${id} by user: ${req.user.id}`,
     );
     return this.combineService.combine(id, dto, {
+      apiaryId: req.apiaryId,
+      userId: req.user.id,
+    });
+  }
+
+  @Get(':id/transhumances')
+  @ApiaryOptional()
+  listTranshumances(
+    @Param('id') id: string,
+    @Req() req: RequestWithApiaryScope,
+  ) {
+    return this.transhumanceService.findAll(id, {
+      apiaryId: req.apiaryId,
+      userId: req.user.id,
+      allApiaries: req.allApiaries,
+    });
+  }
+
+  @Post(':id/transhumances')
+  @ApiaryOptional()
+  @ApiConsumes('application/json')
+  @ZodValidation(createHiveTranshumanceSchema)
+  createTranshumance(
+    @Param('id') id: string,
+    @Body() dto: CreateHiveTranshumance,
+    @Req() req: RequestWithApiaryScope,
+  ) {
+    return this.transhumanceService.create(id, dto, {
+      apiaryId: req.apiaryId,
+      userId: req.user.id,
+    });
+  }
+
+  @Patch(':id/transhumances/:transhumanceId')
+  @ApiaryOptional()
+  @ZodValidation(updateHiveTranshumanceSchema)
+  updateTranshumance(
+    @Param('id') id: string,
+    @Param('transhumanceId') transhumanceId: string,
+    @Body() dto: UpdateHiveTranshumance,
+    @Req() req: RequestWithApiaryScope,
+  ) {
+    return this.transhumanceService.update(id, transhumanceId, dto, {
+      apiaryId: req.apiaryId,
+      userId: req.user.id,
+    });
+  }
+
+  @Delete(':id/transhumances/:transhumanceId')
+  @ApiaryOptional()
+  removeTranshumance(
+    @Param('id') id: string,
+    @Param('transhumanceId') transhumanceId: string,
+    @Req() req: RequestWithApiaryScope,
+  ) {
+    return this.transhumanceService.remove(id, transhumanceId, {
       apiaryId: req.apiaryId,
       userId: req.user.id,
     });

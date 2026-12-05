@@ -23,7 +23,8 @@ import { HiveTodos } from './hive-todos';
 import { TreatmentSummary } from './treatment-summary';
 import { buildBoxGradient } from '@/utils/box-gradient';
 import { useImageDisplayStore } from '@/stores/image-display-store';
-import { AlertTriangle, Map } from 'lucide-react';
+import { AlertTriangle, Map, MapPin } from 'lucide-react';
+import { TranshumanceTab } from './transhumance-tab';
 import { cn } from '@/lib/utils';
 import { warningLabelKey } from '@/utils/warning-labels';
 import { FeaturePhoto } from '@/components/common/feature-photo';
@@ -235,6 +236,10 @@ export const HiveDetailPage = () => {
             <TabsTrigger value="queens" className="text-xs sm:text-sm">
               {t('detail.tabs.queens')}
             </TabsTrigger>
+            <TabsTrigger value="transhumance" className="text-xs sm:text-sm">
+              <MapPin className="mr-1 size-3.5" />
+              {t('detail.tabs.transhumance')}
+            </TabsTrigger>
             {features?.aiEnabled && (
               <TabsTrigger value="assistant" className="text-xs sm:text-sm">
                 {t('detail.tabs.assistant')}
@@ -286,6 +291,15 @@ export const HiveDetailPage = () => {
               <QueenHistoryTab
                 hiveId={hive.id}
                 activeQueen={hive.activeQueen}
+              />
+            )}
+          </TabsContent>
+
+          <TabsContent value="transhumance">
+            {hive && (
+              <TranshumanceTab
+                hiveId={hive.id}
+                apiaryId={hive.apiaryId ?? undefined}
               />
             )}
           </TabsContent>

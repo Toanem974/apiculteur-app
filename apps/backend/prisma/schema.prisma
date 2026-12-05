@@ -342,6 +342,7 @@ model Apiary {
   invites               ApiaryInvite[]
   settings              Json?
   apiKeys               ApiaryApiKey[]
+  hiveTranshumances     HiveTranshumance[]
   assistantThreads      AssistantThread[]
   todos                 Todo[]
 
@@ -385,6 +386,7 @@ model Hive {
   parentHiveId         String?
   parentHive           Hive?        @relation("HiveSplit", fields: [parentHiveId], references: [id], onDelete: SetNull)
   offspring            Hive[]       @relation("HiveSplit")
+  transhumances        HiveTranshumance[]
 
   // Create index for quick lookup by apiaryId - used in authorization checks
   @@index([apiaryId])
@@ -1551,4 +1553,22 @@ model HiveHubAlertNotification {
 
   @@unique([userId, deviceId, alertId])
   @@index([userId, deviceId])
+}
+
+model HiveTranshumance {
+  id           String    @id @default(uuid())
+  hiveId       String
+  hive         Hive      @relation(fields: [hiveId], references: [id], onDelete: Cascade)
+  apiaryId     String?
+  apiary       Apiary?   @relation(fields: [apiaryId], references: [id], onDelete: SetNull)
+  locationName String
+  latitude     Float
+  longitude    Float
+  arrivedAt    DateTime
+  departedAt   DateTime?
+  notes        String?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([hiveId, arrivedAt])
 }

@@ -3,6 +3,7 @@ import { HiveController } from './hive.controller';
 import { HiveService } from './hive.service';
 import { SplitService } from './split.service';
 import { CombineService } from './combine.service';
+import { TranshumanceService } from './transhumance.service';
 import { MetricsService } from '../metrics/metrics.service';
 import { LoggerModule } from '../logger/logger.module';
 import { ActionsModule } from '../actions/actions.module';
@@ -19,7 +20,7 @@ import { PrometheusModule } from '../health/prometheus/prometheus.module';
     PrometheusModule,
   ],
   controllers: [HiveController],
-  providers: [HiveService, SplitService, CombineService, MetricsService],
+  providers: [\n    HiveService,\n    SplitService,\n    CombineService,\n    TranshumanceService,\n    MetricsService,\n  ],
   exports: [HiveService],
 })
 export class HiveModule {}
