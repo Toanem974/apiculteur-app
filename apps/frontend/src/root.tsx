@@ -72,7 +72,7 @@ export function meta(): MetaDescriptor[] {
       content:
         'Manage your beehives efficiently with De la Fleur Au Miel. Track inspections, monitor hive health, manage harvests, and optimize your beekeeping operations.',
     },
-    { property: 'og:image', content: '/icon-de-la-fleur-au-miel.svg' },
+    { property: 'og:image', content: '/android-chrome-512x512.png' },
     { property: 'twitter:card', content: 'summary_large_image' },
     { property: 'twitter:url', content: 'https://hivepal.app/' },
     { property: 'twitter:title', content: SITE_TITLE },
@@ -81,7 +81,7 @@ export function meta(): MetaDescriptor[] {
       content:
         'Manage your beehives efficiently with De la Fleur Au Miel. Track inspections, monitor hive health, and optimize your beekeeping operations.',
     },
-    { property: 'twitter:image', content: '/icon-de-la-fleur-au-miel.svg' },
+    { property: 'twitter:image', content: '/android-chrome-512x512.png' },
     { tagName: 'link', rel: 'canonical', href: 'https://hivepal.app/' },
   ];
 }
@@ -123,11 +123,10 @@ export function Layout({ children }: { children: ReactNode }) {
         <meta name="msapplication-TileColor" content="#0B0B0B" />
 
         {/* Favicon */}
-        <link rel="icon" type="image/svg+xml" href="/icon-de-la-fleur-au-miel.svg?v=2" />
-        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2" />
-        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=2" />
-        <link rel="shortcut icon" href="/favicon.ico?v=2" />
-        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3" />
+        <link rel="shortcut icon" href="/favicon.ico?v=3" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3" />
         <link rel="manifest" href="/site.webmanifest" />
 
         {/* Analytics */}
